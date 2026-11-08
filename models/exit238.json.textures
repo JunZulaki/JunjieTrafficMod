@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "exit238": "exit238",
+        "pillarwhite": "pillarwhite"
+      },
+      "name": "default"
+    }
+  }
+}

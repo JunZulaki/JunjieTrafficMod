@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/direction_1"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/direction_1",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/direction_1",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/direction_1",
+      "y": 270
+    }
+  }
+}

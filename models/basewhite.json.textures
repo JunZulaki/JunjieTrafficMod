@@ -2,7 +2,7 @@
   "mappings": {
     "default": {
       "map": {
-        "basewhite": "basewhite",
+        "basewhite": "pillarwhite",
         "luosi": "luosi",
         "zhicheng": "zhicheng",
         "dizuo": "dizuo"

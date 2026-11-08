@@ -36,8 +36,11 @@ import mcscjunjie.junzulaki.trafficmod.client.gui.ExpwyEntrance2Screen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ExitplacereportScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ExitReditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ExitNumberEditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.ExitNow23EditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ExitNeditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ExitGSXYeditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.Exit23EditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.DirectionEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.CrossEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.BridgeEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.BarrierEditScreen;
@@ -77,6 +80,9 @@ public class JunjietrafficmodModScreens {
 			MenuScreens.register(JunjietrafficmodModMenus.EXPWY_EXPORT_REPORT_EDIT.get(), ExpwyExportReportEditScreen::new);
 			MenuScreens.register(JunjietrafficmodModMenus.INTERGOING_EDIT.get(), IntergoingEditScreen::new);
 			MenuScreens.register(JunjietrafficmodModMenus.SERVICE_AREA_EDIT.get(), ServiceAreaEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.EXIT_23_EDIT.get(), Exit23EditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.EXIT_NOW_23_EDIT.get(), ExitNow23EditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.DIRECTION_EDIT.get(), DirectionEditScreen::new);
 		});
 	}
 }

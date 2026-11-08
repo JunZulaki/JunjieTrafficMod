@@ -51,7 +51,7 @@
         "subtract": false
       }
     ],
-    "name": "普通公路指路牌B（立柱型）",
+    "name": "普通公路指路牌B（悬臂型）",
     "specialInformation": {
       "fixedValue": []
     },
@@ -60,7 +60,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:Tlight"
+      "value": "CUSTOM:TabPillarSign"
     },
     "destroyTool": "pickaxe",
     "customDrop": {

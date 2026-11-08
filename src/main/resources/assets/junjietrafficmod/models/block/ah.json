@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/ah",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/middlehold",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "ah": "junjietrafficmod:block/ah",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

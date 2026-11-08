@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/side_exitnumber_a"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/side_exitnumber_a",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/side_exitnumber_a",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/side_exitnumber_a",
+      "y": 270
+    }
+  }
+}

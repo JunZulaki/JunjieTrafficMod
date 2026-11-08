@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "junjietrafficmod:blocks/exit_now_gantry_233",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "junjietrafficmod:exit_now_gantry_233"
+        }
+      ]
+    }
+  ]
+}

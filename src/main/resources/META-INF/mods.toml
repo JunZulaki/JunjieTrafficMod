@@ -1,10 +1,10 @@
 modLoader="javafml"
 loaderVersion="[47,)"
-license="All Rights Reserved"
+license="GNU General Public License version 3 (GPLv3)"
 
 [[mods]]
 modId="junjietrafficmod"
-version="1.0.3"
+version="1.0.4"
 displayName="Junjie的交通模组"
 displayURL="https://space.bilibili.com/3493092063709904"
 logoFile="logo.png"

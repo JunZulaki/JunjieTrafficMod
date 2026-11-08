@@ -19,7 +19,10 @@ import net.minecraft.core.Direction;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.HorizontalDirectionalBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
@@ -89,6 +92,8 @@ import mcscjunjie.junzulaki.trafficmod.block.GantrySInterRightBlock;
 import mcscjunjie.junzulaki.trafficmod.block.GantrySInterLeftBlock;
 import mcscjunjie.junzulaki.trafficmod.block.StrictRoad2Block;
 
+import java.util.HashMap;
+import java.util.Map;
 import java.util.function.Supplier;
 
 @Mod.EventBusSubscriber(bus = Mod.EventBusSubscriber.Bus.MOD)
@@ -341,6 +346,142 @@ public class TextEngine {
 		STRICT_ROAD_T[2] = DEBUG_STYLES[99];
 	}
 
+	// 出口 2*3 系列锁定样式（含 now 的方块只用前 3 个槽，不渲染距离）
+	private static final LineStyle EXIT23_GANTRY_231 = new LineStyle(0.0D, 1.52D, -0.43D, 0.04D, 0.75D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_GANTRY_232_233 = new LineStyle(0.0D, 1.52D, -0.43D, 0.04D, 0.75D, 0xFF000000, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_GANTRY_234_235 = new LineStyle(0.02D, 1.54D, -0.43D, 0.04D, 1.3D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_GANTRY_236 = new LineStyle(0.02D, 1.54D, -0.43D, 0.05D, 2.5D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_GANTRY_237_238 = new LineStyle(0.0D, 1.5D, -0.43D, 0.04D, 0.6D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_231 = new LineStyle(0.0D, 1.52D, 0.13D, 0.04D, 0.75D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_232_233 = new LineStyle(0.0D, 1.52D, 0.13D, 0.04D, 0.75D, 0xFF000000, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_234_235 = new LineStyle(0.02D, 1.54D, 0.13D, 0.04D, 1.3D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_236 = new LineStyle(0.02D, 1.54D, 0.13D, 0.05D, 2.5D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_237_238 = new LineStyle(0.0D, 1.5D, 0.13D, 0.04D, 0.6D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_GANTRY_SECOND = new LineStyle(0.02D, 0.98D, -0.43D, 0.05D, 2.5D, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_GANTRY_PINYIN = new LineStyle(0.0D, 0.62D, -0.43D, 0.025D, 2.5D, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_SECOND = new LineStyle(0.02D, 0.98D, 0.13D, 0.05D, 2.5D, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_PINYIN = new LineStyle(0.0D, 0.62D, 0.13D, 0.025D, 2.5D, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_GANTRY_DISTANCE = new LineStyle(-0.3D, 0.27D, -0.43D, 0.045D, 0.8D, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXIT23_DISTANCE = new LineStyle(-0.3D, 0.27D, 0.13D, 0.045D, 0.8D, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER);
+
+	private static final Exit23StyleSet NO_EXIT23_STYLES = new Exit23StyleSet(new LineStyle[0], 0);
+	private static final Map<Block, Exit23StyleSet> EXIT23_STYLE_CACHE = new HashMap<>();
+
+	private static final class Exit23StyleSet {
+		final LineStyle[] styles;
+		final int slots;
+
+		Exit23StyleSet(LineStyle[] styles, int slots) {
+			this.styles = styles;
+			this.slots = slots;
+		}
+	}
+
+	private static Exit23StyleSet exit23Styles(Block block) {
+		Exit23StyleSet cached = EXIT23_STYLE_CACHE.get(block);
+		if (cached != null)
+			return cached;
+		Exit23StyleSet resolved = buildExit23Styles(block);
+		EXIT23_STYLE_CACHE.put(block, resolved);
+		return resolved;
+	}
+
+	private static Exit23StyleSet buildExit23Styles(Block block) {
+		var key = BuiltInRegistries.BLOCK.getKey(block);
+		if (key == null || !"junjietrafficmod".equals(key.getNamespace()))
+			return NO_EXIT23_STYLES;
+		String path = key.getPath();
+		if (!path.matches("exit_(now_)?(gantry_)?23[1-8]"))
+			return NO_EXIT23_STYLES;
+		boolean gantry = path.contains("gantry");
+		boolean now = path.startsWith("exit_now_");
+		int number = Integer.parseInt(path.substring(path.length() - 3));
+		LineStyle first;
+		if (gantry) {
+			if (number == 231)
+				first = EXIT23_GANTRY_231;
+			else if (number <= 233)
+				first = EXIT23_GANTRY_232_233;
+			else if (number <= 235)
+				first = EXIT23_GANTRY_234_235;
+			else if (number == 236)
+				first = EXIT23_GANTRY_236;
+			else
+				first = EXIT23_GANTRY_237_238;
+		} else {
+			if (number == 231)
+				first = EXIT23_231;
+			else if (number <= 233)
+				first = EXIT23_232_233;
+			else if (number <= 235)
+				first = EXIT23_234_235;
+			else if (number == 236)
+				first = EXIT23_236;
+			else
+				first = EXIT23_237_238;
+		}
+		LineStyle[] styles = new LineStyle[SIGN_LINE_COUNT + 1];
+		styles[1] = first;
+		styles[2] = gantry ? EXIT23_GANTRY_SECOND : EXIT23_SECOND;
+		styles[3] = gantry ? EXIT23_GANTRY_PINYIN : EXIT23_PINYIN;
+		if (!now)
+			styles[4] = gantry ? EXIT23_GANTRY_DISTANCE : EXIT23_DISTANCE;
+		return new Exit23StyleSet(styles, now ? 3 : 4);
+	}
+
+	// 出口编号附加 & 方向牌系列锁定样式（每个方块只有 1 个文本槽）
+	private static final LineStyle EXITNUM_GANTRY_0 = new LineStyle(-0.04D, 0.3D, -0.43D, 0.045D, 0.5D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_GANTRY_A = new LineStyle(-0.1D, 0.3D, -0.43D, 0.045D, 0.4D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_GANTRY_B = new LineStyle(-0.1D, 0.3D, -0.43D, 0.045D, 0.4D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_SIDE_0 = new LineStyle(-0.04D, 0.3D, 0.13D, 0.045D, 0.5D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_SIDE_A = new LineStyle(-0.1D, 0.3D, 0.13D, 0.045D, 0.4D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_SIDE_B = new LineStyle(-0.1D, 0.3D, 0.13D, 0.045D, 0.4D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_HOR_0 = new LineStyle(-0.04D, 0.3D, 0.19D, 0.045D, 0.5D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_HOR_A = new LineStyle(-0.1D, 0.3D, 0.19D, 0.045D, 0.4D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_HOR_B = new LineStyle(-0.1D, 0.3D, 0.19D, 0.045D, 0.4D, 0xFF004300, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_DIRECTION_1 = new LineStyle(0.02D, 0.48D, 0.19D, 0.05D, 1.6D, 0xFF000000, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_DIRECTION_23 = new LineStyle(0.35D, 0.48D, 0.19D, 0.06D, 0.6D, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+	private static final LineStyle EXITNUM_AH = new LineStyle(0.02D, 0.8D, 0.19D, 0.065D, 1.4D, 0xFF000000, true, LineStyle.ALIGN_CENTER);
+
+	private static final Exit23StyleSet NO_EXITNUM_STYLES = new Exit23StyleSet(new LineStyle[0], 0);
+	private static final Map<Block, Exit23StyleSet> EXITNUM_STYLE_CACHE = new HashMap<>();
+
+	private static Exit23StyleSet exitnumStyles(Block block) {
+		Exit23StyleSet cached = EXITNUM_STYLE_CACHE.get(block);
+		if (cached != null)
+			return cached;
+		Exit23StyleSet resolved = buildExitnumStyles(block);
+		EXITNUM_STYLE_CACHE.put(block, resolved);
+		return resolved;
+	}
+
+	private static Exit23StyleSet buildExitnumStyles(Block block) {
+		var key = BuiltInRegistries.BLOCK.getKey(block);
+		if (key == null || !"junjietrafficmod".equals(key.getNamespace()))
+			return NO_EXITNUM_STYLES;
+		String path = key.getPath();
+		LineStyle first;
+		switch (path) {
+		case "gantry_exitnumber_0": first = EXITNUM_GANTRY_0; break;
+		case "gantry_exitnumber_a": first = EXITNUM_GANTRY_A; break;
+		case "gantry_exitnumber_b": first = EXITNUM_GANTRY_B; break;
+		case "side_exitnumber_0": first = EXITNUM_SIDE_0; break;
+		case "side_exitnumber_a": first = EXITNUM_SIDE_A; break;
+		case "side_exitnumber_b": first = EXITNUM_SIDE_B; break;
+		case "hor_exitnumber_0": first = EXITNUM_HOR_0; break;
+		case "hor_exitnumber_a": first = EXITNUM_HOR_A; break;
+		case "hor_exitnumber_b": first = EXITNUM_HOR_B; break;
+		case "direction_1": first = EXITNUM_DIRECTION_1; break;
+		case "direction_2":
+		case "direction_3": first = EXITNUM_DIRECTION_23; break;
+		case "ah": first = EXITNUM_AH; break;
+		default: return NO_EXITNUM_STYLES;
+		}
+		LineStyle[] styles = new LineStyle[SIGN_LINE_COUNT + 1];
+		styles[1] = first;
+		return new Exit23StyleSet(styles, 1);
+	}
+
 	public static class LineStyle {
 		public static final int ALIGN_LEFT = -1;
 		public static final int ALIGN_CENTER = 0;
@@ -516,7 +657,9 @@ public class TextEngine {
 					|| state.getBlock() instanceof GantrySInterStraightBlock || state.getBlock() instanceof GantrySInterRightBlock
 					|| state.getBlock() instanceof GantrySInterLeftBlock
 					|| state.getBlock() instanceof StrictRoadBlock || state.getBlock() instanceof StrictRoad2Block;
-			if (!interchange && !exit && !entrance && !tunableGroup && !crossGroup && !debugGroup)
+			boolean exit23Group = exit23Styles(state.getBlock()) != NO_EXIT23_STYLES;
+			boolean exitnumGroup = exitnumStyles(state.getBlock()) != NO_EXITNUM_STYLES;
+			if (!interchange && !exit && !entrance && !tunableGroup && !crossGroup && !debugGroup && !exit23Group && !exitnumGroup)
 				return;
 			Direction facing = readFacing(state);
 			if (facing == null)
@@ -549,7 +692,7 @@ public class TextEngine {
 				if (!text.isEmpty())
 					drawSlot(text, styles[slot], poseStack, buffer, packedLight);
 			}
-		} else if (debugGroup) {
+		} else if (debugGroup || exit23Group || exitnumGroup) {
 			LineStyle[] styles = selectTunableStyles(state);
 			int slots = tunableSlotCount(state);
 			for (int slot = 1; slot <= slots; slot++) {
@@ -696,6 +839,10 @@ public class TextEngine {
 			return state.getValue(GantrySInterRightBlock.FACING);
 		if (state.getBlock() instanceof GantrySInterLeftBlock)
 			return state.getValue(GantrySInterLeftBlock.FACING);
+		if (exit23Styles(state.getBlock()) != NO_EXIT23_STYLES)
+			return state.getOptionalValue(HorizontalDirectionalBlock.FACING).orElse(null);
+		if (exitnumStyles(state.getBlock()) != NO_EXITNUM_STYLES)
+			return state.getOptionalValue(HorizontalDirectionalBlock.FACING).orElse(null);
 		return null;
 	}
 
@@ -756,6 +903,12 @@ public class TextEngine {
 	}
 
 	private LineStyle[] selectTunableStyles(BlockState state) {
+		Exit23StyleSet exitnum = exitnumStyles(state.getBlock());
+		if (exitnum != NO_EXITNUM_STYLES)
+			return exitnum.styles;
+		Exit23StyleSet exit23 = exit23Styles(state.getBlock());
+		if (exit23 != NO_EXIT23_STYLES)
+			return exit23.styles;
 		if (state.getBlock() instanceof ServiceAreaEntranceBlock)
 			return SERVICE_AREA_T;
 		if (state.getBlock() instanceof ExitNumberShowBlock)
@@ -781,6 +934,12 @@ public class TextEngine {
 	}
 
 	private int tunableSlotCount(BlockState state) {
+		Exit23StyleSet exitnum = exitnumStyles(state.getBlock());
+		if (exitnum != NO_EXITNUM_STYLES)
+			return exitnum.slots;
+		Exit23StyleSet exit23 = exit23Styles(state.getBlock());
+		if (exit23 != NO_EXIT23_STYLES)
+			return exit23.slots;
 		if (state.getBlock() instanceof ExitNumberShowBlock)
 			return 1;
 		if (state.getBlock() instanceof ServiceAreaEntranceBlock)

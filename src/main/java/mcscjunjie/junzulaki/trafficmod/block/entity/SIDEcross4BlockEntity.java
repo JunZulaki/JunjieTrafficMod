@@ -94,7 +94,7 @@ public class SIDEcross4BlockEntity extends RandomizableContainerBlockEntity impl
 
 	@Override
 	public Component getDisplayName() {
-		return Component.literal("普通公路指路牌D（立柱型）");
+		return Component.literal("普通公路指路牌D（悬臂型）");
 	}
 
 	@Override

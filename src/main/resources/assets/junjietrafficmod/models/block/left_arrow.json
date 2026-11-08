@@ -4,7 +4,6 @@
     "all": "junjietrafficmod:block/gunmu",
     "particle": "junjietrafficmod:block/middlehold",
     "pillarwhite": "junjietrafficmod:block/pillarwhite",
-    "side": "junjietrafficmod:block/side",
     "leftarrow": "junjietrafficmod:block/leftarrow",
     "guding": "junjietrafficmod:block/guding"
   },

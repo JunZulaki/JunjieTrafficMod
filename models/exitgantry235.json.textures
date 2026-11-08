@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "exit235": "exit235"
+      },
+      "name": "default"
+    }
+  }
+}

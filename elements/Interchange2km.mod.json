@@ -78,7 +78,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:Tlight"
+      "value": "CUSTOM:TabHor2Sign"
     },
     "destroyTool": "pickaxe",
     "customDrop": {

@@ -94,7 +94,7 @@ public class ExitxyBlockEntity extends RandomizableContainerBlockEntity implemen
 
 	@Override
 	public Component getDisplayName() {
-		return Component.literal("出口预告上（县乡道+1地名）");
+		return Component.literal("[将被弃用]出口预告上（县乡道+1地名）");
 	}
 
 	@Override

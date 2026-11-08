@@ -1,0 +1,153 @@
+{
+  "_fv": 60,
+  "_type": "gui",
+  "definition": {
+    "type": 0,
+    "width": 245,
+    "height": 195,
+    "inventoryOffsetX": 0,
+    "inventoryOffsetY": 0,
+    "renderBgLayer": false,
+    "doesPauseGame": false,
+    "components": [
+      {
+        "type": "button",
+        "data": {
+          "name": "button_edit",
+          "text": "Save change",
+          "isUndecorated": false,
+          "width": 73,
+          "height": 20,
+          "x": 98,
+          "y": 184
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "",
+          "name": "secondline",
+          "width": 108,
+          "height": 20,
+          "x": 98,
+          "y": 112
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "",
+          "name": "distance",
+          "width": 225,
+          "height": 20,
+          "x": 98,
+          "y": 157
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "",
+          "name": "firstline",
+          "width": 225,
+          "height": 20,
+          "x": 98,
+          "y": 67
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_distance",
+          "text": {
+            "fixedValue": "Distance"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 98,
+          "y": 139
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_exit_sign",
+          "text": {
+            "fixedValue": "Exit Sign"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 98,
+          "y": 31
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_first_line",
+          "text": {
+            "fixedValue": "First Line"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 98,
+          "y": 49
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_second_line",
+          "text": {
+            "fixedValue": "Second Line"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 98,
+          "y": 94
+        }
+      },
+      {
+        "type": "label",
+        "data": {
+          "name": "label_pinyin",
+          "text": {
+            "fixedValue": "Pinyin"
+          },
+          "color": {
+            "value": -1,
+            "falpha": 0.0
+          },
+          "x": 215,
+          "y": 94
+        }
+      },
+      {
+        "type": "textfield",
+        "data": {
+          "placeholder": "",
+          "name": "pinyin",
+          "width": 108,
+          "height": 20,
+          "x": 215,
+          "y": 112
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 15,
+      "oy": 6,
+      "snapOnGrid": true
+    }
+  }
+}

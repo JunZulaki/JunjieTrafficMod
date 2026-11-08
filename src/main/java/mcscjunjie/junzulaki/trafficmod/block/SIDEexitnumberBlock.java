@@ -100,7 +100,7 @@ public class SIDEexitnumberBlock extends Block implements EntityBlock {
 			NetworkHooks.openScreen(player, new MenuProvider() {
 				@Override
 				public Component getDisplayName() {
-					return Component.literal("出口编号（用于悬臂上附加）");
+					return Component.literal("[将被弃用]出口编号（用于悬臂上附加）");
 				}
 
 				@Override

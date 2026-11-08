@@ -51,7 +51,7 @@
         "subtract": false
       }
     ],
-    "name": "出口预告上（无附加+2地名）",
+    "name": "[将被弃用]出口预告上（无附加+2地名）",
     "specialInformation": {
       "fixedValue": []
     },
@@ -60,7 +60,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:Tlight"
+      "value": "CUSTOM:TabDelete"
     },
     "destroyTool": "pickaxe",
     "customDrop": {

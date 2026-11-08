@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/exitnowgantry237",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "exitnow237": "junjietrafficmod:block/exitnow237"
+  },
+  "render_type": "cutout_mipped"
+}

@@ -1,0 +1,11 @@
+{
+  "_fv": 60,
+  "_type": "tab",
+  "definition": {
+    "name": "Junjie交通-交通灯（静态）",
+    "icon": {
+      "value": "CUSTOM:TlightL2"
+    },
+    "showSearch": false
+  }
+}

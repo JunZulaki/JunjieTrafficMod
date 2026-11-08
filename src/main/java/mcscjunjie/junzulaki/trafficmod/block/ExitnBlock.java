@@ -100,7 +100,7 @@ public class ExitnBlock extends Block implements EntityBlock {
 			NetworkHooks.openScreen(player, new MenuProvider() {
 				@Override
 				public Component getDisplayName() {
-					return Component.literal("出口预告上（无附加+2地名）");
+					return Component.literal("[将被弃用]出口预告上（无附加+2地名）");
 				}
 
 				@Override

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/exit_now_gantry_237"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/exit_now_gantry_237",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/exit_now_gantry_237",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/exit_now_gantry_237",
+      "y": 270
+    }
+  }
+}

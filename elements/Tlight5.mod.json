@@ -96,7 +96,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:Tlight"
+      "value": "CUSTOM:TabTLight"
     },
     "destroyTool": "pickaxe",
     "customDrop": {

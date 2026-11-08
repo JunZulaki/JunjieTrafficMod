@@ -42,7 +42,7 @@
         "subtract": false
       }
     ],
-    "name": "出口预告下1km",
+    "name": "[将被弃用]出口预告下1km",
     "specialInformation": {
       "fixedValue": []
     },
@@ -51,7 +51,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:Tlight"
+      "value": "CUSTOM:TabDelete"
     },
     "destroyTool": "pickaxe",
     "customDrop": {

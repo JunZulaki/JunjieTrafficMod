@@ -36,8 +36,11 @@ import mcscjunjie.junzulaki.trafficmod.world.inventory.ExpwyEntrance2Menu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.ExitplacereportMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.ExitReditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.ExitNumberEditMenu;
+import mcscjunjie.junzulaki.trafficmod.world.inventory.ExitNow23EditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.ExitNeditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.ExitGSXYeditMenu;
+import mcscjunjie.junzulaki.trafficmod.world.inventory.Exit23EditMenu;
+import mcscjunjie.junzulaki.trafficmod.world.inventory.DirectionEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.CrossEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.BridgeEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.BarrierEditMenu;
@@ -75,4 +78,7 @@ public class JunjietrafficmodModMenus {
 	public static final RegistryObject<MenuType<ExpwyExportReportEditMenu>> EXPWY_EXPORT_REPORT_EDIT = REGISTRY.register("expwy_export_report_edit", () -> IForgeMenuType.create(ExpwyExportReportEditMenu::new));
 	public static final RegistryObject<MenuType<IntergoingEditMenu>> INTERGOING_EDIT = REGISTRY.register("intergoing_edit", () -> IForgeMenuType.create(IntergoingEditMenu::new));
 	public static final RegistryObject<MenuType<ServiceAreaEditMenu>> SERVICE_AREA_EDIT = REGISTRY.register("service_area_edit", () -> IForgeMenuType.create(ServiceAreaEditMenu::new));
+	public static final RegistryObject<MenuType<Exit23EditMenu>> EXIT_23_EDIT = REGISTRY.register("exit_23_edit", () -> IForgeMenuType.create(Exit23EditMenu::new));
+	public static final RegistryObject<MenuType<ExitNow23EditMenu>> EXIT_NOW_23_EDIT = REGISTRY.register("exit_now_23_edit", () -> IForgeMenuType.create(ExitNow23EditMenu::new));
+	public static final RegistryObject<MenuType<DirectionEditMenu>> DIRECTION_EDIT = REGISTRY.register("direction_edit", () -> IForgeMenuType.create(DirectionEditMenu::new));
 }

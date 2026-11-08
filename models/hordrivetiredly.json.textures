@@ -2,10 +2,10 @@
   "mappings": {
     "default": {
       "map": {
-        "pillarwhite": "pillarwhite",
-        "side": "side",
-        "hordrivetiredly": "hordrivetiredly",
-        "guding": "guding"
+        "pillarwhite": "",
+        "side": "",
+        "hordrivetiredly": "",
+        "guding": ""
       },
       "name": "default"
     }

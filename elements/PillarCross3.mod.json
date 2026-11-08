@@ -42,7 +42,7 @@
         "subtract": false
       }
     ],
-    "name": "白色竖杆侧顶接口",
+    "name": "白色竖杆侧T接口",
     "specialInformation": {
       "fixedValue": []
     },
@@ -51,7 +51,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:Tlight"
+      "value": "CUSTOM:TabPillar"
     },
     "destroyTool": "pickaxe",
     "customDrop": {

@@ -33,7 +33,7 @@
         "subtract": false
       }
     ],
-    "name": "出口编号（用于悬臂上附加）",
+    "name": "[将被弃用]出口编号（用于悬臂上附加）",
     "specialInformation": {
       "fixedValue": []
     },
@@ -42,7 +42,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:Tlight"
+      "value": "CUSTOM:TabDelete"
     },
     "destroyTool": "pickaxe",
     "customDrop": {

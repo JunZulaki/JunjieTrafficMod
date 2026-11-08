@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "ahfm": "ahfm",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

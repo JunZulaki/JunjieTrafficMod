@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/pillar_cross_t"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/pillar_cross_t",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/pillar_cross_t",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/pillar_cross_t",
+      "y": 270
+    }
+  }
+}

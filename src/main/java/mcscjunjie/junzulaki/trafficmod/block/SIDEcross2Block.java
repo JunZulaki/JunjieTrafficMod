@@ -100,7 +100,7 @@ public class SIDEcross2Block extends Block implements EntityBlock {
 			NetworkHooks.openScreen(player, new MenuProvider() {
 				@Override
 				public Component getDisplayName() {
-					return Component.literal("普通公路指路牌B（立柱型）");
+					return Component.literal("普通公路指路牌B（悬臂型）");
 				}
 
 				@Override

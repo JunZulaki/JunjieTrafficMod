@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "exit237": "exit237"
+      },
+      "name": "default"
+    }
+  }
+}

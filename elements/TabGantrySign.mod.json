@@ -1,0 +1,11 @@
+{
+  "_fv": 60,
+  "_type": "tab",
+  "definition": {
+    "name": "Junjie交通-龙门架标志",
+    "icon": {
+      "value": "CUSTOM:LimitCar"
+    },
+    "showSearch": false
+  }
+}

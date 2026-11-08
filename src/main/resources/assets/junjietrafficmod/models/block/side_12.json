@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/side12",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/middlehold",
+    "horkeepspace": "junjietrafficmod:block/hor12",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

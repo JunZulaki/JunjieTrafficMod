@@ -94,7 +94,7 @@ public class SIDEexitnumberBlockEntity extends RandomizableContainerBlockEntity 
 
 	@Override
 	public Component getDisplayName() {
-		return Component.literal("出口编号（用于悬臂上附加）");
+		return Component.literal("[将被弃用]出口编号（用于悬臂上附加）");
 	}
 
 	@Override

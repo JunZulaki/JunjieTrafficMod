@@ -1,0 +1,10 @@
+{
+  "parent": "junjietrafficmod:custom/exit238",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "exit238": "junjietrafficmod:block/exit238",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite"
+  },
+  "render_type": "cutout_mipped"
+}

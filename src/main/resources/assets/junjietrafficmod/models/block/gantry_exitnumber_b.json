@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantryexitnumberb",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/middlehold",
+    "3": "junjietrafficmod:block/exitnumberb"
+  },
+  "render_type": "cutout_mipped"
+}

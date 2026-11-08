@@ -1,0 +1,11 @@
+{
+  "_fv": 60,
+  "_type": "tab",
+  "definition": {
+    "name": "Junjie交通-多柱式标志",
+    "icon": {
+      "value": "CUSTOM:Interchange2km"
+    },
+    "showSearch": false
+  }
+}
