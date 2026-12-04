@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/sidebixian1",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "bixian1": "junjietrafficmod:block/bixian1",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/diaotouahead"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/diaotouahead",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/diaotouahead",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/diaotouahead",
+      "y": 270
+    }
+  }
+}

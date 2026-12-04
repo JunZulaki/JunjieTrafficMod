@@ -16,8 +16,10 @@ import mcscjunjie.junzulaki.trafficmod.client.gui.StrictRoadEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ServiceAreaEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.RoadNumberEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.PlaceReportScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.OverpassEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.NextexitEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.MileageEditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.LongstraightEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.IntergoingEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.InterchangeInfoEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.InterchangeEditScreen;
@@ -42,6 +44,7 @@ import mcscjunjie.junzulaki.trafficmod.client.gui.ExitGSXYeditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.Exit23EditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.DirectionEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.CrossEditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.CesuEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.BridgeEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.BarrierEditScreen;
 
@@ -83,6 +86,9 @@ public class JunjietrafficmodModScreens {
 			MenuScreens.register(JunjietrafficmodModMenus.EXIT_23_EDIT.get(), Exit23EditScreen::new);
 			MenuScreens.register(JunjietrafficmodModMenus.EXIT_NOW_23_EDIT.get(), ExitNow23EditScreen::new);
 			MenuScreens.register(JunjietrafficmodModMenus.DIRECTION_EDIT.get(), DirectionEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.OVERPASS_EDIT.get(), OverpassEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.LONGSTRAIGHT_EDIT.get(), LongstraightEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.CESU_EDIT.get(), CesuEditScreen::new);
 		});
 	}
 }

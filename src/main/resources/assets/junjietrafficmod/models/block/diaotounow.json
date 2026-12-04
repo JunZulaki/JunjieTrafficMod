@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/diaotounow",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "diaotounow": "junjietrafficmod:block/diaotounow",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

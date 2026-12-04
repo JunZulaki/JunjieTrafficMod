@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrypathbothsides2",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pathbothsides2": "junjietrafficmod:block/pathbothsides2"
+  },
+  "render_type": "cutout_mipped"
+}

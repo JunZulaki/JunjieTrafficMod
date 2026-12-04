@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/miniexitl_300"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/miniexitl_300",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/miniexitl_300",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/miniexitl_300",
+      "y": 270
+    }
+  }
+}

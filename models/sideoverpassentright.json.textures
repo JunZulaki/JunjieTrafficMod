@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "overpassentright": "overpassentright",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

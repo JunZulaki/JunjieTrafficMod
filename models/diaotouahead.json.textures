@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "side": "side",
+        "diaotouahead": "diaotouahead",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

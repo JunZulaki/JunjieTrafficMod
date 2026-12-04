@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "overpassexitleft": "overpassexitleft",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

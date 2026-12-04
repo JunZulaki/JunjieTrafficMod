@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "overpassexit200": "overpassexit200"
+      },
+      "name": "default"
+    }
+  }
+}

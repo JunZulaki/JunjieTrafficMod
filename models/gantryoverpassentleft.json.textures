@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "overpassentleft": "overpassentleft"
+      },
+      "name": "default"
+    }
+  }
+}

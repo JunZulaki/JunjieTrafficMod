@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantryxjfm",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "xjfm": "junjietrafficmod:block/xjfm"
+  },
+  "render_type": "cutout_mipped"
+}

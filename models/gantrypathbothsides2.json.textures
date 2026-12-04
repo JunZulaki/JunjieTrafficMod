@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pathbothsides2": "pathbothsides2"
+      },
+      "name": "default"
+    }
+  }
+}

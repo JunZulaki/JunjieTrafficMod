@@ -1,0 +1,12 @@
+{
+  "parent": "junjietrafficmod:custom/diaotouahead",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "side": "junjietrafficmod:block/side",
+    "diaotouahead": "junjietrafficmod:block/diaotouahead",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

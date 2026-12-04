@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/gantry_longstraight"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/gantry_longstraight",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/gantry_longstraight",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/gantry_longstraight",
+      "y": 270
+    }
+  }
+}

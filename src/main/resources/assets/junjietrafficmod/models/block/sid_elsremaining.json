@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/sidelongstraightremaining",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "longstraightremaining": "junjietrafficmod:block/longstraightremaining",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

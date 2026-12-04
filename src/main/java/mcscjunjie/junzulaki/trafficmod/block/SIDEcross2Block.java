@@ -40,6 +40,12 @@ import mcscjunjie.junzulaki.trafficmod.world.inventory.CrossEditMenu;
 import mcscjunjie.junzulaki.trafficmod.block.entity.SIDEcross2BlockEntity;
 
 import io.netty.buffer.Unpooled;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.level.ChunkPos;
+import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.item.ItemStack;
+import javax.annotation.Nullable;
 
 public class SIDEcross2Block extends Block implements EntityBlock {
 	public static final DirectionProperty FACING = HorizontalDirectionalBlock.FACING;
@@ -154,5 +160,30 @@ public class SIDEcross2Block extends Block implements EntityBlock {
 			return AbstractContainerMenu.getRedstoneSignalFromContainer(be);
 		else
 			return 0;
+	}
+
+	@Override
+	public void setPlacedBy(Level world, BlockPos pos, BlockState state, @Nullable LivingEntity placer, ItemStack stack) {
+		super.setPlacedBy(world, pos, state, placer, stack);
+		if (placer == null || world.isClientSide())
+			return;
+		Direction back = state.getValue(FACING).getOpposite();
+		String dirText = switch (back) {
+			case NORTH -> "\u5317";
+			case SOUTH -> "\u5357";
+			case WEST  -> "\u897F";
+			case EAST  -> "\u4E1C";
+			default -> "";
+		};
+		if (dirText.isEmpty())
+			return;
+		BlockEntity be = world.getBlockEntity(pos);
+		if (be == null)
+			return;
+		be.getPersistentData().putString("SignTextDirection", dirText);
+		be.setChanged();
+		ClientboundBlockEntityDataPacket packet = ClientboundBlockEntityDataPacket.create(be);
+		((ServerLevel) world).getChunkSource().chunkMap.getPlayers(new ChunkPos(pos), false)
+				.forEach(viewer -> viewer.connection.send(packet));
 	}
 }

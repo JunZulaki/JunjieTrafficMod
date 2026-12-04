@@ -1,0 +1,10 @@
+{
+  "parent": "junjietrafficmod:custom/miniexitr300",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "miniexitr300": "junjietrafficmod:block/miniexitr300",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite"
+  },
+  "render_type": "cutout_mipped"
+}

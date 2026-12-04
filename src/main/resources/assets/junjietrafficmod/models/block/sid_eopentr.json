@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/sideoverpassentright",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "overpassentright": "junjietrafficmod:block/overpassentright",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

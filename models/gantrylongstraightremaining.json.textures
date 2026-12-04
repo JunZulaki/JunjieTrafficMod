@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "longstraightremaining": "longstraightremaining"
+      },
+      "name": "default"
+    }
+  }
+}

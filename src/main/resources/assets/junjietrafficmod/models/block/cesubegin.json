@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/cesubegin",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "cesubegin": "junjietrafficmod:block/cesubegin",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

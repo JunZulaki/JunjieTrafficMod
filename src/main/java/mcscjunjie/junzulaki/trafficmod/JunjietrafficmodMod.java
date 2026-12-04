@@ -160,6 +160,30 @@ public class JunjietrafficmodMod {
 		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.DIRECTION_2.get(), TextEngine.SignLineRenderer::new);
 		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.DIRECTION_3.get(), TextEngine.SignLineRenderer::new);
 		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.AH.get(), TextEngine.SignLineRenderer::new);
+		// OP series (14)
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YOPENTD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YOPENTL.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YOPENTR.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YOPEXIT_500.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YOPEXIT_200.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YOPEXITL.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YOPEXITR.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_EOPENTD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_EOPENTL.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_EOPENTR.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_EOPEXIT_500.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_EOPEXIT_200.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_EOPEXITL.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_EOPEXITR.get(), TextEngine.SignLineRenderer::new);
+		// LS series (6)
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YLSAHEAD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YLSREMAINING.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_ELSAHEAD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_ELSREMAINING.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RLSAHEAD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RLSR.get(), TextEngine.SignLineRenderer::new);
+		// CESU (1)
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.CESULENGTH.get(), TextEngine.SignLineRenderer::new);
 	}
 
 	// End of user code block mod methods

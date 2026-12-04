@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "miniexitr300": "miniexitr300",
+        "pillarwhite": "pillarwhite"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantryoverpassentleft",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "overpassentleft": "junjietrafficmod:block/overpassentleft"
+  },
+  "render_type": "cutout_mipped"
+}

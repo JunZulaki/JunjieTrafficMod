@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "guding": "guding",
+        "pathbothsides2": "pathbothsides2"
+      },
+      "name": "default"
+    }
+  }
+}

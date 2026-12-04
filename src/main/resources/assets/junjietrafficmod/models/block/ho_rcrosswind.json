@@ -1,0 +1,12 @@
+{
+  "parent": "junjietrafficmod:custom/horcrosswind",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "crosswind": "junjietrafficmod:block/crosswind",
+    "side": "junjietrafficmod:block/side",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

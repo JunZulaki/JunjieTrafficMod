@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrycrosswind",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "crosswind": "junjietrafficmod:block/crosswind"
+  },
+  "render_type": "cutout_mipped"
+}

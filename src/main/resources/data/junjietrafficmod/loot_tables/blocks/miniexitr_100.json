@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "junjietrafficmod:blocks/miniexitr_100",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "junjietrafficmod:miniexitr_100"
+        }
+      ]
+    }
+  ]
+}

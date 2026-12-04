@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "bixian1": "bixian1",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

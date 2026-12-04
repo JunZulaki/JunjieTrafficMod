@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "junjietrafficmod:blocks/cesulength",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "junjietrafficmod:cesulength"
+        }
+      ]
+    }
+  ]
+}

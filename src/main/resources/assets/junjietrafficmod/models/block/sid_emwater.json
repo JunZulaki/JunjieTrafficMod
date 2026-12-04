@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/sidemeaningwater",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "meaningwater": "junjietrafficmod:block/meaningwater",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

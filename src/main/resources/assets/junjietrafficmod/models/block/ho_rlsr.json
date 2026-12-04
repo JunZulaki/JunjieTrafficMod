@@ -1,0 +1,12 @@
+{
+  "parent": "junjietrafficmod:custom/horlsr",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "longstraightremaining": "junjietrafficmod:block/longstraightremaining",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "side": "junjietrafficmod:block/side",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

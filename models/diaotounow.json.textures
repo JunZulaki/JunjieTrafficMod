@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "diaotounow": "diaotounow",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

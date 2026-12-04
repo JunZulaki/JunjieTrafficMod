@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantryoverpassexit500",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "overpassexit500": "junjietrafficmod:block/overpassexit500"
+  },
+  "render_type": "cutout_mipped"
+}

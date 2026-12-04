@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "bixian500": "bixian500"
+      },
+      "name": "default"
+    }
+  }
+}

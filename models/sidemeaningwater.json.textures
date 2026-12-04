@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "meaningwater": "meaningwater",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

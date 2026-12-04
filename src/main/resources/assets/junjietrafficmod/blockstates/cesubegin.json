@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/cesubegin"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/cesubegin",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/cesubegin",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/cesubegin",
+      "y": 270
+    }
+  }
+}

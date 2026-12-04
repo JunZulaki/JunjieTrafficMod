@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/sidepathbothsides500",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "pathbothsides500": "junjietrafficmod:block/pathbothsides500",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "junjietrafficmod:custom/horbixiannow",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "bixiannow": "junjietrafficmod:block/bixiannow",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "side": "junjietrafficmod:block/side",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

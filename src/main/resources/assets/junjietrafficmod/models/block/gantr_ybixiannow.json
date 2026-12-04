@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrybixiannow",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "bixiannow": "junjietrafficmod:block/bixiannow"
+  },
+  "render_type": "cutout_mipped"
+}

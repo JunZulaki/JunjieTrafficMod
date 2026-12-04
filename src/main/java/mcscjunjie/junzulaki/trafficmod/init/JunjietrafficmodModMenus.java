@@ -16,8 +16,10 @@ import mcscjunjie.junzulaki.trafficmod.world.inventory.StrictRoadEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.ServiceAreaEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.RoadNumberEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.PlaceReportMenu;
+import mcscjunjie.junzulaki.trafficmod.world.inventory.OverpassEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.NextexitEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.MileageEditMenu;
+import mcscjunjie.junzulaki.trafficmod.world.inventory.LongstraightEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.IntergoingEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.InterchangeInfoEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.InterchangeEditMenu;
@@ -42,6 +44,7 @@ import mcscjunjie.junzulaki.trafficmod.world.inventory.ExitGSXYeditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.Exit23EditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.DirectionEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.CrossEditMenu;
+import mcscjunjie.junzulaki.trafficmod.world.inventory.CesuEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.BridgeEditMenu;
 import mcscjunjie.junzulaki.trafficmod.world.inventory.BarrierEditMenu;
 import mcscjunjie.junzulaki.trafficmod.JunjietrafficmodMod;
@@ -81,4 +84,7 @@ public class JunjietrafficmodModMenus {
 	public static final RegistryObject<MenuType<Exit23EditMenu>> EXIT_23_EDIT = REGISTRY.register("exit_23_edit", () -> IForgeMenuType.create(Exit23EditMenu::new));
 	public static final RegistryObject<MenuType<ExitNow23EditMenu>> EXIT_NOW_23_EDIT = REGISTRY.register("exit_now_23_edit", () -> IForgeMenuType.create(ExitNow23EditMenu::new));
 	public static final RegistryObject<MenuType<DirectionEditMenu>> DIRECTION_EDIT = REGISTRY.register("direction_edit", () -> IForgeMenuType.create(DirectionEditMenu::new));
+	public static final RegistryObject<MenuType<OverpassEditMenu>> OVERPASS_EDIT = REGISTRY.register("overpass_edit", () -> IForgeMenuType.create(OverpassEditMenu::new));
+	public static final RegistryObject<MenuType<LongstraightEditMenu>> LONGSTRAIGHT_EDIT = REGISTRY.register("longstraight_edit", () -> IForgeMenuType.create(LongstraightEditMenu::new));
+	public static final RegistryObject<MenuType<CesuEditMenu>> CESU_EDIT = REGISTRY.register("cesu_edit", () -> IForgeMenuType.create(CesuEditMenu::new));
 }

@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "longstraightahead": "longstraightahead"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "cesuahead": "cesuahead",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "junjietrafficmod:blocks/sid_eopexit_500",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "junjietrafficmod:sid_eopexit_500"
+        }
+      ]
+    }
+  ]
+}

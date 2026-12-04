@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/sid_eopentl"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/sid_eopentl",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/sid_eopentl",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/sid_eopentl",
+      "y": 270
+    }
+  }
+}

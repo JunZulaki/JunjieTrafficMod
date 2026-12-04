@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrymeaningwater",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "meaningwater": "junjietrafficmod:block/meaningwater"
+  },
+  "render_type": "cutout_mipped"
+}
