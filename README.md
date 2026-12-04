@@ -2,9 +2,13 @@
 
 这是一个简易的**中国式交通路牌模组**（更趋向于高速公路标牌）
 
+
 MC百科：[https://www.mcmod.cn/class/31239.html](https://www.mcmod.cn/class/31239.html)
+
 CurseForge：[https://www.curseforge.com/minecraft/mc-mods/junjietrafficmod](https://www.curseforge.com/minecraft/mc-mods/junjietrafficmod)
+
 作者B站账号：[https://space.bilibili.com/3493092063709904](https://space.bilibili.com/3493092063709904)
+
 
 一些方块截图（这里仅展示v1.0.5加入的方块）：
 
