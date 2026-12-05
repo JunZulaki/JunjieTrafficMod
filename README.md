@@ -1,10 +1,8 @@
 # JunjieTraffic (JunjieTrafficMod)
-- <span style="color:#3598DB;">
-这是一个简易的**中国式交通路牌模组**（更趋向于高速公路标牌）</span>__
+- <span style="color:#3598DB;">这是一个简易的**中国式交通路牌模组**（更趋向于高速公路标牌）</span>
 
 
-- <span style="color:#3598DB;">
-一个方块**只适应一种支撑架**（按照现实情况会让一个样式的标牌分为多个模型，适配多个支撑架）</span>
+- <span style="color:#3598DB;">一个方块**只适应一种支撑架**（按照现实情况会让一个样式的标牌分为多个模型，适配多个支撑架）</span>
 
 
 - 该模组支撑架分为四类：</span>
