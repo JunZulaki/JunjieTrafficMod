@@ -9,7 +9,8 @@
 1. **single-column**<span style="color:#3598DB;">单柱式</span>  
 2. **double-column**<span style="color:#3598DB;">双柱式</span>  
 3. **cantilever**<span style="color:#3598DB;">悬臂式</span>  
-3.  **gantry**<span style="color:#3598DB;">龙门架式</span>
+4.  **gantry**<span style="color:#3598DB;">龙门架式</span>
+
 ![](https://media.forgecdn.net/attachments/description/1692248/description_ffb06aa7-d659-4cf1-96c0-ccde2eb8d2cd.png)
 
 
