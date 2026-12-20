@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrylongupfinish",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "longupfinish": "junjietrafficmod:block/longupfinish"
+  },
+  "render_type": "cutout_mipped"
+}

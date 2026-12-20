@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/ho_rtolls"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/ho_rtolls",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/ho_rtolls",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/ho_rtolls",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrytollgadd",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "tollgadd": "junjietrafficmod:block/tollgadd"
+  },
+  "render_type": "cutout_mipped"
+}

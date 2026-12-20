@@ -361,7 +361,6 @@ public class TextEngine {
 	private static final LineStyle EXIT23_DISTANCE = new LineStyle(-0.3D, 0.27D, 0.13D, 0.045D, 0.8D, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER);
 
 	private static final Exit23StyleSet NO_EXIT23_STYLES = new Exit23StyleSet(new LineStyle[0], 0);
-	private static final Map<Block, Exit23StyleSet> EXIT23_STYLE_CACHE = new HashMap<>();
 
 	private static final class Exit23StyleSet {
 		final LineStyle[] styles;
@@ -374,12 +373,7 @@ public class TextEngine {
 	}
 
 	private static Exit23StyleSet exit23Styles(Block block) {
-		Exit23StyleSet cached = EXIT23_STYLE_CACHE.get(block);
-		if (cached != null)
-			return cached;
-		Exit23StyleSet resolved = buildExit23Styles(block);
-		EXIT23_STYLE_CACHE.put(block, resolved);
-		return resolved;
+		return buildExit23Styles(block);
 	}
 
 	private static Exit23StyleSet buildExit23Styles(Block block) {
@@ -440,15 +434,8 @@ public class TextEngine {
 	private static final LineStyle EXITNUM_AH = new LineStyle(0.02D, 0.8D, 0.19D, 0.065D, 1.4D, 0xFF000000, true, LineStyle.ALIGN_CENTER);
 
 	private static final Exit23StyleSet NO_EXITNUM_STYLES = new Exit23StyleSet(new LineStyle[0], 0);
-	private static final Map<Block, Exit23StyleSet> EXITNUM_STYLE_CACHE = new HashMap<>();
-
 	private static Exit23StyleSet exitnumStyles(Block block) {
-		Exit23StyleSet cached = EXITNUM_STYLE_CACHE.get(block);
-		if (cached != null)
-			return cached;
-		Exit23StyleSet resolved = buildExitnumStyles(block);
-		EXITNUM_STYLE_CACHE.put(block, resolved);
-		return resolved;
+		return buildExitnumStyles(block);
 	}
 
 	private static Exit23StyleSet buildExitnumStyles(Block block) {
@@ -521,6 +508,100 @@ public class TextEngine {
 		public int align() { return align; }
 	}
 
+	private static final Exit23StyleSet NO_PREVIEW_STYLES = new Exit23StyleSet(new LineStyle[0], 0);
+	private static final Exit23StyleSet NO_SPECIAL_STYLES = new Exit23StyleSet(new LineStyle[0], 0);
+
+	private static Exit23StyleSet specialStyles(Block block) {
+		return buildSpecialStyles(block);
+	}
+
+	private static Exit23StyleSet buildSpecialStyles(Block block) {
+		var key = BuiltInRegistries.BLOCK.getKey(block);
+		if (key == null || !"junjietrafficmod".equals(key.getNamespace()))
+			return NO_SPECIAL_STYLES;
+		String path = key.getPath();
+		LineStyle[] styles = new LineStyle[SIGN_LINE_COUNT + 1];
+		int slots = 1;
+		switch (path) {
+		// greenline (3个)
+		case "ho_rgreenline": styles[1] = new LineStyle(0.0, 0.6, 0.19, 0.04, 2.0, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER); break;
+		case "sid_egreenline": styles[1] = new LineStyle(0.0, 0.6, 0.13, 0.04, 2.0, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER); break;
+		case "gantr_ygreenline": styles[1] = new LineStyle(0.0, 0.6, -0.43, 0.04, 2.0, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER); break;
+		// 收费站距离 (tollgadd + tollsadd)
+		case "ho_rtollgadd": case "ho_rtollsadd": styles[1] = new LineStyle(1.25, 0.39, 0.19, 0.045, 0.9, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT); break;
+		case "sid_etollgadd": case "sid_etollsadd": styles[1] = new LineStyle(1.25, 0.39, 0.13, 0.045, 0.9, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT); break;
+		case "gantr_ytollgadd": case "gantr_ytollsadd": styles[1] = new LineStyle(1.25, 0.39, -0.43, 0.045, 0.9, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT); break;
+		// longdown (begin + finish) — 数字靠右
+		case "ho_rlongdownbegin": case "ho_rlongdownfinish": styles[1] = new LineStyle(1.3, 1.5, 0.19, 0.04, 1.5, 0xFF000000, false, LineStyle.ALIGN_RIGHT); break;
+		case "sid_elongdownbegin": case "sid_elongdownfinish": styles[1] = new LineStyle(1.3, 1.5, 0.13, 0.04, 1.5, 0xFF000000, false, LineStyle.ALIGN_RIGHT); break;
+		case "gantr_ylongdownbegin": case "gantr_ylongdownfinish": styles[1] = new LineStyle(1.3, 1.5, -0.43, 0.04, 1.5, 0xFF000000, false, LineStyle.ALIGN_RIGHT); break;
+		// longup (begin + finish) — 数字靠左
+		case "ho_rlongupbegin": case "ho_rlongupfinish": styles[1] = new LineStyle(-1.28, 1.5, 0.19, 0.04, 1.5, 0xFF000000, false, LineStyle.ALIGN_LEFT); break;
+		case "sid_elongupbegin": case "sid_elongupfinish": styles[1] = new LineStyle(-1.28, 1.5, 0.13, 0.04, 1.5, 0xFF000000, false, LineStyle.ALIGN_LEFT); break;
+		case "gantr_ylongupbegin": case "gantr_ylongupfinish": styles[1] = new LineStyle(-1.28, 1.5, -0.43, 0.04, 1.5, 0xFF000000, false, LineStyle.ALIGN_LEFT); break;
+		// 超限超载检测站
+		case "overloadingroad": styles[1] = new LineStyle(1.2, 1.1, 0.13, 0.06, 1.0, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT); break;
+		// startlimit: e+g 有 province, r+g/r+s 只有 roadnumber
+		case "startlimiteg": case "startlimites":
+			styles[1] = new LineStyle(0.02, 1.2, -0.43, 0.06, 0.9, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+			styles[2] = new LineStyle(0.0, 1.72, -0.43, 0.02, 0.8, 0xFF000000, false, LineStyle.ALIGN_CENTER);
+			slots = 2; break;
+		case "startlimitrg": styles[1] = new LineStyle(0.0, 1.32, -0.43, 0.07, 1.2, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER); break;
+		case "startlimitrs": styles[1] = new LineStyle(0.0, 1.32, -0.43, 0.07, 1.2, 0xFF000000, true, LineStyle.ALIGN_CENTER); break;
+		default: return NO_SPECIAL_STYLES;
+		}
+		return new Exit23StyleSet(styles, slots);
+	}
+
+	private static Exit23StyleSet previewStyles(Block block) {
+		return buildPreviewStyles(block);
+	}
+
+	private static Exit23StyleSet buildPreviewStyles(Block block) {
+		var key = BuiltInRegistries.BLOCK.getKey(block);
+		if (key == null || !"junjietrafficmod".equals(key.getNamespace()))
+			return NO_PREVIEW_STYLES;
+		String path = key.getPath();
+		LineStyle[] styles = new LineStyle[SIGN_LINE_COUNT + 1];
+		int slots = 0;
+		switch (path) {
+		// previewe_1 / previewr_1: 目的地靠左加粗 + 距离靠右
+		case "ho_rpreviewe_1": case "ho_rpreviewr_1":
+			styles[1] = new LineStyle(-1.2, 0.5, 0.19, 0.05, 1.5, 0xFFBEBEBE, false, LineStyle.ALIGN_LEFT);
+			styles[3] = new LineStyle(1.25, 0.5, 0.19, 0.04, 0.8, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT);
+			slots = 3; break;
+		// previewt_1/2/3: 目的地靠左不加粗 + 距离靠右
+		case "ho_rpreviewt_1": case "ho_rpreviewt_2": case "ho_rpreviewt_3":
+			styles[1] = new LineStyle(-1.2, 0.65, 0.19, 0.04, 1.8, 0xFFBEBEBE, false, LineStyle.ALIGN_LEFT);
+			styles[3] = new LineStyle(0.6, 0.3, 0.19, 0.035, 0.9, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT);
+			slots = 3; break;
+		// previewe_2/e_3 + previewr_2/r_3: 目的地居中加粗
+		case "ho_rpreviewe_2": case "ho_rpreviewe_3": case "ho_rpreviewr_2": case "ho_rpreviewr_3":
+			styles[1] = new LineStyle(-0.9, 0.41, 0.19, 0.035, 0.6, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+			styles[3] = new LineStyle(1.25, 0.5, 0.19, 0.04, 0.8, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT);
+			if (path.endsWith("_3"))
+				styles[2] = new LineStyle(-0.9, 0.73, 0.19, 0.013, 0.55, 0xFF000000, false, LineStyle.ALIGN_CENTER);
+			slots = 3; break;
+		// previewe_4 + previewr_4: 目的地居中加粗
+		case "ho_rpreviewe_4": case "ho_rpreviewr_4":
+			styles[1] = new LineStyle(-0.72, 0.49, 0.19, 0.045, 0.8, 0xFFBEBEBE, true, LineStyle.ALIGN_CENTER);
+			styles[3] = new LineStyle(1.25, 0.5, 0.19, 0.04, 0.8, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT);
+			slots = 3; break;
+		// previewe_5/e_6 + previewr_5/r_6: 目的地居中加粗 (黑字)
+		case "ho_rpreviewe_5": case "ho_rpreviewe_6": case "ho_rpreviewr_5": case "ho_rpreviewr_6":
+			styles[1] = new LineStyle(-0.72, 0.49, 0.19, 0.045, 0.8, 0xFF000000, true, LineStyle.ALIGN_CENTER);
+			styles[3] = new LineStyle(1.25, 0.5, 0.19, 0.04, 0.8, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT);
+			slots = 3; break;
+		// previewe_7/e_8 + previewr_7/r_8: 目的地居中
+		case "ho_rpreviewe_7": case "ho_rpreviewe_8": case "ho_rpreviewr_7": case "ho_rpreviewr_8":
+			styles[1] = new LineStyle(-0.47, 0.5, 0.19, 0.04, 1.3, 0xFFBEBEBE, false, LineStyle.ALIGN_CENTER);
+			styles[3] = new LineStyle(1.25, 0.5, 0.19, 0.04, 0.8, 0xFFBEBEBE, false, LineStyle.ALIGN_RIGHT);
+			slots = 3; break;
+		default: return NO_PREVIEW_STYLES;
+		}
+		return new Exit23StyleSet(styles, slots);
+	}
+
 	// OP / LS / CESU / FWQ 系列固化样式
 	public static final LineStyle[] OPLS_STYLES = new LineStyle[16];
 	static {
@@ -550,14 +631,9 @@ public class TextEngine {
 	}
 
 	private static final Exit23StyleSet NO_OPLS_STYLES = new Exit23StyleSet(new LineStyle[0], 0);
-	private static final Map<Block, Exit23StyleSet> OPLS_STYLE_CACHE = new HashMap<>();
 
 	private static Exit23StyleSet oplsStyles(Block block) {
-		Exit23StyleSet cached = OPLS_STYLE_CACHE.get(block);
-		if (cached != null) return cached;
-		Exit23StyleSet resolved = buildOplsStyles(block);
-		OPLS_STYLE_CACHE.put(block, resolved);
-		return resolved;
+		return buildOplsStyles(block);
 	}
 
 	private static Exit23StyleSet buildOplsStyles(Block block) {
@@ -743,7 +819,9 @@ public class TextEngine {
 			boolean exit23Group = exit23Styles(state.getBlock()) != NO_EXIT23_STYLES;
 			boolean exitnumGroup = exitnumStyles(state.getBlock()) != NO_EXITNUM_STYLES;
 			boolean oplsGroup = oplsStyles(state.getBlock()) != NO_OPLS_STYLES;
-			if (!interchange && !exit && !entrance && !tunableGroup && !crossGroup && !debugGroup && !exit23Group && !exitnumGroup && !oplsGroup)
+			boolean previewGroup = previewStyles(state.getBlock()) != NO_PREVIEW_STYLES;
+			boolean specialGroup = specialStyles(state.getBlock()) != NO_SPECIAL_STYLES;
+			if (!interchange && !exit && !entrance && !tunableGroup && !crossGroup && !debugGroup && !exit23Group && !exitnumGroup && !oplsGroup && !previewGroup && !specialGroup)
 				return;
 			Direction facing = readFacing(state);
 			if (facing == null)
@@ -776,7 +854,7 @@ public class TextEngine {
 				if (!text.isEmpty())
 					drawSlot(text, styles[slot], poseStack, buffer, packedLight);
 			}
-		} else if (debugGroup || exit23Group || exitnumGroup || oplsGroup) {
+		} else if (debugGroup || exit23Group || exitnumGroup || oplsGroup || previewGroup || specialGroup) {
 			LineStyle[] styles = selectTunableStyles(state);
 			int slots = tunableSlotCount(state);
 			for (int slot = 1; slot <= slots; slot++) {
@@ -929,6 +1007,10 @@ public class TextEngine {
 			return state.getOptionalValue(HorizontalDirectionalBlock.FACING).orElse(null);
 		if (oplsStyles(state.getBlock()) != NO_OPLS_STYLES)
 			return state.getOptionalValue(HorizontalDirectionalBlock.FACING).orElse(null);
+		if (previewStyles(state.getBlock()) != NO_PREVIEW_STYLES)
+			return state.getOptionalValue(HorizontalDirectionalBlock.FACING).orElse(null);
+		if (specialStyles(state.getBlock()) != NO_SPECIAL_STYLES)
+			return state.getOptionalValue(HorizontalDirectionalBlock.FACING).orElse(null);
 		return null;
 	}
 
@@ -989,6 +1071,12 @@ public class TextEngine {
 	}
 
 	private LineStyle[] selectTunableStyles(BlockState state) {
+		Exit23StyleSet special = specialStyles(state.getBlock());
+		if (special != NO_SPECIAL_STYLES)
+			return special.styles;
+		Exit23StyleSet preview = previewStyles(state.getBlock());
+		if (preview != NO_PREVIEW_STYLES)
+			return preview.styles;
 		Exit23StyleSet opls = oplsStyles(state.getBlock());
 		if (opls != NO_OPLS_STYLES)
 			return opls.styles;
@@ -1023,6 +1111,12 @@ public class TextEngine {
 	}
 
 	private int tunableSlotCount(BlockState state) {
+		Exit23StyleSet special = specialStyles(state.getBlock());
+		if (special != NO_SPECIAL_STYLES)
+			return special.slots;
+		Exit23StyleSet preview = previewStyles(state.getBlock());
+		if (preview != NO_PREVIEW_STYLES)
+			return preview.slots;
 		Exit23StyleSet opls = oplsStyles(state.getBlock());
 		if (opls != NO_OPLS_STYLES)
 			return opls.slots;

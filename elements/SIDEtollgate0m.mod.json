@@ -51,7 +51,7 @@
         "subtract": false
       }
     ],
-    "name": "收费站0m预告（悬臂型）",
+    "name": "收费站0m预告（悬臂型）（将弃用）",
     "specialInformation": {
       "fixedValue": []
     },
@@ -60,7 +60,7 @@
     "hasGravity": false,
     "isWaterloggable": false,
     "creativeTab": {
-      "value": "CUSTOM:TabPillarSign"
+      "value": "CUSTOM:TabDelete"
     },
     "destroyTool": "pickaxe",
     "customDrop": {

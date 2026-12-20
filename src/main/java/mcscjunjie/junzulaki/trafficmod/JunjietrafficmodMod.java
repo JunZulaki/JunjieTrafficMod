@@ -184,6 +184,53 @@ public class JunjietrafficmodMod {
 		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RLSR.get(), TextEngine.SignLineRenderer::new);
 		// CESU (1)
 		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.CESULENGTH.get(), TextEngine.SignLineRenderer::new);
+		// PREVIEW 系列（19 个）
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWE_1.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWE_2.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWE_3.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWE_4.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWE_5.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWE_6.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWE_7.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWE_8.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWR_1.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWR_2.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWR_3.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWR_4.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWR_5.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWR_6.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWR_7.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWR_8.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWT_1.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWT_2.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RPREVIEWT_3.get(), TextEngine.SignLineRenderer::new);
+		// SPECIAL 系列 (greenline / toll / longdown / longup / overloadingroad / startlimit)
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RGREENLINE.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_EGREENLINE.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YGREENLINE.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RTOLLGADD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RTOLLSADD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_ETOLLGADD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_ETOLLSADD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YTOLLGADD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YTOLLSADD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RLONGDOWNBEGIN.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RLONGDOWNFINISH.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_ELONGDOWNBEGIN.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_ELONGDOWNFINISH.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YLONGDOWNBEGIN.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YLONGDOWNFINISH.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RLONGUPBEGIN.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.HO_RLONGUPFINISH.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_ELONGUPBEGIN.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.SID_ELONGUPFINISH.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YLONGUPBEGIN.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.GANTR_YLONGUPFINISH.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.OVERLOADINGROAD.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.STARTLIMITEG.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.STARTLIMITES.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.STARTLIMITRG.get(), TextEngine.SignLineRenderer::new);
+		event.registerBlockEntityRenderer(JunjietrafficmodModBlockEntities.STARTLIMITRS.get(), TextEngine.SignLineRenderer::new);
 	}
 
 	// End of user code block mod methods

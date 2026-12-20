@@ -13,13 +13,19 @@ import net.minecraft.client.gui.screens.MenuScreens;
 
 import mcscjunjie.junzulaki.trafficmod.client.gui.TunnelEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.StrictRoadEditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.StartlimitEdit2Screen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.StartlimitEdit1Screen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ServiceAreaEditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.SectionEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.RoadNumberEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.PlaceReportScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.PlacePreviewEditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.PlacePreviewAddEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.OverpassEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.NextexitEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.MileageEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.LongstraightEditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.LengthEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.IntergoingEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.InterchangeInfoEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.InterchangeEditScreen;
@@ -42,6 +48,7 @@ import mcscjunjie.junzulaki.trafficmod.client.gui.ExitNow23EditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ExitNeditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.ExitGSXYeditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.Exit23EditScreen;
+import mcscjunjie.junzulaki.trafficmod.client.gui.DistanceEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.DirectionEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.CrossEditScreen;
 import mcscjunjie.junzulaki.trafficmod.client.gui.CesuEditScreen;
@@ -89,6 +96,13 @@ public class JunjietrafficmodModScreens {
 			MenuScreens.register(JunjietrafficmodModMenus.OVERPASS_EDIT.get(), OverpassEditScreen::new);
 			MenuScreens.register(JunjietrafficmodModMenus.LONGSTRAIGHT_EDIT.get(), LongstraightEditScreen::new);
 			MenuScreens.register(JunjietrafficmodModMenus.CESU_EDIT.get(), CesuEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.STARTLIMIT_EDIT_1.get(), StartlimitEdit1Screen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.STARTLIMIT_EDIT_2.get(), StartlimitEdit2Screen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.DISTANCE_EDIT.get(), DistanceEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.LENGTH_EDIT.get(), LengthEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.SECTION_EDIT.get(), SectionEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.PLACE_PREVIEW_EDIT.get(), PlacePreviewEditScreen::new);
+			MenuScreens.register(JunjietrafficmodModMenus.PLACE_PREVIEW_ADD_EDIT.get(), PlacePreviewAddEditScreen::new);
 		});
 	}
 }

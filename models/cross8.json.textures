@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "cross8": "103cross8"
+      },
+      "name": "default"
+    }
+  }
+}

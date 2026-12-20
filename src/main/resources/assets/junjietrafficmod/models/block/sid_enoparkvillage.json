@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/sidenoparkvillage",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "noparkvillage": "junjietrafficmod:block/noparkvillage",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

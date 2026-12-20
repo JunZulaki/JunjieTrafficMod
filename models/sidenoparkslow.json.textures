@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "noparkslow": "noparkslow",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

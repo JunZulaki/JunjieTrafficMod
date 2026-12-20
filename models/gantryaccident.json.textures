@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "accident": "accident"
+      },
+      "name": "default"
+    }
+  }
+}

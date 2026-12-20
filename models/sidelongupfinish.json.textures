@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "longupfinish": "longupfinish",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

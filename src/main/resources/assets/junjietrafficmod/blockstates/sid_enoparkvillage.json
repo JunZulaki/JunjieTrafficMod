@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/sid_enoparkvillage"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/sid_enoparkvillage",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/sid_enoparkvillage",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/sid_enoparkvillage",
+      "y": 270
+    }
+  }
+}

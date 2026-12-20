@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/startlimitrg",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "startlimitrg": "junjietrafficmod:block/startlimitrg"
+  },
+  "render_type": "cutout_mipped"
+}

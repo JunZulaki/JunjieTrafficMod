@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrynoturnright",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "noturnright": "junjietrafficmod:block/noturnright"
+  },
+  "render_type": "cutout_mipped"
+}

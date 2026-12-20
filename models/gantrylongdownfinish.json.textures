@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "longdownfinish": "longdownfinish"
+      },
+      "name": "default"
+    }
+  }
+}

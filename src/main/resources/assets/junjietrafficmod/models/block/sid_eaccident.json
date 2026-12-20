@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/sideaccident",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "guding": "junjietrafficmod:block/guding",
+    "accident": "junjietrafficmod:block/accident"
+  },
+  "render_type": "cutout_mipped"
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "junjietrafficmod:custom/horlongupbegin",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "longupbegin": "junjietrafficmod:block/longupbegin",
+    "side": "junjietrafficmod:block/side",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}

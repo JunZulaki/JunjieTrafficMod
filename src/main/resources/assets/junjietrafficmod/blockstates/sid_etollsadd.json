@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/sid_etollsadd"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/sid_etollsadd",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/sid_etollsadd",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/sid_etollsadd",
+      "y": 270
+    }
+  }
+}

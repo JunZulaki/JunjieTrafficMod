@@ -1,0 +1,13 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "side": "side",
+        "tollsadd": "tollsadd",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

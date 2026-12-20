@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "weighingstationroad": "weighingstationroad",
+        "guding": "guding"
+      },
+      "name": "default"
+    }
+  }
+}

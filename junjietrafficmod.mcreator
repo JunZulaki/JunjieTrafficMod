@@ -3,7 +3,7 @@
     {
       "name": "Tlight1",
       "type": "block",
-      "sortid": 5,
+      "sortid": 1,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_1",
@@ -21,7 +21,7 @@
     {
       "name": "Tlight2",
       "type": "block",
-      "sortid": 6,
+      "sortid": 2,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_2",
@@ -39,7 +39,7 @@
     {
       "name": "Tlight3",
       "type": "block",
-      "sortid": 7,
+      "sortid": 3,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_3",
@@ -57,7 +57,7 @@
     {
       "name": "Tlight4",
       "type": "block",
-      "sortid": 8,
+      "sortid": 4,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_4",
@@ -75,7 +75,7 @@
     {
       "name": "Bassblue",
       "type": "block",
-      "sortid": 9,
+      "sortid": 11,
       "compiles": true,
       "locked_code": false,
       "registry_name": "bassblue",
@@ -93,7 +93,7 @@
     {
       "name": "Basswhite",
       "type": "block",
-      "sortid": 10,
+      "sortid": 12,
       "compiles": true,
       "locked_code": false,
       "registry_name": "basswhite",
@@ -111,7 +111,7 @@
     {
       "name": "Pillarblue",
       "type": "block",
-      "sortid": 11,
+      "sortid": 13,
       "compiles": true,
       "locked_code": false,
       "registry_name": "pillarblue",
@@ -129,7 +129,7 @@
     {
       "name": "Pillarwhite",
       "type": "block",
-      "sortid": 12,
+      "sortid": 14,
       "compiles": true,
       "locked_code": false,
       "registry_name": "pillarwhite",
@@ -147,7 +147,7 @@
     {
       "name": "Hordrivetiredly",
       "type": "block",
-      "sortid": 13,
+      "sortid": 22,
       "compiles": true,
       "locked_code": false,
       "registry_name": "hordrivetiredly",
@@ -165,7 +165,7 @@
     {
       "name": "Horrearend",
       "type": "block",
-      "sortid": 14,
+      "sortid": 23,
       "compiles": true,
       "locked_code": false,
       "registry_name": "horrearend",
@@ -183,7 +183,7 @@
     {
       "name": "Horkeepspace",
       "type": "block",
-      "sortid": 15,
+      "sortid": 24,
       "compiles": true,
       "locked_code": false,
       "registry_name": "horkeepspace",
@@ -201,7 +201,7 @@
     {
       "name": "Horkeep0",
       "type": "block",
-      "sortid": 16,
+      "sortid": 53,
       "compiles": true,
       "locked_code": false,
       "registry_name": "horkeep_0",
@@ -219,7 +219,7 @@
     {
       "name": "Horkeep15",
       "type": "block",
-      "sortid": 17,
+      "sortid": 54,
       "compiles": true,
       "locked_code": false,
       "registry_name": "horkeep_15",
@@ -237,7 +237,7 @@
     {
       "name": "Horkeep30",
       "type": "block",
-      "sortid": 18,
+      "sortid": 55,
       "compiles": true,
       "locked_code": false,
       "registry_name": "horkeep_30",
@@ -255,7 +255,7 @@
     {
       "name": "Interchange2km",
       "type": "block",
-      "sortid": 19,
+      "sortid": 25,
       "compiles": true,
       "locked_code": false,
       "registry_name": "interchange_2km",
@@ -274,7 +274,7 @@
     {
       "name": "Interchange1km",
       "type": "block",
-      "sortid": 20,
+      "sortid": 26,
       "compiles": true,
       "locked_code": false,
       "registry_name": "interchange_1km",
@@ -293,7 +293,7 @@
     {
       "name": "Carmodellimitpart1",
       "type": "block",
-      "sortid": 21,
+      "sortid": 27,
       "compiles": true,
       "locked_code": false,
       "registry_name": "carmodellimitpart_1",
@@ -311,7 +311,7 @@
     {
       "name": "Start",
       "type": "procedure",
-      "sortid": 22,
+      "sortid": 260,
       "compiles": true,
       "locked_code": false,
       "registry_name": "start",
@@ -325,7 +325,7 @@
     {
       "name": "Carmodellimitpart2",
       "type": "block",
-      "sortid": 23,
+      "sortid": 28,
       "compiles": true,
       "locked_code": false,
       "registry_name": "carmodellimitpart_2",
@@ -343,7 +343,7 @@
     {
       "name": "CarmodellimitAddon",
       "type": "block",
-      "sortid": 24,
+      "sortid": 29,
       "compiles": true,
       "locked_code": false,
       "registry_name": "carmodellimit_addon",
@@ -361,7 +361,7 @@
     {
       "name": "Tlight5",
       "type": "block",
-      "sortid": 25,
+      "sortid": 5,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_5",
@@ -379,7 +379,7 @@
     {
       "name": "Tlight6",
       "type": "block",
-      "sortid": 26,
+      "sortid": 6,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_6",
@@ -397,7 +397,7 @@
     {
       "name": "TlightR",
       "type": "block",
-      "sortid": 27,
+      "sortid": 7,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_r",
@@ -415,7 +415,7 @@
     {
       "name": "TlightL1",
       "type": "block",
-      "sortid": 28,
+      "sortid": 8,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_l_1",
@@ -433,7 +433,7 @@
     {
       "name": "TlightL2",
       "type": "block",
-      "sortid": 29,
+      "sortid": 9,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_l_2",
@@ -451,7 +451,7 @@
     {
       "name": "TlightL3",
       "type": "block",
-      "sortid": 30,
+      "sortid": 10,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tlight_l_3",
@@ -469,7 +469,7 @@
     {
       "name": "PillarCross3",
       "type": "block",
-      "sortid": 31,
+      "sortid": 15,
       "compiles": true,
       "locked_code": false,
       "registry_name": "pillar_cross_3",
@@ -487,7 +487,7 @@
     {
       "name": "PillarSide",
       "type": "block",
-      "sortid": 32,
+      "sortid": 16,
       "compiles": true,
       "locked_code": false,
       "registry_name": "pillar_side",
@@ -505,7 +505,7 @@
     {
       "name": "Sidedrivetiredly",
       "type": "block",
-      "sortid": 33,
+      "sortid": 106,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sidedrivetiredly",
@@ -523,7 +523,7 @@
     {
       "name": "LoadMod",
       "type": "procedure",
-      "sortid": 34,
+      "sortid": 261,
       "compiles": true,
       "locked_code": false,
       "registry_name": "load_mod",
@@ -537,7 +537,7 @@
     {
       "name": "Siderearend",
       "type": "block",
-      "sortid": 35,
+      "sortid": 107,
       "compiles": true,
       "locked_code": false,
       "registry_name": "siderearend",
@@ -555,7 +555,7 @@
     {
       "name": "Sidekeepspace",
       "type": "block",
-      "sortid": 36,
+      "sortid": 108,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sidekeepspace",
@@ -573,7 +573,7 @@
     {
       "name": "GantryPillarBase",
       "type": "block",
-      "sortid": 37,
+      "sortid": 17,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_pillar_base",
@@ -591,7 +591,7 @@
     {
       "name": "GantryPillarHigh",
       "type": "block",
-      "sortid": 38,
+      "sortid": 18,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_pillar_high",
@@ -609,7 +609,7 @@
     {
       "name": "Exitg",
       "type": "block",
-      "sortid": 41,
+      "sortid": 186,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exitg",
@@ -628,7 +628,7 @@
     {
       "name": "Exits",
       "type": "block",
-      "sortid": 42,
+      "sortid": 187,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exits",
@@ -647,7 +647,7 @@
     {
       "name": "Exitxy",
       "type": "block",
-      "sortid": 43,
+      "sortid": 188,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exitxy",
@@ -666,7 +666,7 @@
     {
       "name": "Exitr",
       "type": "block",
-      "sortid": 44,
+      "sortid": 189,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exitr",
@@ -685,7 +685,7 @@
     {
       "name": "Exitn",
       "type": "block",
-      "sortid": 45,
+      "sortid": 190,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exitn",
@@ -704,7 +704,7 @@
     {
       "name": "Exit3km",
       "type": "block",
-      "sortid": 46,
+      "sortid": 191,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_3km",
@@ -722,7 +722,7 @@
     {
       "name": "Exit2km",
       "type": "block",
-      "sortid": 47,
+      "sortid": 192,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_2km",
@@ -740,7 +740,7 @@
     {
       "name": "Exit1km",
       "type": "block",
-      "sortid": 48,
+      "sortid": 193,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_1km",
@@ -758,7 +758,7 @@
     {
       "name": "Exit500m",
       "type": "block",
-      "sortid": 49,
+      "sortid": 194,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_500m",
@@ -776,7 +776,7 @@
     {
       "name": "Exitnow",
       "type": "block",
-      "sortid": 50,
+      "sortid": 195,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exitnow",
@@ -794,7 +794,7 @@
     {
       "name": "TextEngine",
       "type": "code",
-      "sortid": 51,
+      "sortid": 262,
       "compiles": true,
       "locked_code": true,
       "registry_name": "text_engine",
@@ -807,7 +807,7 @@
     {
       "name": "InterchangeEdit",
       "type": "gui",
-      "sortid": 52,
+      "sortid": 263,
       "compiles": true,
       "locked_code": false,
       "registry_name": "interchange_edit",
@@ -822,7 +822,7 @@
     {
       "name": "ExitGSXYedit",
       "type": "gui",
-      "sortid": 53,
+      "sortid": 264,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gsx_yedit",
@@ -837,7 +837,7 @@
     {
       "name": "ExitRedit",
       "type": "gui",
-      "sortid": 54,
+      "sortid": 265,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_redit",
@@ -852,7 +852,7 @@
     {
       "name": "ExitNedit",
       "type": "gui",
-      "sortid": 55,
+      "sortid": 266,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_nedit",
@@ -886,7 +886,7 @@
     {
       "name": "RoadNumberEdit",
       "type": "gui",
-      "sortid": 57,
+      "sortid": 267,
       "compiles": true,
       "locked_code": false,
       "registry_name": "road_number_edit",
@@ -901,7 +901,7 @@
     {
       "name": "ExpwyGedit",
       "type": "gui",
-      "sortid": 58,
+      "sortid": 268,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_gedit",
@@ -916,7 +916,7 @@
     {
       "name": "ExpwySedit",
       "type": "gui",
-      "sortid": 59,
+      "sortid": 269,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_sedit",
@@ -931,7 +931,7 @@
     {
       "name": "RoadS",
       "type": "block",
-      "sortid": 60,
+      "sortid": 57,
       "compiles": true,
       "locked_code": false,
       "registry_name": "road_s",
@@ -950,7 +950,7 @@
     {
       "name": "RoadXY",
       "type": "block",
-      "sortid": 61,
+      "sortid": 58,
       "compiles": true,
       "locked_code": false,
       "registry_name": "road_xy",
@@ -969,7 +969,7 @@
     {
       "name": "RoadSideG",
       "type": "block",
-      "sortid": 62,
+      "sortid": 109,
       "compiles": true,
       "locked_code": false,
       "registry_name": "road_side_g",
@@ -988,7 +988,7 @@
     {
       "name": "RoadSideS",
       "type": "block",
-      "sortid": 63,
+      "sortid": 110,
       "compiles": true,
       "locked_code": false,
       "registry_name": "road_side_s",
@@ -1007,7 +1007,7 @@
     {
       "name": "RoadSideXY",
       "type": "block",
-      "sortid": 64,
+      "sortid": 111,
       "compiles": true,
       "locked_code": false,
       "registry_name": "road_side_xy",
@@ -1026,7 +1026,7 @@
     {
       "name": "ExpwyG",
       "type": "block",
-      "sortid": 65,
+      "sortid": 59,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_g",
@@ -1045,7 +1045,7 @@
     {
       "name": "ExpwyS",
       "type": "block",
-      "sortid": 66,
+      "sortid": 60,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_s",
@@ -1064,7 +1064,7 @@
     {
       "name": "MileageEdit",
       "type": "gui",
-      "sortid": 68,
+      "sortid": 270,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mileage_edit",
@@ -1079,7 +1079,7 @@
     {
       "name": "MileageR",
       "type": "block",
-      "sortid": 69,
+      "sortid": 61,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mileage_r",
@@ -1098,7 +1098,7 @@
     {
       "name": "MileageRG",
       "type": "block",
-      "sortid": 70,
+      "sortid": 62,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mileage_rg",
@@ -1117,7 +1117,7 @@
     {
       "name": "MileageRS",
       "type": "block",
-      "sortid": 71,
+      "sortid": 63,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mileage_rs",
@@ -1136,7 +1136,7 @@
     {
       "name": "MileageRXY",
       "type": "block",
-      "sortid": 72,
+      "sortid": 64,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mileage_rxy",
@@ -1155,7 +1155,7 @@
     {
       "name": "MileageRN",
       "type": "block",
-      "sortid": 73,
+      "sortid": 65,
       "compiles": true,
       "locked_code": false,
       "registry_name": "mileage_rn",
@@ -1174,7 +1174,7 @@
     {
       "name": "GantryPillarTop",
       "type": "block",
-      "sortid": 74,
+      "sortid": 19,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_pillar_top",
@@ -1192,7 +1192,7 @@
     {
       "name": "LimitCar",
       "type": "block",
-      "sortid": 75,
+      "sortid": 199,
       "compiles": true,
       "locked_code": false,
       "registry_name": "limit_car",
@@ -1211,7 +1211,7 @@
     {
       "name": "GantrySpeedLimit",
       "type": "gui",
-      "sortid": 76,
+      "sortid": 271,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_speed_limit",
@@ -1226,7 +1226,7 @@
     {
       "name": "LimitTruck",
       "type": "block",
-      "sortid": 77,
+      "sortid": 200,
       "compiles": true,
       "locked_code": false,
       "registry_name": "limit_truck",
@@ -1245,7 +1245,7 @@
     {
       "name": "LimitEmergency",
       "type": "block",
-      "sortid": 78,
+      "sortid": 201,
       "compiles": true,
       "locked_code": false,
       "registry_name": "limit_emergency",
@@ -1263,7 +1263,7 @@
     {
       "name": "GantryPileNumber",
       "type": "block",
-      "sortid": 79,
+      "sortid": 202,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_pile_number",
@@ -1282,7 +1282,7 @@
     {
       "name": "GantryPileNumberEdit",
       "type": "gui",
-      "sortid": 80,
+      "sortid": 272,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_pile_number_edit",
@@ -1297,7 +1297,7 @@
     {
       "name": "EntranceE1G",
       "type": "block",
-      "sortid": 81,
+      "sortid": 112,
       "compiles": true,
       "locked_code": false,
       "registry_name": "entrance_e_1_g",
@@ -1316,7 +1316,7 @@
     {
       "name": "ExpwyEntranceG1",
       "type": "gui",
-      "sortid": 82,
+      "sortid": 273,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_entrance_g_1",
@@ -1331,7 +1331,7 @@
     {
       "name": "ExpwyEntranceS1",
       "type": "gui",
-      "sortid": 83,
+      "sortid": 274,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_entrance_s_1",
@@ -1346,7 +1346,7 @@
     {
       "name": "ExpwyEntrance2",
       "type": "gui",
-      "sortid": 84,
+      "sortid": 275,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_entrance_2",
@@ -1361,7 +1361,7 @@
     {
       "name": "EntranceE1S",
       "type": "block",
-      "sortid": 85,
+      "sortid": 113,
       "compiles": true,
       "locked_code": false,
       "registry_name": "entrance_e_1_s",
@@ -1380,7 +1380,7 @@
     {
       "name": "EntranceE2",
       "type": "block",
-      "sortid": 86,
+      "sortid": 114,
       "compiles": true,
       "locked_code": false,
       "registry_name": "entrance_e_2",
@@ -1399,7 +1399,7 @@
     {
       "name": "EntranceE3500m",
       "type": "block",
-      "sortid": 87,
+      "sortid": 115,
       "compiles": true,
       "locked_code": false,
       "registry_name": "entrance_e_3500m",
@@ -1417,7 +1417,7 @@
     {
       "name": "EntranceE3r",
       "type": "block",
-      "sortid": 88,
+      "sortid": 116,
       "compiles": true,
       "locked_code": false,
       "registry_name": "entrance_e_3r",
@@ -1435,7 +1435,7 @@
     {
       "name": "EntranceE3l",
       "type": "block",
-      "sortid": 89,
+      "sortid": 117,
       "compiles": true,
       "locked_code": false,
       "registry_name": "entrance_e_3l",
@@ -1453,7 +1453,7 @@
     {
       "name": "Fwq1",
       "type": "block",
-      "sortid": 92,
+      "sortid": 118,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fwq_1",
@@ -1471,7 +1471,7 @@
     {
       "name": "Fwq21",
       "type": "block",
-      "sortid": 93,
+      "sortid": 119,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fwq_21",
@@ -1490,7 +1490,7 @@
     {
       "name": "Fwq22",
       "type": "block",
-      "sortid": 94,
+      "sortid": 120,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fwq_22",
@@ -1509,7 +1509,7 @@
     {
       "name": "Fwq21Edit",
       "type": "gui",
-      "sortid": 96,
+      "sortid": 276,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fwq_21_edit",
@@ -1524,7 +1524,7 @@
     {
       "name": "Fwq22Edit",
       "type": "gui",
-      "sortid": 97,
+      "sortid": 277,
       "compiles": true,
       "locked_code": false,
       "registry_name": "fwq_22_edit",
@@ -1539,7 +1539,7 @@
     {
       "name": "LeftArrow",
       "type": "block",
-      "sortid": 98,
+      "sortid": 66,
       "compiles": true,
       "locked_code": false,
       "registry_name": "left_arrow",
@@ -1557,7 +1557,7 @@
     {
       "name": "LeftArrowSide",
       "type": "block",
-      "sortid": 99,
+      "sortid": 121,
       "compiles": true,
       "locked_code": false,
       "registry_name": "left_arrow_side",
@@ -1575,7 +1575,7 @@
     {
       "name": "RightArrow",
       "type": "block",
-      "sortid": 100,
+      "sortid": 67,
       "compiles": true,
       "locked_code": false,
       "registry_name": "right_arrow",
@@ -1593,7 +1593,7 @@
     {
       "name": "RightArrowSide",
       "type": "block",
-      "sortid": 101,
+      "sortid": 122,
       "compiles": true,
       "locked_code": false,
       "registry_name": "right_arrow_side",
@@ -1611,7 +1611,7 @@
     {
       "name": "StraightArrow",
       "type": "block",
-      "sortid": 102,
+      "sortid": 68,
       "compiles": true,
       "locked_code": false,
       "registry_name": "straight_arrow",
@@ -1629,7 +1629,7 @@
     {
       "name": "StraightArrowSide",
       "type": "block",
-      "sortid": 103,
+      "sortid": 123,
       "compiles": true,
       "locked_code": false,
       "registry_name": "straight_arrow_side",
@@ -1647,7 +1647,7 @@
     {
       "name": "GantryExpwyGEdit",
       "type": "gui",
-      "sortid": 105,
+      "sortid": 278,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_expwy_g_edit",
@@ -1662,7 +1662,7 @@
     {
       "name": "GantryExpwySEdit",
       "type": "gui",
-      "sortid": 106,
+      "sortid": 279,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_expwy_s_edit",
@@ -1677,7 +1677,7 @@
     {
       "name": "GantryExpwyGnumber",
       "type": "block",
-      "sortid": 107,
+      "sortid": 203,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_expwy_gnumber",
@@ -1696,7 +1696,7 @@
     {
       "name": "GantryExpwySnumber",
       "type": "block",
-      "sortid": 108,
+      "sortid": 204,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_expwy_snumber",
@@ -1715,7 +1715,7 @@
     {
       "name": "GantryExpwyBegin",
       "type": "block",
-      "sortid": 109,
+      "sortid": 205,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_expwy_begin",
@@ -1733,7 +1733,7 @@
     {
       "name": "GantryExpwyEnd",
       "type": "block",
-      "sortid": 110,
+      "sortid": 206,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_expwy_end",
@@ -1751,7 +1751,7 @@
     {
       "name": "InterchangeA1",
       "type": "block",
-      "sortid": 111,
+      "sortid": 30,
       "compiles": true,
       "locked_code": false,
       "registry_name": "interchange_a_1",
@@ -1770,7 +1770,7 @@
     {
       "name": "InterchangeInfoEdit",
       "type": "gui",
-      "sortid": 112,
+      "sortid": 280,
       "compiles": true,
       "locked_code": false,
       "registry_name": "interchange_info_edit",
@@ -1785,7 +1785,7 @@
     {
       "name": "InterchangeA2",
       "type": "block",
-      "sortid": 113,
+      "sortid": 31,
       "compiles": true,
       "locked_code": false,
       "registry_name": "interchange_a_2",
@@ -1804,7 +1804,7 @@
     {
       "name": "InterchangeB1",
       "type": "block",
-      "sortid": 114,
+      "sortid": 32,
       "compiles": true,
       "locked_code": false,
       "registry_name": "interchange_b_1",
@@ -1823,7 +1823,7 @@
     {
       "name": "InterchangeB2",
       "type": "block",
-      "sortid": 115,
+      "sortid": 33,
       "compiles": true,
       "locked_code": false,
       "registry_name": "interchange_b_2",
@@ -1842,7 +1842,7 @@
     {
       "name": "Seatbelt",
       "type": "block",
-      "sortid": 116,
+      "sortid": 69,
       "compiles": true,
       "locked_code": false,
       "registry_name": "seatbelt",
@@ -1860,7 +1860,7 @@
     {
       "name": "HORplacereport",
       "type": "block",
-      "sortid": 117,
+      "sortid": 34,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rplacereport",
@@ -1879,7 +1879,7 @@
     {
       "name": "PlaceReport",
       "type": "gui",
-      "sortid": 118,
+      "sortid": 281,
       "compiles": true,
       "locked_code": false,
       "registry_name": "place_report",
@@ -1894,7 +1894,7 @@
     {
       "name": "StrictRoadEdit",
       "type": "gui",
-      "sortid": 119,
+      "sortid": 282,
       "compiles": true,
       "locked_code": false,
       "registry_name": "strict_road_edit",
@@ -1909,7 +1909,7 @@
     {
       "name": "StrictRoad",
       "type": "block",
-      "sortid": 120,
+      "sortid": 70,
       "compiles": true,
       "locked_code": false,
       "registry_name": "strict_road",
@@ -1928,7 +1928,7 @@
     {
       "name": "SIDEcross1",
       "type": "block",
-      "sortid": 121,
+      "sortid": 124,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ecross_1",
@@ -1947,7 +1947,7 @@
     {
       "name": "CrossEdit",
       "type": "gui",
-      "sortid": 122,
+      "sortid": 283,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cross_edit",
@@ -1962,7 +1962,7 @@
     {
       "name": "SIDEcross2",
       "type": "block",
-      "sortid": 123,
+      "sortid": 125,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ecross_2",
@@ -1981,7 +1981,7 @@
     {
       "name": "SIDEcross3",
       "type": "block",
-      "sortid": 124,
+      "sortid": 126,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ecross_3",
@@ -2000,7 +2000,7 @@
     {
       "name": "SIDEcross4",
       "type": "block",
-      "sortid": 125,
+      "sortid": 127,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ecross_4",
@@ -2019,7 +2019,7 @@
     {
       "name": "SIDEnophone",
       "type": "block",
-      "sortid": 126,
+      "sortid": 128,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_enophone",
@@ -2037,7 +2037,7 @@
     {
       "name": "SIDEtollgate500m",
       "type": "block",
-      "sortid": 127,
+      "sortid": 196,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_etollgate_500m",
@@ -2055,7 +2055,7 @@
     {
       "name": "SIDEtollgate0m",
       "type": "block",
-      "sortid": 128,
+      "sortid": 197,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_etollgate_0m",
@@ -2091,7 +2091,7 @@
     {
       "name": "ExitNumberEdit",
       "type": "gui",
-      "sortid": 130,
+      "sortid": 284,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_number_edit",
@@ -2106,7 +2106,7 @@
     {
       "name": "BarrierEdit",
       "type": "gui",
-      "sortid": 131,
+      "sortid": 285,
       "compiles": true,
       "locked_code": false,
       "registry_name": "barrier_edit",
@@ -2121,7 +2121,7 @@
     {
       "name": "TunnelEdit",
       "type": "gui",
-      "sortid": 132,
+      "sortid": 286,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tunnel_edit",
@@ -2136,7 +2136,7 @@
     {
       "name": "SIDEbarrier",
       "type": "block",
-      "sortid": 133,
+      "sortid": 130,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ebarrier",
@@ -2155,7 +2155,7 @@
     {
       "name": "SIDEtunnel",
       "type": "block",
-      "sortid": 134,
+      "sortid": 131,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_etunnel",
@@ -2174,7 +2174,7 @@
     {
       "name": "SIDEexitnumber",
       "type": "block",
-      "sortid": 135,
+      "sortid": 198,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eexitnumber",
@@ -2193,7 +2193,7 @@
     {
       "name": "Exitplacereport",
       "type": "gui",
-      "sortid": 137,
+      "sortid": 287,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exitplacereport",
@@ -2208,7 +2208,7 @@
     {
       "name": "BridgeEdit",
       "type": "gui",
-      "sortid": 138,
+      "sortid": 288,
       "compiles": true,
       "locked_code": false,
       "registry_name": "bridge_edit",
@@ -2223,7 +2223,7 @@
     {
       "name": "NextexitEdit",
       "type": "gui",
-      "sortid": 139,
+      "sortid": 289,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nextexit_edit",
@@ -2238,7 +2238,7 @@
     {
       "name": "ExpwyExportReportEdit",
       "type": "gui",
-      "sortid": 140,
+      "sortid": 290,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_export_report_edit",
@@ -2253,7 +2253,7 @@
     {
       "name": "IntergoingEdit",
       "type": "gui",
-      "sortid": 141,
+      "sortid": 291,
       "compiles": true,
       "locked_code": false,
       "registry_name": "intergoing_edit",
@@ -2268,7 +2268,7 @@
     {
       "name": "Cross1",
       "type": "block",
-      "sortid": 142,
+      "sortid": 207,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cross_1",
@@ -2286,7 +2286,7 @@
     {
       "name": "Cross2",
       "type": "block",
-      "sortid": 143,
+      "sortid": 209,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cross_2",
@@ -2304,7 +2304,7 @@
     {
       "name": "Cross3",
       "type": "block",
-      "sortid": 144,
+      "sortid": 210,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cross_3",
@@ -2322,7 +2322,7 @@
     {
       "name": "Cross4",
       "type": "block",
-      "sortid": 145,
+      "sortid": 211,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cross_4",
@@ -2340,7 +2340,7 @@
     {
       "name": "Cross5",
       "type": "block",
-      "sortid": 146,
+      "sortid": 212,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cross_5",
@@ -2358,7 +2358,7 @@
     {
       "name": "Cross6",
       "type": "block",
-      "sortid": 147,
+      "sortid": 213,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cross_6",
@@ -2376,7 +2376,7 @@
     {
       "name": "Cross7",
       "type": "block",
-      "sortid": 148,
+      "sortid": 214,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cross_7",
@@ -2394,7 +2394,7 @@
     {
       "name": "Tip1",
       "type": "block",
-      "sortid": 149,
+      "sortid": 71,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_1",
@@ -2412,7 +2412,7 @@
     {
       "name": "Tip2",
       "type": "block",
-      "sortid": 150,
+      "sortid": 72,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_2",
@@ -2430,7 +2430,7 @@
     {
       "name": "Tip3",
       "type": "block",
-      "sortid": 151,
+      "sortid": 73,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_3",
@@ -2448,7 +2448,7 @@
     {
       "name": "Tip4",
       "type": "block",
-      "sortid": 152,
+      "sortid": 74,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_4",
@@ -2466,7 +2466,7 @@
     {
       "name": "Tip5",
       "type": "block",
-      "sortid": 153,
+      "sortid": 75,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_5",
@@ -2484,7 +2484,7 @@
     {
       "name": "Tip6",
       "type": "block",
-      "sortid": 154,
+      "sortid": 76,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_6",
@@ -2502,7 +2502,7 @@
     {
       "name": "Tip7",
       "type": "block",
-      "sortid": 155,
+      "sortid": 77,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_7",
@@ -2520,7 +2520,7 @@
     {
       "name": "Tip8",
       "type": "block",
-      "sortid": 156,
+      "sortid": 78,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_8",
@@ -2538,7 +2538,7 @@
     {
       "name": "Tip9",
       "type": "block",
-      "sortid": 157,
+      "sortid": 79,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_9",
@@ -2556,7 +2556,7 @@
     {
       "name": "Tip10",
       "type": "block",
-      "sortid": 158,
+      "sortid": 80,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_10",
@@ -2574,7 +2574,7 @@
     {
       "name": "Tip11",
       "type": "block",
-      "sortid": 159,
+      "sortid": 81,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_11",
@@ -2592,7 +2592,7 @@
     {
       "name": "Tip12",
       "type": "block",
-      "sortid": 160,
+      "sortid": 82,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_12",
@@ -2610,7 +2610,7 @@
     {
       "name": "Tip13",
       "type": "block",
-      "sortid": 161,
+      "sortid": 83,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_13",
@@ -2628,7 +2628,7 @@
     {
       "name": "Tip14",
       "type": "block",
-      "sortid": 162,
+      "sortid": 84,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tip_14",
@@ -2646,7 +2646,7 @@
     {
       "name": "WaterProtect1",
       "type": "block",
-      "sortid": 163,
+      "sortid": 132,
       "compiles": true,
       "locked_code": false,
       "registry_name": "water_protect_1",
@@ -2664,7 +2664,7 @@
     {
       "name": "WaterProtect2",
       "type": "block",
-      "sortid": 164,
+      "sortid": 133,
       "compiles": true,
       "locked_code": false,
       "registry_name": "water_protect_2",
@@ -2682,7 +2682,7 @@
     {
       "name": "WaterProtect3",
       "type": "block",
-      "sortid": 165,
+      "sortid": 134,
       "compiles": true,
       "locked_code": false,
       "registry_name": "water_protect_3",
@@ -2700,7 +2700,7 @@
     {
       "name": "WaterProtect4",
       "type": "block",
-      "sortid": 166,
+      "sortid": 135,
       "compiles": true,
       "locked_code": false,
       "registry_name": "water_protect_4",
@@ -2718,7 +2718,7 @@
     {
       "name": "Guo3noout",
       "type": "block",
-      "sortid": 167,
+      "sortid": 85,
       "compiles": true,
       "locked_code": false,
       "registry_name": "guo_3noout",
@@ -2736,7 +2736,7 @@
     {
       "name": "Truckright",
       "type": "block",
-      "sortid": 168,
+      "sortid": 136,
       "compiles": true,
       "locked_code": false,
       "registry_name": "truckright",
@@ -2754,7 +2754,7 @@
     {
       "name": "Callphone1",
       "type": "block",
-      "sortid": 169,
+      "sortid": 86,
       "compiles": true,
       "locked_code": false,
       "registry_name": "callphone_1",
@@ -2772,7 +2772,7 @@
     {
       "name": "Callphone2",
       "type": "block",
-      "sortid": 170,
+      "sortid": 87,
       "compiles": true,
       "locked_code": false,
       "registry_name": "callphone_2",
@@ -2790,7 +2790,7 @@
     {
       "name": "BadWeather",
       "type": "block",
-      "sortid": 171,
+      "sortid": 137,
       "compiles": true,
       "locked_code": false,
       "registry_name": "bad_weather",
@@ -2808,7 +2808,7 @@
     {
       "name": "LandSlideArea",
       "type": "block",
-      "sortid": 172,
+      "sortid": 138,
       "compiles": true,
       "locked_code": false,
       "registry_name": "land_slide_area",
@@ -2826,7 +2826,7 @@
     {
       "name": "Bridge",
       "type": "block",
-      "sortid": 173,
+      "sortid": 139,
       "compiles": true,
       "locked_code": false,
       "registry_name": "bridge",
@@ -2845,7 +2845,7 @@
     {
       "name": "Exitreport",
       "type": "block",
-      "sortid": 174,
+      "sortid": 140,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exitreport",
@@ -2864,7 +2864,7 @@
     {
       "name": "Nextexit",
       "type": "block",
-      "sortid": 175,
+      "sortid": 141,
       "compiles": true,
       "locked_code": false,
       "registry_name": "nextexit",
@@ -2883,7 +2883,7 @@
     {
       "name": "StrictRoad2",
       "type": "block",
-      "sortid": 176,
+      "sortid": 88,
       "compiles": true,
       "locked_code": false,
       "registry_name": "strict_road_2",
@@ -2902,7 +2902,7 @@
     {
       "name": "ServiceAreaEntrance",
       "type": "block",
-      "sortid": 177,
+      "sortid": 89,
       "compiles": true,
       "locked_code": false,
       "registry_name": "service_area_entrance",
@@ -2921,7 +2921,7 @@
     {
       "name": "ServiceAreaEdit",
       "type": "gui",
-      "sortid": 178,
+      "sortid": 292,
       "compiles": true,
       "locked_code": false,
       "registry_name": "service_area_edit",
@@ -2936,7 +2936,7 @@
     {
       "name": "ExitNumberShow",
       "type": "block",
-      "sortid": 179,
+      "sortid": 90,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_number_show",
@@ -2955,7 +2955,7 @@
     {
       "name": "ExpwyExitStraight",
       "type": "block",
-      "sortid": 180,
+      "sortid": 142,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_exit_straight",
@@ -2974,7 +2974,7 @@
     {
       "name": "ExpwyExitRight",
       "type": "block",
-      "sortid": 181,
+      "sortid": 143,
       "compiles": true,
       "locked_code": false,
       "registry_name": "expwy_exit_right",
@@ -2993,7 +2993,7 @@
     {
       "name": "RoadExitStraight",
       "type": "block",
-      "sortid": 182,
+      "sortid": 144,
       "compiles": true,
       "locked_code": false,
       "registry_name": "road_exit_straight",
@@ -3012,7 +3012,7 @@
     {
       "name": "RoadExitRight",
       "type": "block",
-      "sortid": 183,
+      "sortid": 145,
       "compiles": true,
       "locked_code": false,
       "registry_name": "road_exit_right",
@@ -3031,7 +3031,7 @@
     {
       "name": "GantryGInterStraight",
       "type": "block",
-      "sortid": 184,
+      "sortid": 215,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_g_inter_straight",
@@ -3050,7 +3050,7 @@
     {
       "name": "GantryGInterRight",
       "type": "block",
-      "sortid": 185,
+      "sortid": 216,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_g_inter_right",
@@ -3069,7 +3069,7 @@
     {
       "name": "GantryGInterLeft",
       "type": "block",
-      "sortid": 186,
+      "sortid": 217,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_g_inter_left",
@@ -3088,7 +3088,7 @@
     {
       "name": "GantrySInterStraight",
       "type": "block",
-      "sortid": 187,
+      "sortid": 218,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_s_inter_straight",
@@ -3107,7 +3107,7 @@
     {
       "name": "GantrySInterRight",
       "type": "block",
-      "sortid": 188,
+      "sortid": 219,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_s_inter_right",
@@ -3126,7 +3126,7 @@
     {
       "name": "GantrySInterLeft",
       "type": "block",
-      "sortid": 189,
+      "sortid": 220,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_s_inter_left",
@@ -3145,7 +3145,7 @@
     {
       "name": "PillarCross4",
       "type": "block",
-      "sortid": 190,
+      "sortid": 20,
       "compiles": true,
       "locked_code": false,
       "registry_name": "pillar_cross_4",
@@ -3163,7 +3163,7 @@
     {
       "name": "TabPillar",
       "type": "tab",
-      "sortid": 191,
+      "sortid": 293,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tab_pillar",
@@ -3175,7 +3175,7 @@
     {
       "name": "TabTLight",
       "type": "tab",
-      "sortid": 192,
+      "sortid": 294,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tab_t_light",
@@ -3187,7 +3187,7 @@
     {
       "name": "PillarCrossT",
       "type": "block",
-      "sortid": 193,
+      "sortid": 21,
       "compiles": true,
       "locked_code": false,
       "registry_name": "pillar_cross_t",
@@ -3205,7 +3205,7 @@
     {
       "name": "Exit231",
       "type": "block",
-      "sortid": 194,
+      "sortid": 146,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_231",
@@ -3224,7 +3224,7 @@
     {
       "name": "TabPillarSign",
       "type": "tab",
-      "sortid": 195,
+      "sortid": 295,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tab_pillar_sign",
@@ -3236,7 +3236,7 @@
     {
       "name": "Exit23Edit",
       "type": "gui",
-      "sortid": 196,
+      "sortid": 296,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_23_edit",
@@ -3251,7 +3251,7 @@
     {
       "name": "Exit232",
       "type": "block",
-      "sortid": 197,
+      "sortid": 147,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_232",
@@ -3270,7 +3270,7 @@
     {
       "name": "Exit233",
       "type": "block",
-      "sortid": 198,
+      "sortid": 148,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_233",
@@ -3289,7 +3289,7 @@
     {
       "name": "Exit234",
       "type": "block",
-      "sortid": 199,
+      "sortid": 149,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_234",
@@ -3308,7 +3308,7 @@
     {
       "name": "Exit235",
       "type": "block",
-      "sortid": 200,
+      "sortid": 150,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_235",
@@ -3327,7 +3327,7 @@
     {
       "name": "Exit236",
       "type": "block",
-      "sortid": 201,
+      "sortid": 151,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_236",
@@ -3346,7 +3346,7 @@
     {
       "name": "Exit237",
       "type": "block",
-      "sortid": 202,
+      "sortid": 152,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_237",
@@ -3365,7 +3365,7 @@
     {
       "name": "Exit238",
       "type": "block",
-      "sortid": 203,
+      "sortid": 153,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_238",
@@ -3384,7 +3384,7 @@
     {
       "name": "ExitGantry231",
       "type": "block",
-      "sortid": 204,
+      "sortid": 221,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gantry_231",
@@ -3403,7 +3403,7 @@
     {
       "name": "ExitGantry232",
       "type": "block",
-      "sortid": 205,
+      "sortid": 222,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gantry_232",
@@ -3422,7 +3422,7 @@
     {
       "name": "ExitGantry233",
       "type": "block",
-      "sortid": 206,
+      "sortid": 223,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gantry_233",
@@ -3441,7 +3441,7 @@
     {
       "name": "ExitGantry234",
       "type": "block",
-      "sortid": 207,
+      "sortid": 224,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gantry_234",
@@ -3460,7 +3460,7 @@
     {
       "name": "ExitGantry235",
       "type": "block",
-      "sortid": 208,
+      "sortid": 225,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gantry_235",
@@ -3479,7 +3479,7 @@
     {
       "name": "ExitGantry236",
       "type": "block",
-      "sortid": 209,
+      "sortid": 226,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gantry_236",
@@ -3498,7 +3498,7 @@
     {
       "name": "ExitGantry237",
       "type": "block",
-      "sortid": 210,
+      "sortid": 227,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gantry_237",
@@ -3517,7 +3517,7 @@
     {
       "name": "ExitGantry238",
       "type": "block",
-      "sortid": 211,
+      "sortid": 228,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_gantry_238",
@@ -3536,7 +3536,7 @@
     {
       "name": "ExitNow231",
       "type": "block",
-      "sortid": 212,
+      "sortid": 154,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_231",
@@ -3555,7 +3555,7 @@
     {
       "name": "ExitNow23Edit",
       "type": "gui",
-      "sortid": 213,
+      "sortid": 297,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_23_edit",
@@ -3570,7 +3570,7 @@
     {
       "name": "ExitNow232",
       "type": "block",
-      "sortid": 214,
+      "sortid": 155,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_232",
@@ -3589,7 +3589,7 @@
     {
       "name": "ExitNow233",
       "type": "block",
-      "sortid": 215,
+      "sortid": 156,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_233",
@@ -3608,7 +3608,7 @@
     {
       "name": "ExitNow234",
       "type": "block",
-      "sortid": 216,
+      "sortid": 157,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_234",
@@ -3627,7 +3627,7 @@
     {
       "name": "ExitNow235",
       "type": "block",
-      "sortid": 217,
+      "sortid": 158,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_235",
@@ -3646,7 +3646,7 @@
     {
       "name": "ExitNow236",
       "type": "block",
-      "sortid": 218,
+      "sortid": 159,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_236",
@@ -3665,7 +3665,7 @@
     {
       "name": "ExitNow237",
       "type": "block",
-      "sortid": 219,
+      "sortid": 160,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_237",
@@ -3684,7 +3684,7 @@
     {
       "name": "ExitNow238",
       "type": "block",
-      "sortid": 220,
+      "sortid": 161,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_238",
@@ -3703,7 +3703,7 @@
     {
       "name": "TabGantrySign",
       "type": "tab",
-      "sortid": 221,
+      "sortid": 298,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tab_gantry_sign",
@@ -3715,7 +3715,7 @@
     {
       "name": "ExitNowGantry231",
       "type": "block",
-      "sortid": 222,
+      "sortid": 229,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_gantry_231",
@@ -3734,7 +3734,7 @@
     {
       "name": "ExitNowGantry232",
       "type": "block",
-      "sortid": 223,
+      "sortid": 230,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_gantry_232",
@@ -3753,7 +3753,7 @@
     {
       "name": "ExitNowGantry233",
       "type": "block",
-      "sortid": 224,
+      "sortid": 231,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_gantry_233",
@@ -3772,7 +3772,7 @@
     {
       "name": "ExitNowGantry234",
       "type": "block",
-      "sortid": 225,
+      "sortid": 232,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_gantry_234",
@@ -3791,7 +3791,7 @@
     {
       "name": "ExitNowGantry235",
       "type": "block",
-      "sortid": 226,
+      "sortid": 233,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_gantry_235",
@@ -3810,7 +3810,7 @@
     {
       "name": "ExitNowGantry236",
       "type": "block",
-      "sortid": 227,
+      "sortid": 234,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_gantry_236",
@@ -3829,7 +3829,7 @@
     {
       "name": "ExitNowGantry237",
       "type": "block",
-      "sortid": 228,
+      "sortid": 235,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_gantry_237",
@@ -3848,7 +3848,7 @@
     {
       "name": "ExitNowGantry238",
       "type": "block",
-      "sortid": 229,
+      "sortid": 236,
       "compiles": true,
       "locked_code": false,
       "registry_name": "exit_now_gantry_238",
@@ -3867,7 +3867,7 @@
     {
       "name": "TabHor1Sign",
       "type": "tab",
-      "sortid": 230,
+      "sortid": 299,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tab_hor_1_sign",
@@ -3879,7 +3879,7 @@
     {
       "name": "TabHor2Sign",
       "type": "tab",
-      "sortid": 231,
+      "sortid": 300,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tab_hor_2_sign",
@@ -3891,7 +3891,7 @@
     {
       "name": "TabDelete",
       "type": "tab",
-      "sortid": 232,
+      "sortid": 301,
       "compiles": true,
       "locked_code": false,
       "registry_name": "tab_delete",
@@ -3903,7 +3903,7 @@
     {
       "name": "GantryExitnumber0",
       "type": "block",
-      "sortid": 233,
+      "sortid": 237,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_exitnumber_0",
@@ -3922,7 +3922,7 @@
     {
       "name": "GantryExitnumberA",
       "type": "block",
-      "sortid": 234,
+      "sortid": 238,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_exitnumber_a",
@@ -3941,7 +3941,7 @@
     {
       "name": "GantryExitnumberB",
       "type": "block",
-      "sortid": 235,
+      "sortid": 239,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_exitnumber_b",
@@ -3960,7 +3960,7 @@
     {
       "name": "HorExitnumber0",
       "type": "block",
-      "sortid": 236,
+      "sortid": 35,
       "compiles": true,
       "locked_code": false,
       "registry_name": "hor_exitnumber_0",
@@ -3979,7 +3979,7 @@
     {
       "name": "HorExitnumberA",
       "type": "block",
-      "sortid": 237,
+      "sortid": 36,
       "compiles": true,
       "locked_code": false,
       "registry_name": "hor_exitnumber_a",
@@ -3998,7 +3998,7 @@
     {
       "name": "HorExitnumberB",
       "type": "block",
-      "sortid": 238,
+      "sortid": 37,
       "compiles": true,
       "locked_code": false,
       "registry_name": "hor_exitnumber_b",
@@ -4017,7 +4017,7 @@
     {
       "name": "SideExitnumber0",
       "type": "block",
-      "sortid": 239,
+      "sortid": 162,
       "compiles": true,
       "locked_code": false,
       "registry_name": "side_exitnumber_0",
@@ -4036,7 +4036,7 @@
     {
       "name": "SideExitnumberA",
       "type": "block",
-      "sortid": 240,
+      "sortid": 163,
       "compiles": true,
       "locked_code": false,
       "registry_name": "side_exitnumber_a",
@@ -4055,7 +4055,7 @@
     {
       "name": "SideExitnumberB",
       "type": "block",
-      "sortid": 241,
+      "sortid": 164,
       "compiles": true,
       "locked_code": false,
       "registry_name": "side_exitnumber_b",
@@ -4074,7 +4074,7 @@
     {
       "name": "Ah",
       "type": "block",
-      "sortid": 242,
+      "sortid": 91,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ah",
@@ -4093,7 +4093,7 @@
     {
       "name": "Direction1",
       "type": "block",
-      "sortid": 243,
+      "sortid": 92,
       "compiles": true,
       "locked_code": false,
       "registry_name": "direction_1",
@@ -4112,7 +4112,7 @@
     {
       "name": "Direction2",
       "type": "block",
-      "sortid": 244,
+      "sortid": 93,
       "compiles": true,
       "locked_code": false,
       "registry_name": "direction_2",
@@ -4131,7 +4131,7 @@
     {
       "name": "Direction3",
       "type": "block",
-      "sortid": 245,
+      "sortid": 94,
       "compiles": true,
       "locked_code": false,
       "registry_name": "direction_3",
@@ -4150,7 +4150,7 @@
     {
       "name": "HOR12",
       "type": "block",
-      "sortid": 246,
+      "sortid": 38,
       "compiles": true,
       "locked_code": false,
       "registry_name": "hor_12",
@@ -4168,7 +4168,7 @@
     {
       "name": "HORahfm",
       "type": "block",
-      "sortid": 247,
+      "sortid": 39,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rahfm",
@@ -4186,7 +4186,7 @@
     {
       "name": "SIDEahfm",
       "type": "block",
-      "sortid": 248,
+      "sortid": 165,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eahfm",
@@ -4204,7 +4204,7 @@
     {
       "name": "SIDE12",
       "type": "block",
-      "sortid": 249,
+      "sortid": 166,
       "compiles": true,
       "locked_code": false,
       "registry_name": "side_12",
@@ -4222,7 +4222,7 @@
     {
       "name": "DirectionEdit",
       "type": "gui",
-      "sortid": 250,
+      "sortid": 302,
       "compiles": true,
       "locked_code": false,
       "registry_name": "direction_edit",
@@ -4237,7 +4237,7 @@
     {
       "name": "OverpassEdit",
       "type": "gui",
-      "sortid": 251,
+      "sortid": 303,
       "compiles": true,
       "locked_code": false,
       "registry_name": "overpass_edit",
@@ -4252,7 +4252,7 @@
     {
       "name": "LongstraightEdit",
       "type": "gui",
-      "sortid": 252,
+      "sortid": 304,
       "compiles": true,
       "locked_code": false,
       "registry_name": "longstraight_edit",
@@ -4267,7 +4267,7 @@
     {
       "name": "Miniexitl100",
       "type": "block",
-      "sortid": 253,
+      "sortid": 95,
       "compiles": true,
       "locked_code": false,
       "registry_name": "miniexitl_100",
@@ -4285,7 +4285,7 @@
     {
       "name": "Miniexitl200",
       "type": "block",
-      "sortid": 254,
+      "sortid": 96,
       "compiles": true,
       "locked_code": false,
       "registry_name": "miniexitl_200",
@@ -4303,7 +4303,7 @@
     {
       "name": "Miniexitl300",
       "type": "block",
-      "sortid": 255,
+      "sortid": 97,
       "compiles": true,
       "locked_code": false,
       "registry_name": "miniexitl_300",
@@ -4321,7 +4321,7 @@
     {
       "name": "Miniexitr100",
       "type": "block",
-      "sortid": 256,
+      "sortid": 98,
       "compiles": true,
       "locked_code": false,
       "registry_name": "miniexitr_100",
@@ -4339,7 +4339,7 @@
     {
       "name": "Miniexitr200",
       "type": "block",
-      "sortid": 257,
+      "sortid": 99,
       "compiles": true,
       "locked_code": false,
       "registry_name": "miniexitr_200",
@@ -4357,7 +4357,7 @@
     {
       "name": "Miniexitr300",
       "type": "block",
-      "sortid": 258,
+      "sortid": 100,
       "compiles": true,
       "locked_code": false,
       "registry_name": "miniexitr_300",
@@ -4375,7 +4375,7 @@
     {
       "name": "Cesuahead",
       "type": "block",
-      "sortid": 259,
+      "sortid": 101,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cesuahead",
@@ -4393,7 +4393,7 @@
     {
       "name": "Cesubegin",
       "type": "block",
-      "sortid": 260,
+      "sortid": 102,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cesubegin",
@@ -4411,7 +4411,7 @@
     {
       "name": "Cesufinish",
       "type": "block",
-      "sortid": 261,
+      "sortid": 103,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cesufinish",
@@ -4429,7 +4429,7 @@
     {
       "name": "Cesulength",
       "type": "block",
-      "sortid": 262,
+      "sortid": 104,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cesulength",
@@ -4448,7 +4448,7 @@
     {
       "name": "Diaotouahead",
       "type": "block",
-      "sortid": 263,
+      "sortid": 40,
       "compiles": true,
       "locked_code": false,
       "registry_name": "diaotouahead",
@@ -4466,7 +4466,7 @@
     {
       "name": "Diaotounow",
       "type": "block",
-      "sortid": 264,
+      "sortid": 105,
       "compiles": true,
       "locked_code": false,
       "registry_name": "diaotounow",
@@ -4484,7 +4484,7 @@
     {
       "name": "SIDEpbs2",
       "type": "block",
-      "sortid": 265,
+      "sortid": 167,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_epbs_2",
@@ -4502,7 +4502,7 @@
     {
       "name": "SIDEpbs1",
       "type": "block",
-      "sortid": 266,
+      "sortid": 168,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_epbs_1",
@@ -4520,7 +4520,7 @@
     {
       "name": "SIDEpbs500",
       "type": "block",
-      "sortid": 267,
+      "sortid": 169,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_epbs_500",
@@ -4538,7 +4538,7 @@
     {
       "name": "HORpbs2",
       "type": "block",
-      "sortid": 268,
+      "sortid": 41,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rpbs_2",
@@ -4556,7 +4556,7 @@
     {
       "name": "HORpbs1",
       "type": "block",
-      "sortid": 269,
+      "sortid": 42,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rpbs_1",
@@ -4574,7 +4574,7 @@
     {
       "name": "HORpbs500",
       "type": "block",
-      "sortid": 270,
+      "sortid": 43,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rpbs_500",
@@ -4592,7 +4592,7 @@
     {
       "name": "GANTRYpbs2",
       "type": "block",
-      "sortid": 271,
+      "sortid": 240,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ypbs_2",
@@ -4610,7 +4610,7 @@
     {
       "name": "GANTRYpbs1",
       "type": "block",
-      "sortid": 272,
+      "sortid": 241,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ypbs_1",
@@ -4628,7 +4628,7 @@
     {
       "name": "GANTRYpbs500",
       "type": "block",
-      "sortid": 273,
+      "sortid": 242,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ypbs_500",
@@ -4646,7 +4646,7 @@
     {
       "name": "SIDEbixian1",
       "type": "block",
-      "sortid": 274,
+      "sortid": 170,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ebixian_1",
@@ -4664,7 +4664,7 @@
     {
       "name": "SIDEbixian500",
       "type": "block",
-      "sortid": 275,
+      "sortid": 171,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ebixian_500",
@@ -4682,7 +4682,7 @@
     {
       "name": "SIDEbixiannow",
       "type": "block",
-      "sortid": 276,
+      "sortid": 172,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ebixiannow",
@@ -4700,7 +4700,7 @@
     {
       "name": "HORbixian1",
       "type": "block",
-      "sortid": 277,
+      "sortid": 44,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rbixian_1",
@@ -4718,7 +4718,7 @@
     {
       "name": "HORbixian500",
       "type": "block",
-      "sortid": 278,
+      "sortid": 45,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rbixian_500",
@@ -4736,7 +4736,7 @@
     {
       "name": "HORbixiannow",
       "type": "block",
-      "sortid": 279,
+      "sortid": 46,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rbixiannow",
@@ -4754,7 +4754,7 @@
     {
       "name": "GANTRYbixian1",
       "type": "block",
-      "sortid": 280,
+      "sortid": 243,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ybixian_1",
@@ -4772,7 +4772,7 @@
     {
       "name": "GANTRYbixian500",
       "type": "block",
-      "sortid": 281,
+      "sortid": 244,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ybixian_500",
@@ -4790,7 +4790,7 @@
     {
       "name": "GANTRYbixiannow",
       "type": "block",
-      "sortid": 282,
+      "sortid": 245,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ybixiannow",
@@ -4808,7 +4808,7 @@
     {
       "name": "GANTRYLongstraight",
       "type": "block",
-      "sortid": 283,
+      "sortid": 246,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantry_longstraight",
@@ -4826,7 +4826,7 @@
     {
       "name": "GANTRYlsahead",
       "type": "block",
-      "sortid": 284,
+      "sortid": 247,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ylsahead",
@@ -4845,7 +4845,7 @@
     {
       "name": "GANTRYlsremaining",
       "type": "block",
-      "sortid": 285,
+      "sortid": 248,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ylsremaining",
@@ -4864,7 +4864,7 @@
     {
       "name": "SIDEls",
       "type": "block",
-      "sortid": 286,
+      "sortid": 173,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_els",
@@ -4882,7 +4882,7 @@
     {
       "name": "HORls",
       "type": "block",
-      "sortid": 287,
+      "sortid": 47,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rls",
@@ -4900,7 +4900,7 @@
     {
       "name": "SIDElsahead",
       "type": "block",
-      "sortid": 288,
+      "sortid": 174,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_elsahead",
@@ -4919,7 +4919,7 @@
     {
       "name": "SIDElsremaining",
       "type": "block",
-      "sortid": 289,
+      "sortid": 175,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_elsremaining",
@@ -4938,7 +4938,7 @@
     {
       "name": "HORlsahead",
       "type": "block",
-      "sortid": 290,
+      "sortid": 48,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rlsahead",
@@ -4957,7 +4957,7 @@
     {
       "name": "HORlsr",
       "type": "block",
-      "sortid": 291,
+      "sortid": 49,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rlsr",
@@ -4976,7 +4976,7 @@
     {
       "name": "GANTRYcrosswind",
       "type": "block",
-      "sortid": 292,
+      "sortid": 249,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ycrosswind",
@@ -4994,7 +4994,7 @@
     {
       "name": "HORcrosswind",
       "type": "block",
-      "sortid": 293,
+      "sortid": 50,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rcrosswind",
@@ -5012,7 +5012,7 @@
     {
       "name": "SIDEcrosswind",
       "type": "block",
-      "sortid": 294,
+      "sortid": 176,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_ecrosswind",
@@ -5030,7 +5030,7 @@
     {
       "name": "GANTRYxjfm",
       "type": "block",
-      "sortid": 295,
+      "sortid": 250,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_yxjfm",
@@ -5048,7 +5048,7 @@
     {
       "name": "HORxjfm",
       "type": "block",
-      "sortid": 296,
+      "sortid": 51,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rxjfm",
@@ -5066,7 +5066,7 @@
     {
       "name": "SIDExjfm",
       "type": "block",
-      "sortid": 297,
+      "sortid": 177,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_exjfm",
@@ -5084,7 +5084,7 @@
     {
       "name": "GANTRYmwater",
       "type": "block",
-      "sortid": 298,
+      "sortid": 251,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_ymwater",
@@ -5102,7 +5102,7 @@
     {
       "name": "HORmwater",
       "type": "block",
-      "sortid": 299,
+      "sortid": 52,
       "compiles": true,
       "locked_code": false,
       "registry_name": "ho_rmwater",
@@ -5120,7 +5120,7 @@
     {
       "name": "SIDEmwater",
       "type": "block",
-      "sortid": 300,
+      "sortid": 178,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_emwater",
@@ -5138,7 +5138,7 @@
     {
       "name": "GANTRYopentd",
       "type": "block",
-      "sortid": 301,
+      "sortid": 252,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_yopentd",
@@ -5157,7 +5157,7 @@
     {
       "name": "GANTRYopentl",
       "type": "block",
-      "sortid": 302,
+      "sortid": 253,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_yopentl",
@@ -5176,7 +5176,7 @@
     {
       "name": "GANTRYopentr",
       "type": "block",
-      "sortid": 303,
+      "sortid": 254,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_yopentr",
@@ -5195,7 +5195,7 @@
     {
       "name": "GANTRYopexit500",
       "type": "block",
-      "sortid": 304,
+      "sortid": 255,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_yopexit_500",
@@ -5214,7 +5214,7 @@
     {
       "name": "GANTRYopexit200",
       "type": "block",
-      "sortid": 305,
+      "sortid": 256,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_yopexit_200",
@@ -5233,7 +5233,7 @@
     {
       "name": "GANTRYopexitl",
       "type": "block",
-      "sortid": 306,
+      "sortid": 257,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_yopexitl",
@@ -5252,7 +5252,7 @@
     {
       "name": "GANTRYopexitr",
       "type": "block",
-      "sortid": 307,
+      "sortid": 258,
       "compiles": true,
       "locked_code": false,
       "registry_name": "gantr_yopexitr",
@@ -5271,7 +5271,7 @@
     {
       "name": "SIDEopentd",
       "type": "block",
-      "sortid": 308,
+      "sortid": 179,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eopentd",
@@ -5290,7 +5290,7 @@
     {
       "name": "SIDEopentl",
       "type": "block",
-      "sortid": 309,
+      "sortid": 180,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eopentl",
@@ -5309,7 +5309,7 @@
     {
       "name": "SIDEopentr",
       "type": "block",
-      "sortid": 310,
+      "sortid": 181,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eopentr",
@@ -5328,7 +5328,7 @@
     {
       "name": "SIDEopexit500",
       "type": "block",
-      "sortid": 311,
+      "sortid": 182,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eopexit_500",
@@ -5347,7 +5347,7 @@
     {
       "name": "SIDEopexit200",
       "type": "block",
-      "sortid": 312,
+      "sortid": 183,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eopexit_200",
@@ -5366,7 +5366,7 @@
     {
       "name": "SIDEopexitl",
       "type": "block",
-      "sortid": 313,
+      "sortid": 184,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eopexitl",
@@ -5385,7 +5385,7 @@
     {
       "name": "SIDEopexitr",
       "type": "block",
-      "sortid": 314,
+      "sortid": 185,
       "compiles": true,
       "locked_code": false,
       "registry_name": "sid_eopexitr",
@@ -5404,7 +5404,7 @@
     {
       "name": "CesuEdit",
       "type": "gui",
-      "sortid": 315,
+      "sortid": 305,
       "compiles": true,
       "locked_code": false,
       "registry_name": "cesu_edit",
@@ -5415,12 +5415,1435 @@
         ]
       },
       "path": "~/GUI"
+    },
+    {
+      "name": "Overloadingroad",
+      "type": "block",
+      "sortid": 259,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "overloadingroad",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/overloadingroad.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/overloadingroad.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/OverloadingroadBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/overloadingroad.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/OverloadingroadBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/overloadingroad.json"
+        ]
+      },
+      "path": "~/v1.0.8update/other"
+    },
+    {
+      "name": "Cross8",
+      "type": "block",
+      "sortid": 208,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "cross_8",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/Cross8Block.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/cross_8.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/cross_8.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/cross_8.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/cross_8.json"
+        ]
+      },
+      "path": "~/v1.0.8update/other"
+    },
+    {
+      "name": "Startlimiteg",
+      "type": "block",
+      "sortid": 306,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "startlimiteg",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/startlimiteg.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/startlimiteg.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/StartlimitegBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/startlimiteg.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/StartlimitegBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/startlimiteg.json"
+        ]
+      },
+      "path": "~/v1.0.8update/other"
+    },
+    {
+      "name": "StartlimitEdit1",
+      "type": "gui",
+      "sortid": 307,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "startlimit_edit_1",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/client/gui/StartlimitEdit1Screen.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/world/inventory/StartlimitEdit1Menu.java"
+        ]
+      },
+      "path": "~/GUI"
+    },
+    {
+      "name": "StartlimitEdit2",
+      "type": "gui",
+      "sortid": 308,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "startlimit_edit_2",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/client/gui/StartlimitEdit2Screen.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/world/inventory/StartlimitEdit2Menu.java"
+        ]
+      },
+      "path": "~/GUI"
+    },
+    {
+      "name": "Startlimites",
+      "type": "block",
+      "sortid": 309,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "startlimites",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/StartlimitesBlock.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/StartlimitesBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/startlimites.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/startlimites.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/startlimites.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/startlimites.json"
+        ]
+      },
+      "path": "~/v1.0.8update/other"
+    },
+    {
+      "name": "Startlimitrg",
+      "type": "block",
+      "sortid": 310,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "startlimitrg",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/startlimitrg.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/startlimitrg.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/startlimitrg.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/startlimitrg.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/StartlimitrgBlockEntity.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/StartlimitrgBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/other"
+    },
+    {
+      "name": "Startlimitrs",
+      "type": "block",
+      "sortid": 311,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "startlimitrs",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/StartlimitrsBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/startlimitrs.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/StartlimitrsBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/startlimitrs.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/startlimitrs.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/startlimitrs.json"
+        ]
+      },
+      "path": "~/v1.0.8update/other"
+    },
+    {
+      "name": "DistanceEdit",
+      "type": "gui",
+      "sortid": 312,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "distance_edit",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/world/inventory/DistanceEditMenu.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/client/gui/DistanceEditScreen.java"
+        ]
+      },
+      "path": "~/GUI"
+    },
+    {
+      "name": "GANTRYtollg",
+      "type": "block",
+      "sortid": 313,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ytollg",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYtollgBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ytollg.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ytollg.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ytollg.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ytollg.json"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "GANTRYtolls",
+      "type": "block",
+      "sortid": 314,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ytolls",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ytolls.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ytolls.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ytolls.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYtollsBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ytolls.json"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "GANTRYtollgadd",
+      "type": "block",
+      "sortid": 315,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ytollgadd",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ytollgadd.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ytollgadd.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/GANTRYtollgaddBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ytollgadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ytollgadd.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYtollgaddBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "GANTRYtollsadd",
+      "type": "block",
+      "sortid": 316,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ytollsadd",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ytollsadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ytollsadd.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ytollsadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ytollsadd.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/GANTRYtollsaddBlockEntity.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYtollsaddBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "SIDEtollg",
+      "type": "block",
+      "sortid": 317,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_etollg",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_etollg.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEtollgBlock.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_etollg.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_etollg.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_etollg.json"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "SIDEtolls",
+      "type": "block",
+      "sortid": 318,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_etolls",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEtollsBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_etolls.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_etolls.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_etolls.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_etolls.json"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "SIDEtollgadd",
+      "type": "block",
+      "sortid": 319,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_etollgadd",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEtollgaddBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_etollgadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_etollgadd.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_etollgadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_etollgadd.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/SIDEtollgaddBlockEntity.java"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "SIDEtollsadd",
+      "type": "block",
+      "sortid": 320,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_etollsadd",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_etollsadd.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEtollsaddBlock.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_etollsadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_etollsadd.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_etollsadd.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/SIDEtollsaddBlockEntity.java"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "HORtollg",
+      "type": "block",
+      "sortid": 321,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rtollg",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORtollgBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rtollg.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rtollg.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rtollg.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rtollg.json"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "HORtolls",
+      "type": "block",
+      "sortid": 322,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rtolls",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rtolls.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rtolls.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORtollsBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rtolls.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rtolls.json"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "HORtollgadd",
+      "type": "block",
+      "sortid": 323,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rtollgadd",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORtollgaddBlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rtollgadd.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rtollgadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rtollgadd.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORtollgaddBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rtollgadd.json"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "HORtollsadd",
+      "type": "block",
+      "sortid": 324,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rtollsadd",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORtollsaddBlock.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORtollsaddBlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rtollsadd.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rtollsadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rtollsadd.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rtollsadd.json"
+        ]
+      },
+      "path": "~/v1.0.8update/tollgate"
+    },
+    {
+      "name": "LengthEdit",
+      "type": "gui",
+      "sortid": 325,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "length_edit",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/client/gui/LengthEditScreen.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/world/inventory/LengthEditMenu.java"
+        ]
+      },
+      "path": "~/GUI"
+    },
+    {
+      "name": "GANTRYlongdownbegin",
+      "type": "block",
+      "sortid": 326,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ylongdownbegin",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ylongdownbegin.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYlongdownbeginBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ylongdownbegin.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/GANTRYlongdownbeginBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ylongdownbegin.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ylongdownbegin.json"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "GANTRYlongdownfinish",
+      "type": "block",
+      "sortid": 327,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ylongdownfinish",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ylongdownfinish.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ylongdownfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/GANTRYlongdownfinishBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ylongdownfinish.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ylongdownfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYlongdownfinishBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "GANTRYlongupbegin",
+      "type": "block",
+      "sortid": 328,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ylongupbegin",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYlongupbeginBlock.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/GANTRYlongupbeginBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ylongupbegin.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ylongupbegin.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ylongupbegin.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ylongupbegin.json"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "GANTRYlongupfinish",
+      "type": "block",
+      "sortid": 329,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ylongupfinish",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYlongupfinishBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ylongupfinish.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ylongupfinish.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ylongupfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/GANTRYlongupfinishBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ylongupfinish.json"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "SIDElongdownbegin",
+      "type": "block",
+      "sortid": 330,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_elongdownbegin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_elongdownbegin.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_elongdownbegin.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_elongdownbegin.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_elongdownbegin.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/SIDElongdownbeginBlockEntity.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDElongdownbeginBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "SIDElongdownfinish",
+      "type": "block",
+      "sortid": 331,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_elongdownfinish",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_elongdownfinish.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_elongdownfinish.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_elongdownfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDElongdownfinishBlock.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/SIDElongdownfinishBlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_elongdownfinish.json"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "SIDElongupbegin",
+      "type": "block",
+      "sortid": 332,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_elongupbegin",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/SIDElongupbeginBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_elongupbegin.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_elongupbegin.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDElongupbeginBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_elongupbegin.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_elongupbegin.json"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "SIDElongupfinish",
+      "type": "block",
+      "sortid": 333,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_elongupfinish",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_elongupfinish.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_elongupfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDElongupfinishBlock.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/SIDElongupfinishBlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_elongupfinish.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_elongupfinish.json"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "HORlongdownbegin",
+      "type": "block",
+      "sortid": 334,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rlongdownbegin",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORlongdownbeginBlock.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORlongdownbeginBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rlongdownbegin.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rlongdownbegin.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rlongdownbegin.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rlongdownbegin.json"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "HORlongdownfinish",
+      "type": "block",
+      "sortid": 335,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rlongdownfinish",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rlongdownfinish.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rlongdownfinish.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rlongdownfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORlongdownfinishBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rlongdownfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORlongdownfinishBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "HORlongupbegin",
+      "type": "block",
+      "sortid": 336,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rlongupbegin",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rlongupbegin.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORlongupbeginBlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rlongupbegin.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rlongupbegin.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORlongupbeginBlock.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rlongupbegin.json"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "HORlongupfinish",
+      "type": "block",
+      "sortid": 337,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rlongupfinish",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rlongupfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORlongupfinishBlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rlongupfinish.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rlongupfinish.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rlongupfinish.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORlongupfinishBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/longupdown"
+    },
+    {
+      "name": "GANTRYnoparkslow",
+      "type": "block",
+      "sortid": 338,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ynoparkslow",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ynoparkslow.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ynoparkslow.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ynoparkslow.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ynoparkslow.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYnoparkslowBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/nopack"
+    },
+    {
+      "name": "GANTRYnoparkvillage",
+      "type": "block",
+      "sortid": 339,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ynoparkvillage",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ynoparkvillage.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ynoparkvillage.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ynoparkvillage.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ynoparkvillage.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYnoparkvillageBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/nopack"
+    },
+    {
+      "name": "SIDEnoparkslow",
+      "type": "block",
+      "sortid": 340,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_enoparkslow",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_enoparkslow.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_enoparkslow.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEnoparkslowBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_enoparkslow.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_enoparkslow.json"
+        ]
+      },
+      "path": "~/v1.0.8update/nopack"
+    },
+    {
+      "name": "SIDEnoparkvillage",
+      "type": "block",
+      "sortid": 341,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_enoparkvillage",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_enoparkvillage.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_enoparkvillage.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_enoparkvillage.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_enoparkvillage.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEnoparkvillageBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/nopack"
+    },
+    {
+      "name": "HORnoparkslow",
+      "type": "block",
+      "sortid": 342,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rnoparkslow",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rnoparkslow.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rnoparkslow.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rnoparkslow.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORnoparkslowBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rnoparkslow.json"
+        ]
+      },
+      "path": "~/v1.0.8update/nopack"
+    },
+    {
+      "name": "HORnoparkvillage",
+      "type": "block",
+      "sortid": 343,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rnoparkvillage",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rnoparkvillage.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rnoparkvillage.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rnoparkvillage.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rnoparkvillage.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORnoparkvillageBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/nopack"
+    },
+    {
+      "name": "GANTRYnoturnleft",
+      "type": "block",
+      "sortid": 344,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ynoturnleft",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYnoturnleftBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ynoturnleft.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ynoturnleft.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ynoturnleft.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ynoturnleft.json"
+        ]
+      },
+      "path": "~/v1.0.8update/noturn"
+    },
+    {
+      "name": "GANTRYnoturnright",
+      "type": "block",
+      "sortid": 345,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ynoturnright",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ynoturnright.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ynoturnright.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ynoturnright.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYnoturnrightBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ynoturnright.json"
+        ]
+      },
+      "path": "~/v1.0.8update/noturn"
+    },
+    {
+      "name": "SIDEnoturnleft",
+      "type": "block",
+      "sortid": 346,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_enoturnleft",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_enoturnleft.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_enoturnleft.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_enoturnleft.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_enoturnleft.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEnoturnleftBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/noturn"
+    },
+    {
+      "name": "SIDEnoturnright",
+      "type": "block",
+      "sortid": 347,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_enoturnright",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_enoturnright.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEnoturnrightBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_enoturnright.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_enoturnright.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_enoturnright.json"
+        ]
+      },
+      "path": "~/v1.0.8update/noturn"
+    },
+    {
+      "name": "HORnoturnleft",
+      "type": "block",
+      "sortid": 348,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rnoturnleft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rnoturnleft.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rnoturnleft.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rnoturnleft.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rnoturnleft.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORnoturnleftBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/noturn"
+    },
+    {
+      "name": "HORnoturnright",
+      "type": "block",
+      "sortid": 349,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rnoturnright",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rnoturnright.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rnoturnright.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORnoturnrightBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rnoturnright.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rnoturnright.json"
+        ]
+      },
+      "path": "~/v1.0.8update/noturn"
+    },
+    {
+      "name": "SectionEdit",
+      "type": "gui",
+      "sortid": 350,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "section_edit",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/world/inventory/SectionEditMenu.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/client/gui/SectionEditScreen.java"
+        ]
+      },
+      "path": "~/GUI"
+    },
+    {
+      "name": "GANTRYaccident",
+      "type": "block",
+      "sortid": 351,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_yaccident",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYaccidentBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_yaccident.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_yaccident.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_yaccident.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_yaccident.json"
+        ]
+      },
+      "path": "~/v1.0.8update/accident"
+    },
+    {
+      "name": "SIDEaccident",
+      "type": "block",
+      "sortid": 352,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_eaccident",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_eaccident.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_eaccident.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEaccidentBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_eaccident.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_eaccident.json"
+        ]
+      },
+      "path": "~/v1.0.8update/accident"
+    },
+    {
+      "name": "HORaccident",
+      "type": "block",
+      "sortid": 353,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_raccident",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORaccidentBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_raccident.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_raccident.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_raccident.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_raccident.json"
+        ]
+      },
+      "path": "~/v1.0.8update/accident"
+    },
+    {
+      "name": "GANTRYgreenline",
+      "type": "block",
+      "sortid": 354,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gantr_ygreenline",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/gantr_ygreenline.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/gantr_ygreenline.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/gantr_ygreenline.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/GANTRYgreenlineBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/gantr_ygreenline.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/GANTRYgreenlineBlock.java"
+        ]
+      },
+      "path": "~/v1.0.8update/greenline"
+    },
+    {
+      "name": "SIDEgreenline",
+      "type": "block",
+      "sortid": 355,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sid_egreenline",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/sid_egreenline.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/SIDEgreenlineBlock.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/sid_egreenline.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/SIDEgreenlineBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/sid_egreenline.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/sid_egreenline.json"
+        ]
+      },
+      "path": "~/v1.0.8update/greenline"
+    },
+    {
+      "name": "HORgreenline",
+      "type": "block",
+      "sortid": 356,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rgreenline",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rgreenline.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORgreenlineBlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rgreenline.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORgreenlineBlock.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rgreenline.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rgreenline.json"
+        ]
+      },
+      "path": "~/v1.0.8update/greenline"
+    },
+    {
+      "name": "HORpreviewe1",
+      "type": "block",
+      "sortid": 357,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewe_1",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewe1BlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewe_1.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewe1Block.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewe_1.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewe_1.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewe_1.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "PlacePreviewEdit",
+      "type": "gui",
+      "sortid": 358,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "place_preview_edit",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/client/gui/PlacePreviewEditScreen.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/world/inventory/PlacePreviewEditMenu.java"
+        ]
+      },
+      "path": "~/GUI"
+    },
+    {
+      "name": "PlacePreviewAddEdit",
+      "type": "gui",
+      "sortid": 359,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "place_preview_add_edit",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/client/gui/PlacePreviewAddEditScreen.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/world/inventory/PlacePreviewAddEditMenu.java"
+        ]
+      },
+      "path": "~/GUI"
+    },
+    {
+      "name": "HORpreviewe2",
+      "type": "block",
+      "sortid": 360,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewe_2.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewe_2.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewe_2.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewe2BlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewe_2.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewe2Block.java"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewe3",
+      "type": "block",
+      "sortid": 361,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewe_3",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewe3Block.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewe_3.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewe_3.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewe_3.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewe_3.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewe3BlockEntity.java"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewe4",
+      "type": "block",
+      "sortid": 362,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewe_4",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewe4Block.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewe_4.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewe_4.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewe_4.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewe4BlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewe_4.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewe5",
+      "type": "block",
+      "sortid": 363,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewe_5",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewe5BlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewe_5.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewe5Block.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewe_5.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewe_5.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewe_5.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewe6",
+      "type": "block",
+      "sortid": 364,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewe_6",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewe6BlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewe_6.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewe6Block.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewe_6.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewe_6.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewe_6.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewe7",
+      "type": "block",
+      "sortid": 365,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewe_7",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewe7Block.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewe_7.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewe_7.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewe_7.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewe_7.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewe7BlockEntity.java"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewe8",
+      "type": "block",
+      "sortid": 366,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewe_8",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewe_8.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewe8Block.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewe8BlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewe_8.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewe_8.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewe_8.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewr1",
+      "type": "block",
+      "sortid": 367,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewr_1",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewr1Block.java",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewr_1.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewr_1.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewr1BlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewr_1.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewr_1.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewr2",
+      "type": "block",
+      "sortid": 368,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewr_2",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewr2BlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewr_2.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewr_2.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewr_2.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewr2Block.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewr_2.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewr3",
+      "type": "block",
+      "sortid": 369,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewr_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewr_3.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewr_3.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewr_3.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewr3Block.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewr3BlockEntity.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewr_3.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewr4",
+      "type": "block",
+      "sortid": 370,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewr_4",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewr_4.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewr4BlockEntity.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewr4Block.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewr_4.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewr_4.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewr_4.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewr5",
+      "type": "block",
+      "sortid": 371,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewr_5",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewr_5.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewr_5.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewr_5.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewr5BlockEntity.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewr5Block.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewr_5.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewr6",
+      "type": "block",
+      "sortid": 372,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewr_6",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewr_6.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewr_6.json",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewr_6.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewr_6.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewr6Block.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewr6BlockEntity.java"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewr7",
+      "type": "block",
+      "sortid": 373,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewr_7",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewr7Block.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewr_7.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewr7BlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewr_7.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewr_7.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewr_7.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewr8",
+      "type": "block",
+      "sortid": 374,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewr_8",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewr_8.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewr_8.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewr_8.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewr8Block.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewr8BlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewr_8.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewt1",
+      "type": "block",
+      "sortid": 375,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewt_1",
+      "metadata": {
+        "files": [
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewt1BlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewt_1.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewt1Block.java",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewt_1.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewt_1.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewt_1.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewt2",
+      "type": "block",
+      "sortid": 376,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewt_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewt_2.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewt_2.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewt2Block.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewt2BlockEntity.java",
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewt_2.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewt_2.json"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
+    },
+    {
+      "name": "HORpreviewt3",
+      "type": "block",
+      "sortid": 377,
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ho_rpreviewt_3",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/junjietrafficmod/models/item/ho_rpreviewt_3.json",
+          "src/main/resources/assets/junjietrafficmod/models/block/ho_rpreviewt_3.json",
+          "src/main/resources/data/junjietrafficmod/loot_tables/blocks/ho_rpreviewt_3.json",
+          "src/main/resources/assets/junjietrafficmod/blockstates/ho_rpreviewt_3.json",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/HORpreviewt3Block.java",
+          "src/main/java/mcscjunjie/junzulaki/trafficmod/block/entity/HORpreviewt3BlockEntity.java"
+        ]
+      },
+      "path": "~/v1.0.8update/HORpreview"
     }
   ],
   "variable_elements": [],
   "sound_elements": [],
   "tag_elements": {
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:HORpreviewt3",
+      "~CUSTOM:HORpreviewt2",
+      "~CUSTOM:HORpreviewt1",
+      "~CUSTOM:HORpreviewr8",
+      "~CUSTOM:HORpreviewr7",
+      "~CUSTOM:HORpreviewr6",
+      "~CUSTOM:HORpreviewr5",
+      "~CUSTOM:HORpreviewr4",
+      "~CUSTOM:HORpreviewr3",
+      "~CUSTOM:HORpreviewr2",
+      "~CUSTOM:HORpreviewr1",
+      "~CUSTOM:HORpreviewe8",
+      "~CUSTOM:HORpreviewe7",
+      "~CUSTOM:HORpreviewe6",
+      "~CUSTOM:HORpreviewe5",
+      "~CUSTOM:HORpreviewe4",
+      "~CUSTOM:HORpreviewe3",
+      "~CUSTOM:HORpreviewe2",
+      "~CUSTOM:HORpreviewe1",
+      "~CUSTOM:HORgreenline",
+      "~CUSTOM:SIDEgreenline",
+      "~CUSTOM:GANTRYgreenline",
+      "~CUSTOM:HORaccident",
+      "~CUSTOM:SIDEaccident",
+      "~CUSTOM:GANTRYaccident",
+      "~CUSTOM:HORnoturnright",
+      "~CUSTOM:HORnoturnleft",
+      "~CUSTOM:SIDEnoturnright",
+      "~CUSTOM:SIDEnoturnleft",
+      "~CUSTOM:GANTRYnoturnright",
+      "~CUSTOM:GANTRYnoturnleft",
+      "~CUSTOM:HORnoparkvillage",
+      "~CUSTOM:HORnoparkslow",
+      "~CUSTOM:SIDEnoparkvillage",
+      "~CUSTOM:SIDEnoparkslow",
+      "~CUSTOM:GANTRYnoparkvillage",
+      "~CUSTOM:GANTRYnoparkslow",
+      "~CUSTOM:HORlongupfinish",
+      "~CUSTOM:HORlongupbegin",
+      "~CUSTOM:HORlongdownfinish",
+      "~CUSTOM:HORlongdownbegin",
+      "~CUSTOM:SIDElongupfinish",
+      "~CUSTOM:SIDElongupbegin",
+      "~CUSTOM:SIDElongdownfinish",
+      "~CUSTOM:SIDElongdownbegin",
+      "~CUSTOM:GANTRYlongupfinish",
+      "~CUSTOM:GANTRYlongupbegin",
+      "~CUSTOM:GANTRYlongdownfinish",
+      "~CUSTOM:GANTRYlongdownbegin",
+      "~CUSTOM:HORtollsadd",
+      "~CUSTOM:HORtollgadd",
+      "~CUSTOM:HORtolls",
+      "~CUSTOM:HORtollg",
+      "~CUSTOM:SIDEtollsadd",
+      "~CUSTOM:SIDEtollgadd",
+      "~CUSTOM:SIDEtolls",
+      "~CUSTOM:SIDEtollg",
+      "~CUSTOM:GANTRYtollsadd",
+      "~CUSTOM:GANTRYtollgadd",
+      "~CUSTOM:GANTRYtolls",
+      "~CUSTOM:GANTRYtollg",
+      "~CUSTOM:Startlimitrs",
+      "~CUSTOM:Startlimitrg",
+      "~CUSTOM:Startlimites",
+      "~CUSTOM:Startlimiteg",
+      "~CUSTOM:Cross8",
+      "~CUSTOM:Overloadingroad",
       "~CUSTOM:SIDEopexitr",
       "~CUSTOM:SIDEopexitl",
       "~CUSTOM:SIDEopexit200",
@@ -5680,6 +7103,73 @@
       "~CUSTOM:Tlight1"
     ],
     "BLOCKS:minecraft:needs_stone_tool": [
+      "~CUSTOM:HORpreviewt3",
+      "~CUSTOM:HORpreviewt2",
+      "~CUSTOM:HORpreviewt1",
+      "~CUSTOM:HORpreviewr8",
+      "~CUSTOM:HORpreviewr7",
+      "~CUSTOM:HORpreviewr6",
+      "~CUSTOM:HORpreviewr5",
+      "~CUSTOM:HORpreviewr4",
+      "~CUSTOM:HORpreviewr3",
+      "~CUSTOM:HORpreviewr2",
+      "~CUSTOM:HORpreviewr1",
+      "~CUSTOM:HORpreviewe8",
+      "~CUSTOM:HORpreviewe7",
+      "~CUSTOM:HORpreviewe6",
+      "~CUSTOM:HORpreviewe5",
+      "~CUSTOM:HORpreviewe4",
+      "~CUSTOM:HORpreviewe3",
+      "~CUSTOM:HORpreviewe2",
+      "~CUSTOM:HORpreviewe1",
+      "~CUSTOM:HORgreenline",
+      "~CUSTOM:SIDEgreenline",
+      "~CUSTOM:GANTRYgreenline",
+      "~CUSTOM:HORaccident",
+      "~CUSTOM:SIDEaccident",
+      "~CUSTOM:GANTRYaccident",
+      "~CUSTOM:HORnoturnright",
+      "~CUSTOM:HORnoturnleft",
+      "~CUSTOM:SIDEnoturnright",
+      "~CUSTOM:SIDEnoturnleft",
+      "~CUSTOM:GANTRYnoturnright",
+      "~CUSTOM:GANTRYnoturnleft",
+      "~CUSTOM:HORnoparkvillage",
+      "~CUSTOM:HORnoparkslow",
+      "~CUSTOM:SIDEnoparkvillage",
+      "~CUSTOM:SIDEnoparkslow",
+      "~CUSTOM:GANTRYnoparkvillage",
+      "~CUSTOM:GANTRYnoparkslow",
+      "~CUSTOM:HORlongupfinish",
+      "~CUSTOM:HORlongupbegin",
+      "~CUSTOM:HORlongdownfinish",
+      "~CUSTOM:HORlongdownbegin",
+      "~CUSTOM:SIDElongupfinish",
+      "~CUSTOM:SIDElongupbegin",
+      "~CUSTOM:SIDElongdownfinish",
+      "~CUSTOM:SIDElongdownbegin",
+      "~CUSTOM:GANTRYlongupfinish",
+      "~CUSTOM:GANTRYlongupbegin",
+      "~CUSTOM:GANTRYlongdownfinish",
+      "~CUSTOM:GANTRYlongdownbegin",
+      "~CUSTOM:HORtollsadd",
+      "~CUSTOM:HORtollgadd",
+      "~CUSTOM:HORtolls",
+      "~CUSTOM:HORtollg",
+      "~CUSTOM:SIDEtollsadd",
+      "~CUSTOM:SIDEtollgadd",
+      "~CUSTOM:SIDEtolls",
+      "~CUSTOM:SIDEtollg",
+      "~CUSTOM:GANTRYtollsadd",
+      "~CUSTOM:GANTRYtollgadd",
+      "~CUSTOM:GANTRYtolls",
+      "~CUSTOM:GANTRYtollg",
+      "~CUSTOM:Startlimitrs",
+      "~CUSTOM:Startlimitrg",
+      "~CUSTOM:Startlimites",
+      "~CUSTOM:Startlimiteg",
+      "~CUSTOM:Cross8",
+      "~CUSTOM:Overloadingroad",
       "~CUSTOM:SIDEopexitr",
       "~CUSTOM:SIDEopexitl",
       "~CUSTOM:SIDEopexit200",
@@ -5942,6 +7432,7 @@
   "language_map": {
     "en_us": {
       "block.junjietrafficmod.exitr": "[将被弃用]出口预告上（路名+1地名）",
+      "gui.junjietrafficmod.place_preview_edit.label_length": "Road Number",
       "gui.junjietrafficmod.place_report.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.gantry_pile_number_edit.label_gantry_pile_number": "Gantry pile number",
       "block.junjietrafficmod.exitn": "[将被弃用]出口预告上（无附加+2地名）",
@@ -5951,46 +7442,63 @@
       "gui.junjietrafficmod.bridge_edit.pinyin": "",
       "gui.junjietrafficmod.interchange_info_edit.label_export_b": "Export B",
       "gui.junjietrafficmod.interchange_info_edit.label_export_a": "Export A",
-      "block.junjietrafficmod.sid_etunnel": "隧道信息（悬臂型）",
       "gui.junjietrafficmod.fwq_21_edit.fwqname": "",
+      "block.junjietrafficmod.sid_etunnel": "隧道信息（悬臂型）",
       "gui.junjietrafficmod.gantry_pile_number_edit.gantrypilenumber": "",
       "gui.junjietrafficmod.gantry_pile_number_edit.label_sign_text_edit": "Sign text edit",
       "block.junjietrafficmod.exits": "[将被弃用]出口预告上（省道+1地名）",
       "gui.junjietrafficmod.exit_now_23_edit.Pinyin": "",
-      "block.junjietrafficmod.mileage_r": "高速公路里程牌",
+      "block.junjietrafficmod.ho_rpreviewe_2": "目的地预告 绿牌 国家高速 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewe_1": "目的地预告 绿牌 地名 （双柱式）",
       "gui.junjietrafficmod.expwy_export_report_edit.label_distance": "Distance",
+      "block.junjietrafficmod.mileage_r": "高速公路里程牌",
+      "gui.junjietrafficmod.place_preview_add_edit.label_destination": "Destination",
       "gui.junjietrafficmod.place_report.label_place_b": "Place B",
       "gui.junjietrafficmod.place_report.label_place_c": "Place C",
       "block.junjietrafficmod.cesufinish": "区间测速结束",
+      "gui.junjietrafficmod.section_edit.section": "六七大道（成华大道~二仙桥）",
       "gui.junjietrafficmod.expwy_entrance_2.button_edit": "Save change",
       "gui.junjietrafficmod.exit_redit.roadname": "",
       "gui.junjietrafficmod.exit_23_edit.label_second_line": "Second Line",
       "gui.junjietrafficmod.bridge_edit.surviceareaname": "",
       "gui.junjietrafficmod.place_report.label_place_a": "Place A",
-      "gui.junjietrafficmod.cross_edit.label_left_lead_road": "Left lead road",
       "gui.junjietrafficmod.expwy_entrance_s_1.province": "",
+      "gui.junjietrafficmod.cross_edit.label_left_lead_road": "Left lead road",
+      "block.junjietrafficmod.ho_rpreviewe_8": "目的地预告 绿牌 快速路 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewe_7": "目的地预告 绿牌 普通公路 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewe_6": "目的地预告 绿牌 县乡道 （双柱式）",
       "gui.junjietrafficmod.exit_now_23_edit.distance": "",
+      "block.junjietrafficmod.ho_rpreviewe_5": "目的地预告 绿牌 省道（双柱式）",
       "block.junjietrafficmod.seatbelt": "安全带（立柱型）",
+      "block.junjietrafficmod.ho_rpreviewe_4": "目的地预告 绿牌 国道 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewe_3": "目的地预告 绿牌 省级高速 （双柱式）",
       "gui.junjietrafficmod.mileage_edit.label_mileage": "mileage",
       "gui.junjietrafficmod.fwq_22_edit.fwqname": "",
       "gui.junjietrafficmod.fwq_22_edit.label_service_area_name": "Service Area Name",
+      "block.junjietrafficmod.sid_eaccident": "严重减速警告（悬臂式）",
       "gui.junjietrafficmod.exitplacereport.placeaname": "",
-      "block.junjietrafficmod.interchange_a_1": "枢纽信息A无距离（立柱型）",
+      "block.junjietrafficmod.ho_raccident": "严重减速警告（双柱式）",
+      "gui.junjietrafficmod.section_edit.label_length": "Length",
       "gui.junjietrafficmod.gantry_speed_limit.label_maximum_speed": "Maximum speed",
-      "block.junjietrafficmod.interchange_a_2": "枢纽信息A1.5km（立柱型）",
-      "gui.junjietrafficmod.expwy_sedit.label_province": "Province",
+      "block.junjietrafficmod.interchange_a_1": "枢纽信息A无距离（立柱型）",
       "gui.junjietrafficmod.service_area_edit.label_pinyin": "Pinyin",
+      "gui.junjietrafficmod.expwy_sedit.label_province": "Province",
+      "block.junjietrafficmod.interchange_a_2": "枢纽信息A1.5km（立柱型）",
       "gui.junjietrafficmod.cross_edit.label_leftroad_distance": "Leftroad Distance",
+      "block.junjietrafficmod.sid_egreenline": "绿色通道（悬臂式）",
       "gui.junjietrafficmod.overpass_edit.direction": "",
+      "gui.junjietrafficmod.place_preview_edit.label_province": "Province",
+      "block.junjietrafficmod.gantr_ynoparkslow": "减速慢行禁止停车（龙门架）",
       "block.junjietrafficmod.mileage_rn": "普通公路里程牌（自定义路名）",
       "gui.junjietrafficmod.place_report.placea": "",
       "block.junjietrafficmod.sid_eexitnumber": "[将被弃用]出口编号（用于悬臂上附加）",
       "gui.junjietrafficmod.intergoing_edit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.exit_now_23_edit.button_edit": "Save change",
       "block.junjietrafficmod.mileage_rs": "普通公路里程牌（省道）",
+      "gui.junjietrafficmod.distance_edit.roadnumber": "",
       "gui.junjietrafficmod.overpass_edit.line2": "",
-      "block.junjietrafficmod.sid_elsremaining": "长直路段余长（悬臂式）",
       "gui.junjietrafficmod.overpass_edit.line1": "",
+      "block.junjietrafficmod.sid_elsremaining": "长直路段余长（悬臂式）",
       "gui.junjietrafficmod.service_area_edit.surviceareaname": "",
       "gui.junjietrafficmod.strict_road_edit.button_edit": "Save change",
       "block.junjietrafficmod.sid_ecross_1": "普通公路指路牌A（悬臂型）",
@@ -6002,25 +7510,30 @@
       "block.junjietrafficmod.sid_ecross_4": "普通公路指路牌D（悬臂型）",
       "gui.junjietrafficmod.exitplacereport.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.exit_now_23_edit.label_pinyin": "Pinyin",
+      "block.junjietrafficmod.ho_rnoparkvillage": "前方村庄禁止停车（双柱式）",
       "block.junjietrafficmod.cross_3": "车道指引-左转(龙门架)",
       "block.junjietrafficmod.cross_2": "车道指引-掉头\u0026左转(龙门架)",
       "block.junjietrafficmod.cross_1": "车道指引-掉头(龙门架)",
       "gui.junjietrafficmod.mileage_edit.label_sign_text_edit": "Sign text edit",
+      "gui.junjietrafficmod.distance_edit.label_length": "Road Number",
       "gui.junjietrafficmod.expwy_export_report_edit.label_expwy_number": "Expwy number",
       "gui.junjietrafficmod.exit_23_edit.label_exit_sign": "Exit Sign",
       "block.junjietrafficmod.tlight_3": "交通灯底3",
       "block.junjietrafficmod.tlight_2": "交通灯底2",
       "block.junjietrafficmod.tlight_1": "交通灯底1",
       "block.junjietrafficmod.interchange_b_1": "枢纽信息B无距离（立柱型）",
-      "block.junjietrafficmod.tlight_6": "交通灯底6",
       "block.junjietrafficmod.interchange_b_2": "枢纽信息B1.5km（立柱型）",
-      "block.junjietrafficmod.tlight_5": "交通灯底5",
+      "block.junjietrafficmod.tlight_6": "交通灯底6",
       "gui.junjietrafficmod.expwy_entrance_g_1.label_expwy_number": "Expwy Number",
+      "block.junjietrafficmod.tlight_5": "交通灯底5",
       "block.junjietrafficmod.tlight_4": "交通灯底4",
       "block.junjietrafficmod.gantr_ymwater": "重要水体谨慎驾驶（龙门架）",
       "gui.junjietrafficmod.bridge_edit.label_length": "Length",
+      "gui.junjietrafficmod.place_preview_add_edit.button_edit": "Save change",
+      "block.junjietrafficmod.cross_8": "车道指引-掉头\u0026直行(龙门架)",
       "block.junjietrafficmod.cross_7": "车道指引-右转(龙门架)",
       "block.junjietrafficmod.cross_6": "车道指引-直行\u0026右转(龙门架)",
+      "gui.junjietrafficmod.length_edit.label_length": "Length",
       "block.junjietrafficmod.cross_5": "车道指引-直行(龙门架)",
       "block.junjietrafficmod.cross_4": "车道指引-左转\u0026直行(龙门架)",
       "gui.junjietrafficmod.exit_now_23_edit.label_first_line": "First Line",
@@ -6038,6 +7551,8 @@
       "block.junjietrafficmod.limit_truck": "客货车道限速（龙门架版）",
       "gui.junjietrafficmod.intergoing_edit.firstline": "",
       "block.junjietrafficmod.gantr_ybixian_1": "避险车道1km（龙门架）",
+      "gui.junjietrafficmod.place_preview_edit.province": "",
+      "gui.junjietrafficmod.startlimit_edit_1.button_edit": "Save change",
       "block.junjietrafficmod.road_xy": "县乡道标识（单柱版）",
       "gui.junjietrafficmod.gantry_expwy_s_edit.label_expwy_number": "Expwy Number",
       "gui.junjietrafficmod.bridge_edit.bridgename": "",
@@ -6047,6 +7562,7 @@
       "block.junjietrafficmod.ho_rcrosswind": "注意横风（双柱式）",
       "block.junjietrafficmod.gantry_s_inter_left": "枢纽左侧去向（省高速）",
       "block.junjietrafficmod.gantry_exitnumber_0": "出口编号附加-不带字母（龙门架）",
+      "gui.junjietrafficmod.section_edit.length": "",
       "gui.junjietrafficmod.intergoing_edit.label_province": "Province",
       "block.junjietrafficmod.tlight_r": "交通灯右1",
       "block.junjietrafficmod.side_12": "停车倒车记12分（悬臂型）",
@@ -6060,10 +7576,14 @@
       "gui.junjietrafficmod.gantry_expwy_s_edit.expwyname": "",
       "block.junjietrafficmod.fwq_21": "服务区预告 下 带箭头",
       "block.junjietrafficmod.sid_ebixiannow": "避险车道0m（悬臂式）",
-      "gui.junjietrafficmod.intergoing_edit.secondline": "",
       "block.junjietrafficmod.fwq_22": "服务区预告 下 自定义距离",
+      "gui.junjietrafficmod.intergoing_edit.secondline": "",
       "gui.junjietrafficmod.exitplacereport.label_place_a_pinyin": "Place A Pinyin",
       "block.junjietrafficmod.ho_rmwater": "重要水体谨慎驾驶（双柱式）",
+      "block.junjietrafficmod.ho_rpreviewt_3": "目的地预告 景点牌 右转 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewt_2": "目的地预告 景点牌 直行 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewt_1": "目的地预告 景点牌 左转 （双柱式）",
+      "block.junjietrafficmod.ho_rtollgadd": "收费站绿牌 带距离（双柱式）",
       "gui.junjietrafficmod.exit_23_edit.distance": "",
       "gui.junjietrafficmod.exit_redit.button_edit": "Save change",
       "block.junjietrafficmod.road_side_s": "省道标识（悬臂版）",
@@ -6072,27 +7592,35 @@
       "block.junjietrafficmod.gantr_ylsremaining": "长直路段余长（龙门架）",
       "gui.junjietrafficmod.fwq_21_edit.button_edit": "Save change",
       "gui.junjietrafficmod.direction_edit.button_edit": "Save change",
+      "block.junjietrafficmod.sid_etollgadd": "收费站绿牌 带距离（悬臂式）",
       "gui.junjietrafficmod.gantry_expwy_g_edit.label_expwy_name": "Expwy Name",
       "block.junjietrafficmod.gantry_exitnumber_a": "出口编号附加-带字母A（龙门架）",
+      "block.junjietrafficmod.gantr_ylongupfinish": "长上坡终点（龙门架）",
       "block.junjietrafficmod.gantry_exitnumber_b": "出口编号附加-带字母B（龙门架）",
       "block.junjietrafficmod.pillar_side": "白色横杆",
+      "block.junjietrafficmod.sid_enoparkvillage": "前方村庄禁止停车（悬臂式）",
       "gui.junjietrafficmod.barrier_edit.label_length": "Length",
       "block.junjietrafficmod.guo_3noout": "国三禁止驶出",
       "block.junjietrafficmod.side_exitnumber_a": "出口编号附加-带字母A（悬臂）",
       "block.junjietrafficmod.side_exitnumber_b": "出口编号附加-带字母B（悬臂）",
       "gui.junjietrafficmod.road_number_edit.roadnumber": "",
       "gui.junjietrafficmod.direction_edit.label_direction": "Direction",
+      "gui.junjietrafficmod.place_preview_edit.roadnumber": "",
       "gui.junjietrafficmod.exit_redit.label_road_name": "Road Name",
       "gui.junjietrafficmod.interchange_info_edit.label_straight": "Straight",
+      "block.junjietrafficmod.sid_enoparkslow": "减速慢行禁止停车（悬臂式）",
+      "gui.junjietrafficmod.place_preview_add_edit.label_province": "Province",
       "gui.junjietrafficmod.direction_edit.label_length": "Length",
       "gui.junjietrafficmod.expwy_gedit.firstline": "",
       "gui.junjietrafficmod.cesu_edit.label_road_sign_edit": "Road Sign Edit",
       "gui.junjietrafficmod.service_area_edit.label_survice_area_name": "Survice Area Name",
       "gui.junjietrafficmod.direction_edit.direction": "",
+      "block.junjietrafficmod.ho_rnoturnleft": "过境货车禁止左转（双柱式）",
       "gui.junjietrafficmod.fwq_22_edit.button_edit": "Save change",
       "gui.junjietrafficmod.expwy_sedit.secondline": "地名2",
       "block.junjietrafficmod.exit_3km": "[将被弃用]出口预告下3km",
       "gui.junjietrafficmod.expwy_export_report_edit.label_export_name": "Export name",
+      "block.junjietrafficmod.gantr_ylongdownfinish": "长下坡终点（龙门架）",
       "gui.junjietrafficmod.nextexit_edit.button_edit": "Save change",
       "block.junjietrafficmod.land_slide_area": "滑坡路段（悬臂式）",
       "block.junjietrafficmod.expwy_exit_straight": "高速出口处直行去向",
@@ -6100,58 +7628,87 @@
       "gui.junjietrafficmod.expwy_entrance_s_1.label_province": "Province",
       "block.junjietrafficmod.entrance_e_3500m": "高速公路入口 下 入口500m",
       "gui.junjietrafficmod.expwy_gedit.label_expwy_number": "Expwy Number",
+      "gui.junjietrafficmod.distance_edit.label_distance": "Distance",
       "gui.junjietrafficmod.longstraight_edit.button_edit": "Save change",
+      "gui.junjietrafficmod.startlimit_edit_2.label_province": "Province",
       "block.junjietrafficmod.horrearend": "追尾危险（双柱式）",
+      "gui.junjietrafficmod.startlimit_edit_1.label_road_number": "Road Number",
       "gui.junjietrafficmod.expwy_entrance_g_1.label_sign_text_edit": "Sign text edit",
+      "block.junjietrafficmod.ho_rpreviewr_8": "目的地预告 蓝牌 快速路 （双柱式）",
       "gui.junjietrafficmod.exit_redit.label_export_name": "Export Name",
       "block.junjietrafficmod.ho_rbixian_500": "避险车道500m（双柱式）",
+      "block.junjietrafficmod.ho_rpreviewr_7": "目的地预告 蓝牌 普通公路 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewr_6": "目的地预告 蓝牌 县乡道 （双柱式）",
       "block.junjietrafficmod.pillar_cross_3": "白色竖杆侧T接口",
       "block.junjietrafficmod.pillar_cross_4": "白色竖杆四向接口",
       "block.junjietrafficmod.exitnow": "[将被弃用]出口预告下0m",
+      "block.junjietrafficmod.sid_enoturnright": "过境货车禁止右转（悬臂式）",
       "gui.junjietrafficmod.cross_edit.label_right_lead_road": "Right lead road",
       "block.junjietrafficmod.side_exitnumber_0": "出口编号附加-不带字母（悬臂）",
       "gui.junjietrafficmod.exit_23_edit.label_distance": "Distance",
       "gui.junjietrafficmod.expwy_gedit.label_expwy_name": "Expwy Name",
       "gui.junjietrafficmod.fwq_22_edit.label_sign_text_edit": "Sign text edit",
       "block.junjietrafficmod.ho_rlsr": "长直路段余长（双柱式）",
+      "block.junjietrafficmod.ho_rtollsadd": "收费站蓝牌 带距离（双柱式）",
       "block.junjietrafficmod.bad_weather": "雨雪雾天（悬臂式）",
       "block.junjietrafficmod.gantry_g_inter_right": "枢纽右侧去向（国家高速）",
+      "block.junjietrafficmod.ho_rnoparkslow": "减速慢行禁止停车（双柱式）",
       "block.junjietrafficmod.service_area_entrance": "服务区入口",
       "block.junjietrafficmod.ho_rbixian_1": "避险车道1km（双柱式）",
       "block.junjietrafficmod.cesubegin": "区间测速开始",
+      "block.junjietrafficmod.ho_rpreviewr_5": "目的地预告 蓝牌 省道 （双柱式）",
       "block.junjietrafficmod.miniexitl_100": "100m出口预告左",
-      "block.junjietrafficmod.sid_etollgate_500m": "收费站500m预告（悬臂型）",
+      "gui.junjietrafficmod.startlimit_edit_1.province": "",
+      "block.junjietrafficmod.ho_rpreviewr_4": "目的地预告 蓝牌 国道 （双柱式）",
+      "block.junjietrafficmod.sid_etollgate_500m": "收费站500m预告（悬臂型）（将弃用）",
+      "block.junjietrafficmod.ho_rpreviewr_3": "目的地预告 蓝牌 省级高速 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewr_2": "目的地预告 蓝牌 国家高速 （双柱式）",
       "gui.junjietrafficmod.direction_edit.length": "",
+      "block.junjietrafficmod.ho_rpreviewr_1": "目的地预告 蓝牌 地名 （双柱式）",
+      "gui.junjietrafficmod.place_preview_edit.button_edit": "Save change",
       "gui.junjietrafficmod.cross_edit.label_straightroad_pinyin": "Straightroad pinyin",
       "block.junjietrafficmod.horkeepspace": "车距确认（双柱式）",
       "gui.junjietrafficmod.exit_now_23_edit.label_second_line": "Second Line",
       "gui.junjietrafficmod.bridge_edit.label_sign_text_edit": "Sign text edit",
+      "gui.junjietrafficmod.length_edit.distance": "",
+      "gui.junjietrafficmod.place_preview_edit.label_destination": "Destination",
+      "gui.junjietrafficmod.place_preview_add_edit.distance": "",
+      "block.junjietrafficmod.ho_rgreenline": "绿色通道（双柱式）",
       "gui.junjietrafficmod.place_report.label_distance": "Distance",
       "gui.junjietrafficmod.cross_edit.leftleadroad": "",
+      "block.junjietrafficmod.gantr_ynoturnright": "过境货车禁止右转（龙门架）",
       "gui.junjietrafficmod.exit_number_edit.label_exit_number": "Exit Number",
+      "block.junjietrafficmod.startlimiteg": "国家高速起点限制（龙门架）",
       "gui.junjietrafficmod.exit_23_edit.label_pinyin": "Pinyin",
       "block.junjietrafficmod.gantry_s_inter_right": "枢纽右侧去向（省高速）",
       "gui.junjietrafficmod.bridge_edit.button_edit": "Save change",
       "block.junjietrafficmod.pillar_cross_t": "白色竖杆T型接口",
+      "block.junjietrafficmod.sid_enoturnleft": "过境货车禁止左转（悬臂式）",
       "gui.junjietrafficmod.exit_now_23_edit.firstline": "",
       "gui.junjietrafficmod.gantry_expwy_s_edit.label_expwy_name": "Expwy Name",
       "block.junjietrafficmod.entrance_e_1_s": "高速公路入口 顶 省级高速",
       "gui.junjietrafficmod.overpass_edit.label_direction": "Direction",
       "gui.junjietrafficmod.exit_23_edit.button_edit": "Save change",
+      "block.junjietrafficmod.startlimites": "省级高速起点限制（龙门架）",
       "gui.junjietrafficmod.tunnel_edit.button_edit": "Save change",
       "gui.junjietrafficmod.barrier_edit.length": "",
       "gui.junjietrafficmod.overpass_edit.button_edit": "Save change",
       "block.junjietrafficmod.gantry_expwy_gnumber": "国家高速公路起点编号（龙门架）",
       "block.junjietrafficmod.exit_1km": "[将被弃用]出口预告下1km",
+      "block.junjietrafficmod.ho_rlongupfinish": "长上坡终点（双柱）",
+      "gui.junjietrafficmod.startlimit_edit_2.label_road_number": "Road Number",
       "gui.junjietrafficmod.cross_edit.rightleadroad": "",
       "gui.junjietrafficmod.nextexit_edit.distance": "",
       "gui.junjietrafficmod.exitplacereport.label_place_b_pinyin": "Place B Pinyin",
       "block.junjietrafficmod.miniexitl_200": "200m出口预告左",
       "gui.junjietrafficmod.cross_edit.straightleadroad": "",
       "block.junjietrafficmod.fwq_1": "服务区预告 上",
+      "gui.junjietrafficmod.startlimit_edit_1.label_province": "Province",
       "gui.junjietrafficmod.exitplacereport.button_edit": "Save change",
+      "gui.junjietrafficmod.startlimit_edit_2.button_edit": "Save change",
       "gui.junjietrafficmod.exit_nedit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.place_report.placecname": "",
+      "block.junjietrafficmod.ho_rtolls": "收费站蓝牌 不带距离（双柱式）",
       "gui.junjietrafficmod.barrier_edit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.fwq_22_edit.fwqdistance": "",
       "gui.junjietrafficmod.cesu_edit.length": "",
@@ -6164,6 +7721,7 @@
       "gui.junjietrafficmod.exit_redit.exportname": "",
       "gui.junjietrafficmod.intergoing_edit.label_expwy_number": "Expwy number",
       "gui.junjietrafficmod.place_report.placebname": "",
+      "block.junjietrafficmod.ho_rtollg": "收费站绿牌 不带距离（双柱式）",
       "gui.junjietrafficmod.direction_edit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.longstraight_edit.kilometre": "",
       "gui.junjietrafficmod.cross_edit.leftroaddistance": "",
@@ -6190,10 +7748,12 @@
       "block.junjietrafficmod.exit_gantry_231": "出口2*3-国道-带距离（龙门架版）",
       "block.junjietrafficmod.exitreport": "绕城高速出口预告（悬臂式）",
       "block.junjietrafficmod.exit_gantry_232": "出口2*3-省道-带距离（龙门架版）",
+      "gui.junjietrafficmod.startlimit_edit_2.roadnumber": "",
       "block.junjietrafficmod.exit_gantry_233": "出口2*3-县乡道-带距离（龙门架版）",
       "block.junjietrafficmod.exit_gantry_234": "出口2*3-城市道路-带距离（龙门架版）",
       "block.junjietrafficmod.gantr_yopexit_500": "高架/快速路 500m出口预告（龙门架）",
       "item_group.junjietrafficmod.tab_delete": "Junjie交通-将被弃用",
+      "gui.junjietrafficmod.distance_edit.distance": "",
       "gui.junjietrafficmod.overpass_edit.label_info": "Info",
       "gui.junjietrafficmod.expwy_entrance_2.label_start_end": "Start \u0026 End",
       "gui.junjietrafficmod.bridge_edit.label_bridge_name": "Bridge Name",
@@ -6204,10 +7764,12 @@
       "block.junjietrafficmod.straight_arrow": "直行箭头（单柱版）",
       "gui.junjietrafficmod.exit_gsx_yedit.exportname": "",
       "block.junjietrafficmod.ho_rahfm": "安徽交通广播（立柱型）",
+      "gui.junjietrafficmod.length_edit.length": "",
       "block.junjietrafficmod.gantr_yopentl": "高架/快速路 左前方入口（龙门架）",
       "block.junjietrafficmod.gantry_g_inter_straight": "枢纽直行去向（国家高速）",
       "block.junjietrafficmod.gantr_yopentr": "高架/快速路 右前方入口（龙门架）",
       "block.junjietrafficmod.ho_rpbs_500": "分离式路基500m预告（双柱式）",
+      "gui.junjietrafficmod.place_preview_add_edit.destination": "",
       "gui.junjietrafficmod.exit_now_23_edit.secondline": "",
       "gui.junjietrafficmod.exit_number_edit.button_edit": "Save change",
       "block.junjietrafficmod.bridge": "桥梁长度（悬臂式）",
@@ -6215,14 +7777,20 @@
       "block.junjietrafficmod.diaotounow": "掉头出口",
       "gui.junjietrafficmod.interchange_info_edit.exportb": "",
       "gui.junjietrafficmod.expwy_entrance_g_1.expwynumber": "",
+      "gui.junjietrafficmod.section_edit.button_edit": "Save change",
       "gui.junjietrafficmod.gantry_speed_limit.minimumspeed": "",
+      "gui.junjietrafficmod.place_preview_edit.destination": "",
       "block.junjietrafficmod.strict_road_2": "严管路段（标题黄色强调）（立柱型）",
       "gui.junjietrafficmod.gantry_expwy_s_edit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.nextexit_edit.exitnumber": "",
       "item_group.junjietrafficmod.tab_hor_2_sign": "Junjie交通-多柱式标志",
+      "block.junjietrafficmod.ho_rlongdownbegin": "长下坡起点（双柱）",
       "gui.junjietrafficmod.longstraight_edit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.service_area_edit.label_sign_text_edit": "Sign text edit",
+      "gui.junjietrafficmod.place_preview_add_edit.province": "",
       "gui.junjietrafficmod.cross_edit.label_leftroad_pinyin": "Leftroad pinyin",
+      "block.junjietrafficmod.gantr_ytollgadd": "收费站绿牌 带距离（龙门架）",
+      "block.junjietrafficmod.gantr_ylongupbegin": "长上坡起点（龙门架）",
       "block.junjietrafficmod.ho_rlsahead": "前方长直路段（双柱式）",
       "gui.junjietrafficmod.cross_edit.rightroaddistance": "",
       "gui.junjietrafficmod.expwy_gedit.button_edit": "Save change",
@@ -6235,8 +7803,9 @@
       "gui.junjietrafficmod.expwy_export_report_edit.exitnumber2": "",
       "gui.junjietrafficmod.expwy_export_report_edit.exitnumber3": "",
       "gui.junjietrafficmod.expwy_export_report_edit.exitnumber1": "",
+      "block.junjietrafficmod.ho_rlongdownfinish": "长下坡终点（双柱）",
       "gui.junjietrafficmod.cross_edit.straightroaddistance": "",
-      "block.junjietrafficmod.sid_etollgate_0m": "收费站0m预告（悬臂型）",
+      "block.junjietrafficmod.sid_etollgate_0m": "收费站0m预告（悬臂型）（将弃用）",
       "block.junjietrafficmod.direction_2": "方向（高速公路配色）（立柱型）",
       "block.junjietrafficmod.direction_1": "方向（通用地名）（立柱型）",
       "block.junjietrafficmod.ho_rpbs_2": "分离式路基2km预告（双柱式）",
@@ -6245,10 +7814,14 @@
       "block.junjietrafficmod.straight_arrow_side": "直行箭头（悬臂版）",
       "gui.junjietrafficmod.overpass_edit.overpassname": "",
       "gui.junjietrafficmod.gantry_expwy_g_edit.button_edit": "Save change",
+      "block.junjietrafficmod.gantr_ynoparkvillage": "前方村庄禁止停车（龙门架）",
       "gui.junjietrafficmod.mileage_edit.exportname": "地名",
       "gui.junjietrafficmod.gantry_expwy_s_edit.province": "",
       "block.junjietrafficmod.ho_rxjfm": "新疆电台（双柱式）",
+      "gui.junjietrafficmod.length_edit.button_edit": "Save change",
+      "gui.junjietrafficmod.startlimit_edit_1.length": "",
       "block.junjietrafficmod.entrance_e_2": "高速公路入口 中",
+      "block.junjietrafficmod.gantr_ytollg": "收费站绿牌 不带距离（龙门架）",
       "gui.junjietrafficmod.expwy_export_report_edit.branchnumber": "",
       "gui.junjietrafficmod.exit_gsx_yedit.label_road_number": "Road number",
       "gui.junjietrafficmod.exit_number_edit.exitnumber": "",
@@ -6258,13 +7831,18 @@
       "block.junjietrafficmod.sid_eopexitl": "高架/快速路 左前方出口（悬臂式）",
       "gui.junjietrafficmod.expwy_gedit.secondline": "",
       "block.junjietrafficmod.limit_car": "行车道限速（龙门架版）",
+      "block.junjietrafficmod.gantr_ytolls": "收费站蓝牌 不带距离（龙门架）",
       "gui.junjietrafficmod.expwy_entrance_s_1.exportname": "地名",
       "block.junjietrafficmod.gantry_s_inter_straight": "枢纽直行去向（省高速）",
+      "gui.junjietrafficmod.section_edit.label_section": "Section",
       "block.junjietrafficmod.strict_road": "严管路段（立柱型）",
       "block.junjietrafficmod.exit_now_gantry_237": "出口2*3-国家高速-无距离（龙门架版）",
+      "block.junjietrafficmod.sid_elongdownbegin": "长下坡起点（悬臂）",
       "block.junjietrafficmod.exit_now_gantry_236": "出口2*3-空行-无距离（龙门架版）",
       "block.junjietrafficmod.exit_now_gantry_235": "出口2*3-快速路-无距离（龙门架版）",
+      "block.junjietrafficmod.sid_elongdownfinish": "长下坡终点（悬臂）",
       "block.junjietrafficmod.exit_now_gantry_234": "出口2*3-城市道路-无距离（龙门架版）",
+      "block.junjietrafficmod.ho_rnoturnright": "过境货车禁止右转（双柱式）",
       "gui.junjietrafficmod.interchange_info_edit.label_sign_text_edit": "Sign text edit",
       "block.junjietrafficmod.exit_now_gantry_238": "出口2*3-省级高速-无距离（龙门架版）",
       "block.junjietrafficmod.exit_now_gantry_233": "出口2*3-县乡道-无距离（龙门架版）",
@@ -6277,11 +7855,13 @@
       "gui.junjietrafficmod.expwy_export_report_edit.exportname2": "",
       "block.junjietrafficmod.sid_eopexitr": "高架/快速路 右前方出口（悬臂式）",
       "block.junjietrafficmod.gantry_longstraight": "长直路段谨慎驾驶（龙门架）",
+      "gui.junjietrafficmod.place_preview_add_edit.label_distance": "Distance",
       "gui.junjietrafficmod.place_report.button_edit": "Save change",
       "gui.junjietrafficmod.exit_nedit.label_first_line": "First Line",
       "block.junjietrafficmod.hor_exitnumber_0": "出口编号附加-不带字母（立柱）",
       "gui.junjietrafficmod.overpass_edit.label_overpass_sign": "Overpass Sign",
       "block.junjietrafficmod.exitxy": "[将被弃用]出口预告上（县乡道+1地名）",
+      "block.junjietrafficmod.gantr_ygreenline": "绿色通道（龙门架）",
       "gui.junjietrafficmod.exit_gsx_yedit.roadnumber": "",
       "gui.junjietrafficmod.gantry_expwy_g_edit.label_expwy_number": "Expwy Number",
       "gui.junjietrafficmod.cross_edit.label_direction": "Direction",
@@ -6292,6 +7872,7 @@
       "gui.junjietrafficmod.exit_gsx_yedit.label_sign_text_edit": "Sign text edit",
       "block.junjietrafficmod.tip_9": "提示牌9-严禁倒车",
       "item_group.junjietrafficmod.tab_pillar": "Junjie交通-支架",
+      "block.junjietrafficmod.gantr_ytollsadd": "收费站蓝牌 带距离（龙门架）",
       "gui.junjietrafficmod.intergoing_edit.direction": "",
       "block.junjietrafficmod.tip_2": "提示牌2-前方出口",
       "block.junjietrafficmod.tip_1": "提示牌1-大车靠右",
@@ -6319,6 +7900,7 @@
       "block.junjietrafficmod.hor_exitnumber_a": "出口编号附加-带字母A（立柱）",
       "block.junjietrafficmod.exit_232": "出口2*3-省道-带距离",
       "block.junjietrafficmod.hor_exitnumber_b": "出口编号附加-带字母B（立柱）",
+      "gui.junjietrafficmod.startlimit_edit_1.roadnumber": "",
       "gui.junjietrafficmod.intergoing_edit.label_second_line": "Second line",
       "block.junjietrafficmod.entrance_e_3r": "高速公路入口 下 入口右",
       "block.junjietrafficmod.exit_237": "出口2*3-国家高速-带距离",
@@ -6329,10 +7911,12 @@
       "block.junjietrafficmod.exit_236": "出口2*3-空行-带距离",
       "gui.junjietrafficmod.cesu_edit.label_long_straight_sign_edit": "Long Straight Sign Edit",
       "gui.junjietrafficmod.expwy_export_report_edit.button_edit": "Save change",
+      "block.junjietrafficmod.sid_elongupfinish": "长上坡终点（悬臂）",
       "block.junjietrafficmod.gantry_expwy_begin": "高速公路起点（龙门架）",
       "gui.junjietrafficmod.longstraight_edit.direction": "",
       "block.junjietrafficmod.ho_rls": "长直路段谨慎驾驶（双柱式）",
       "item_group.junjietrafficmod.tab_hor_1_sign": "Junjie交通-单柱式标志",
+      "block.junjietrafficmod.startlimitrg": "国道起点限制（龙门架）",
       "block.junjietrafficmod.left_arrow": "左箭头（单柱版）",
       "gui.junjietrafficmod.strict_road_edit.roadsection": "",
       "gui.junjietrafficmod.interchange_edit.button_edit": "Save change",
@@ -6345,6 +7929,7 @@
       "gui.junjietrafficmod.cesu_edit.label_kilometre": "kilometre",
       "gui.junjietrafficmod.cross_edit.button_edit": "Save change",
       "gui.junjietrafficmod.place_report.label_distance2": "Distance",
+      "block.junjietrafficmod.startlimitrs": "省道起点限制（龙门架）",
       "gui.junjietrafficmod.place_report.label_distance1": "Distance",
       "gui.junjietrafficmod.exit_23_edit.firstline": "",
       "block.junjietrafficmod.hordrivetiredly": "请勿疲劳驾驶（双柱式）",
@@ -6374,6 +7959,7 @@
       "gui.junjietrafficmod.road_number_edit.button_edit": "Save change",
       "block.junjietrafficmod.sidedrivetiredly": "请勿疲劳驾驶（悬臂式）",
       "block.junjietrafficmod.road_side_xy": "县乡道标识（悬臂版）",
+      "block.junjietrafficmod.ho_rlongupbegin": "长上坡起点（双柱）",
       "block.junjietrafficmod.ho_rbixiannow": "避险车道0m（双柱式）",
       "gui.junjietrafficmod.intergoing_edit.label_distance": "Distance",
       "block.junjietrafficmod.horkeep_15": "车距确认15格",
@@ -6388,10 +7974,12 @@
       "gui.junjietrafficmod.interchange_edit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.expwy_export_report_edit.distance2": "",
       "block.junjietrafficmod.gantr_yopexit_200": "高架/快速路 200m出口预告（龙门架）",
+      "block.junjietrafficmod.sid_etollsadd": "收费站蓝牌 带距离（悬臂式）",
       "item_group.junjietrafficmod.tab_t_light": "Junjie交通-交通灯（静态）",
       "block.junjietrafficmod.sid_ebixian_1": "避险车道1km（悬臂式）",
       "block.junjietrafficmod.gantr_yopexitl": "高架/快速路 左前方出口（龙门架）",
       "block.junjietrafficmod.gantr_ylsahead": "前方长直路段（龙门架）",
+      "block.junjietrafficmod.sid_etollg": "收费站绿牌 不带距离（悬臂式）",
       "block.junjietrafficmod.hor_12": "停车倒车记12分（立柱型）",
       "block.junjietrafficmod.expwy_exit_right": "高速出口处右转去向",
       "block.junjietrafficmod.gantr_yopexitr": "高架/快速路 右前方出口（龙门架）",
@@ -6399,8 +7987,11 @@
       "gui.junjietrafficmod.cesu_edit.label_length": "Length",
       "gui.junjietrafficmod.nextexit_edit.label_exit_number": "Exit number",
       "gui.junjietrafficmod.expwy_export_report_edit.label_sign_text_edit": "Sign text edit",
+      "block.junjietrafficmod.sid_etolls": "收费站蓝牌 不带距离（悬臂式）",
       "block.junjietrafficmod.siderearend": "追尾危险（悬臂式）",
       "block.junjietrafficmod.sid_eweighingstation": "测重站点（悬臂型）",
+      "gui.junjietrafficmod.place_preview_edit.label_distance": "Distance",
+      "gui.junjietrafficmod.length_edit.label_distance": "Distance",
       "block.junjietrafficmod.sid_eopentd": "高架/快速路 下方入口（悬臂式）",
       "gui.junjietrafficmod.nextexit_edit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.fwq_21_edit.label_sign_text_edit": "Sign text edit",
@@ -6435,9 +8026,11 @@
       "gui.junjietrafficmod.bridge_edit.length": "",
       "block.junjietrafficmod.gantr_ybixiannow": "避险车道0m（龙门架）",
       "block.junjietrafficmod.carmodellimit_addon": "分车型限速（附加-全程限速）",
+      "block.junjietrafficmod.gantr_ynoturnleft": "过境货车禁止左转（龙门架）",
       "block.junjietrafficmod.gantry_expwy_end": "高速公路终点（龙门架）",
       "gui.junjietrafficmod.expwy_gedit.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.exit_23_edit.pinyin": "",
+      "block.junjietrafficmod.gantr_ylongdownbegin": "长下坡起点（龙门架）",
       "block.junjietrafficmod.gantry_pillar_top": "龙门架顶横杆",
       "gui.junjietrafficmod.expwy_entrance_2.label_sign_text_edit": "Sign text edit",
       "gui.junjietrafficmod.mileage_edit.label_road_nameroad_number": "road name\u0026road number",
@@ -6445,6 +8038,7 @@
       "gui.junjietrafficmod.tunnel_edit.label_tunnel_name": "Tunnel Name",
       "block.junjietrafficmod.exit_now_238": "出口2*3-省级高速-无距离",
       "block.junjietrafficmod.exit_now_236": "出口2*3-空行-无距离",
+      "gui.junjietrafficmod.distance_edit.button_edit": "Save change",
       "block.junjietrafficmod.exit_now_237": "出口2*3-国家高速-无距离",
       "gui.junjietrafficmod.expwy_sedit.label_sign_text_edit": "Sign text edit",
       "block.junjietrafficmod.sid_elsahead": "前方长直路段（悬臂式）",
@@ -6461,13 +8055,17 @@
       "block.junjietrafficmod.exit_now_233": "出口2*3-县乡道-无距离",
       "block.junjietrafficmod.tlight_l_3": "交通灯左3",
       "gui.junjietrafficmod.cross_edit.fwqdistance": "",
+      "block.junjietrafficmod.gantr_yaccident": "严重减速警告（龙门架）",
       "gui.junjietrafficmod.expwy_sedit.firstline": "地名1",
       "gui.junjietrafficmod.expwy_export_report_edit.expwynumber": "",
       "gui.junjietrafficmod.cross_edit.label_name_of_the_road": "Name of the road",
       "gui.junjietrafficmod.intergoing_edit.label_first_line": "First line",
+      "gui.junjietrafficmod.place_preview_edit.distance": "",
       "gui.junjietrafficmod.strict_road_edit.label_road_name": "Road Name",
+      "block.junjietrafficmod.overloadingroad": "超限超载检测站（悬臂式）",
       "gui.junjietrafficmod.place_report.distancea": "",
       "gui.junjietrafficmod.longstraight_edit.label_long_straight_sign_edit": "Long Straight Sign Edit",
+      "gui.junjietrafficmod.startlimit_edit_2.province": "",
       "gui.junjietrafficmod.place_report.distanceb": "",
       "gui.junjietrafficmod.place_report.distancec": "",
       "gui.junjietrafficmod.strict_road_edit.label_road_section": "Road section",
@@ -6481,21 +8079,24 @@
       "gui.junjietrafficmod.cross_edit.nameoftheroad": "",
       "block.junjietrafficmod.bassblue": "蓝色竖杆底座",
       "block.junjietrafficmod.horkeep_30": "车距确认30格",
+      "block.junjietrafficmod.sid_elongupbegin": "长上坡起点（悬臂）",
       "gui.junjietrafficmod.cesu_edit.kilometre": "",
+      "gui.junjietrafficmod.place_preview_edit.Distance": "",
       "gui.junjietrafficmod.barrier_edit.button_edit": "Save change",
       "block.junjietrafficmod.pillarblue": "蓝色竖杆",
       "gui.junjietrafficmod.expwy_entrance_2.stardandend": ""
     },
     "zh_cn": {
       "block.junjietrafficmod.exitr": "[将被弃用]出口预告上（路名+1地名）",
+      "gui.junjietrafficmod.place_preview_edit.label_length": "",
       "gui.junjietrafficmod.place_report.label_sign_text_edit": "路标内容编辑",
-      "gui.junjietrafficmod.gantry_pile_number_edit.label_gantry_pile_number": "龙门架桩号",
       "block.junjietrafficmod.exitn": "[将被弃用]出口预告上（无附加+2地名）",
+      "gui.junjietrafficmod.gantry_pile_number_edit.label_gantry_pile_number": "龙门架桩号",
       "block.junjietrafficmod.exitg": "[将被弃用]出口预告上（国道+1地名）",
       "block.junjietrafficmod.ho_rplacereport": "地区预告（双柱式）",
       "item_group.junjietrafficmod.tab_gantry_sign": "Junjie交通-龙门架标志",
-      "gui.junjietrafficmod.bridge_edit.pinyin": "",
       "gui.junjietrafficmod.interchange_info_edit.label_export_b": "出口B",
+      "gui.junjietrafficmod.bridge_edit.pinyin": "",
       "gui.junjietrafficmod.interchange_info_edit.label_export_a": "出口A",
       "block.junjietrafficmod.sid_etunnel": "隧道信息（悬臂型）",
       "gui.junjietrafficmod.fwq_21_edit.fwqname": "",
@@ -6503,37 +8104,54 @@
       "gui.junjietrafficmod.gantry_pile_number_edit.label_sign_text_edit": "路标内容编辑",
       "block.junjietrafficmod.exits": "[将被弃用]出口预告上（省道+1地名）",
       "gui.junjietrafficmod.exit_now_23_edit.Pinyin": "",
+      "block.junjietrafficmod.ho_rpreviewe_2": "目的地预告 绿牌 国家高速 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewe_1": "目的地预告 绿牌 地名 （双柱式）",
       "block.junjietrafficmod.mileage_r": "高速公路里程牌",
       "gui.junjietrafficmod.expwy_export_report_edit.label_distance": "距离",
+      "gui.junjietrafficmod.place_preview_add_edit.label_destination": "目的地",
       "gui.junjietrafficmod.place_report.label_place_b": "B地",
       "gui.junjietrafficmod.place_report.label_place_c": "C地",
       "block.junjietrafficmod.cesufinish": "区间测速结束",
+      "gui.junjietrafficmod.section_edit.section": "成华大道~二仙桥",
       "gui.junjietrafficmod.expwy_entrance_2.button_edit": "保存更改",
       "gui.junjietrafficmod.exit_redit.roadname": "",
       "gui.junjietrafficmod.exit_23_edit.label_second_line": "第二行",
       "gui.junjietrafficmod.bridge_edit.surviceareaname": "",
       "gui.junjietrafficmod.place_report.label_place_a": "A地",
-      "gui.junjietrafficmod.cross_edit.label_left_lead_road": "左侧抵达道路名",
+      "gui.junjietrafficmod.cross_edit.label_left_lead_road": "左侧抵达",
       "gui.junjietrafficmod.expwy_entrance_s_1.province": "",
+      "block.junjietrafficmod.ho_rpreviewe_8": "目的地预告 绿牌 快速路 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewe_7": "目的地预告 绿牌 普通公路 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewe_6": "目的地预告 绿牌 县乡道 （双柱式）",
       "gui.junjietrafficmod.exit_now_23_edit.distance": "",
+      "block.junjietrafficmod.ho_rpreviewe_5": "目的地预告 绿牌 省道（双柱式）",
       "block.junjietrafficmod.seatbelt": "安全带（立柱型）",
+      "block.junjietrafficmod.ho_rpreviewe_4": "目的地预告 绿牌 国道 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewe_3": "目的地预告 绿牌 省级高速 （双柱式）",
       "gui.junjietrafficmod.mileage_edit.label_mileage": "里程",
       "gui.junjietrafficmod.fwq_22_edit.fwqname": "",
       "gui.junjietrafficmod.fwq_22_edit.label_service_area_name": "服务区名称",
+      "block.junjietrafficmod.sid_eaccident": "严重减速警告（悬臂式）",
       "gui.junjietrafficmod.exitplacereport.placeaname": "",
+      "block.junjietrafficmod.ho_raccident": "严重减速警告（双柱式）",
+      "gui.junjietrafficmod.section_edit.label_length": "",
       "block.junjietrafficmod.interchange_a_1": "枢纽信息A无距离（立柱型）",
       "gui.junjietrafficmod.gantry_speed_limit.label_maximum_speed": "最高限速",
-      "block.junjietrafficmod.interchange_a_2": "枢纽信息A1.5km（立柱型）",
-      "gui.junjietrafficmod.expwy_sedit.label_province": "所属省份（x高速）",
       "gui.junjietrafficmod.service_area_edit.label_pinyin": "拼音",
-      "gui.junjietrafficmod.cross_edit.label_leftroad_distance": "左侧抵达道路距离",
+      "gui.junjietrafficmod.expwy_sedit.label_province": "所属省份（x高速）",
+      "block.junjietrafficmod.interchange_a_2": "枢纽信息A1.5km（立柱型）",
+      "gui.junjietrafficmod.cross_edit.label_leftroad_distance": "左侧距离",
+      "block.junjietrafficmod.sid_egreenline": "绿色通道（悬臂式）",
       "gui.junjietrafficmod.overpass_edit.direction": "",
+      "gui.junjietrafficmod.place_preview_edit.label_province": "所属省份",
+      "block.junjietrafficmod.gantr_ynoparkslow": "减速慢行禁止停车（龙门架）",
       "block.junjietrafficmod.mileage_rn": "普通公路里程牌（自定义路名）",
       "gui.junjietrafficmod.place_report.placea": "",
       "block.junjietrafficmod.sid_eexitnumber": "[将被弃用]出口编号（用于悬臂上附加）",
       "gui.junjietrafficmod.intergoing_edit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.exit_now_23_edit.button_edit": "保存更改",
       "block.junjietrafficmod.mileage_rs": "普通公路里程牌（省道）",
+      "gui.junjietrafficmod.distance_edit.roadnumber": "",
       "gui.junjietrafficmod.overpass_edit.line2": "",
       "gui.junjietrafficmod.overpass_edit.line1": "",
       "block.junjietrafficmod.sid_elsremaining": "长直路段余长（悬臂式）",
@@ -6548,24 +8166,29 @@
       "block.junjietrafficmod.sid_ecross_4": "普通公路指路牌D（悬臂型）",
       "gui.junjietrafficmod.exitplacereport.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.exit_now_23_edit.label_pinyin": "拼音",
+      "block.junjietrafficmod.ho_rnoparkvillage": "前方村庄禁止停车（双柱式）",
       "block.junjietrafficmod.cross_3": "车道指引-左转(龙门架)",
       "block.junjietrafficmod.cross_2": "车道指引-掉头\u0026左转(龙门架)",
       "block.junjietrafficmod.cross_1": "车道指引-掉头(龙门架)",
       "gui.junjietrafficmod.mileage_edit.label_sign_text_edit": "路标内容编辑",
+      "gui.junjietrafficmod.distance_edit.label_length": "道路编号",
       "gui.junjietrafficmod.expwy_export_report_edit.label_expwy_number": "高速公路编号",
       "gui.junjietrafficmod.exit_23_edit.label_exit_sign": "出口标志",
       "block.junjietrafficmod.tlight_3": "交通灯底3",
       "block.junjietrafficmod.tlight_2": "交通灯底2",
       "block.junjietrafficmod.tlight_1": "交通灯底1",
       "block.junjietrafficmod.interchange_b_1": "枢纽信息B无距离（立柱型）",
-      "block.junjietrafficmod.tlight_6": "交通灯底6",
       "block.junjietrafficmod.interchange_b_2": "枢纽信息B1.5km（立柱型）",
-      "block.junjietrafficmod.tlight_5": "交通灯底5",
+      "block.junjietrafficmod.tlight_6": "交通灯底6",
       "gui.junjietrafficmod.expwy_entrance_g_1.label_expwy_number": "高速公路编号",
+      "block.junjietrafficmod.tlight_5": "交通灯底5",
       "block.junjietrafficmod.tlight_4": "交通灯底4",
       "block.junjietrafficmod.gantr_ymwater": "重要水体谨慎驾驶（龙门架）",
       "gui.junjietrafficmod.bridge_edit.label_length": "长度",
+      "gui.junjietrafficmod.place_preview_add_edit.button_edit": "保存更改",
+      "block.junjietrafficmod.cross_8": "车道指引-掉头\u0026直行(龙门架)",
       "block.junjietrafficmod.cross_7": "车道指引-右转(龙门架)",
+      "gui.junjietrafficmod.length_edit.label_length": "长度",
       "block.junjietrafficmod.cross_6": "车道指引-直行\u0026右转(龙门架)",
       "block.junjietrafficmod.cross_5": "车道指引-直行(龙门架)",
       "block.junjietrafficmod.cross_4": "车道指引-左转\u0026直行(龙门架)",
@@ -6584,6 +8207,8 @@
       "block.junjietrafficmod.limit_truck": "客货车道限速（龙门架版）",
       "gui.junjietrafficmod.intergoing_edit.firstline": "",
       "block.junjietrafficmod.gantr_ybixian_1": "避险车道1km（龙门架）",
+      "gui.junjietrafficmod.place_preview_edit.province": "",
+      "gui.junjietrafficmod.startlimit_edit_1.button_edit": "保存更改",
       "block.junjietrafficmod.road_xy": "县乡道标识（单柱版）",
       "gui.junjietrafficmod.gantry_expwy_s_edit.label_expwy_number": "高速公路编号",
       "gui.junjietrafficmod.bridge_edit.bridgename": "",
@@ -6593,6 +8218,7 @@
       "block.junjietrafficmod.gantry_s_inter_left": "枢纽左侧去向（省高速）",
       "block.junjietrafficmod.ho_rcrosswind": "注意横风（双柱式）",
       "block.junjietrafficmod.gantry_exitnumber_0": "出口编号附加-不带字母（龙门架）",
+      "gui.junjietrafficmod.section_edit.length": "",
       "gui.junjietrafficmod.intergoing_edit.label_province": "所属省份（x高速）",
       "block.junjietrafficmod.tlight_r": "交通灯右1",
       "block.junjietrafficmod.side_12": "停车倒车记12分（悬臂型）",
@@ -6606,10 +8232,14 @@
       "gui.junjietrafficmod.gantry_expwy_s_edit.expwyname": "",
       "block.junjietrafficmod.fwq_21": "服务区预告 下 带箭头",
       "block.junjietrafficmod.sid_ebixiannow": "避险车道0m（悬臂式）",
-      "gui.junjietrafficmod.intergoing_edit.secondline": "",
       "block.junjietrafficmod.fwq_22": "服务区预告 下 自定义距离",
+      "gui.junjietrafficmod.intergoing_edit.secondline": "",
       "gui.junjietrafficmod.exitplacereport.label_place_a_pinyin": "A地拼音",
       "block.junjietrafficmod.ho_rmwater": "重要水体谨慎驾驶（双柱式）",
+      "block.junjietrafficmod.ho_rpreviewt_3": "目的地预告 景点牌 右转 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewt_2": "目的地预告 景点牌 直行 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewt_1": "目的地预告 景点牌 左转 （双柱式）",
+      "block.junjietrafficmod.ho_rtollgadd": "收费站绿牌 带距离（双柱式）",
       "gui.junjietrafficmod.exit_23_edit.distance": "",
       "gui.junjietrafficmod.exit_redit.button_edit": "保存更改",
       "block.junjietrafficmod.road_side_s": "省道标识（悬臂版）",
@@ -6618,27 +8248,35 @@
       "block.junjietrafficmod.gantr_ylsremaining": "长直路段余长（龙门架）",
       "gui.junjietrafficmod.fwq_21_edit.button_edit": "保存更改",
       "gui.junjietrafficmod.direction_edit.button_edit": "保存更改",
+      "block.junjietrafficmod.sid_etollgadd": "收费站绿牌 带距离（悬臂式）",
       "gui.junjietrafficmod.gantry_expwy_g_edit.label_expwy_name": "高速公路名",
       "block.junjietrafficmod.gantry_exitnumber_a": "出口编号附加-带字母A（龙门架）",
+      "block.junjietrafficmod.gantr_ylongupfinish": "长上坡终点（龙门架）",
       "block.junjietrafficmod.gantry_exitnumber_b": "出口编号附加-带字母B（龙门架）",
       "block.junjietrafficmod.pillar_side": "白色横杆",
+      "block.junjietrafficmod.sid_enoparkvillage": "前方村庄禁止停车（悬臂式）",
       "gui.junjietrafficmod.barrier_edit.label_length": "长度",
       "block.junjietrafficmod.guo_3noout": "国三禁止驶出",
       "block.junjietrafficmod.side_exitnumber_a": "出口编号附加-带字母A（悬臂）",
       "block.junjietrafficmod.side_exitnumber_b": "出口编号附加-带字母B（悬臂）",
       "gui.junjietrafficmod.road_number_edit.roadnumber": "",
       "gui.junjietrafficmod.direction_edit.label_direction": "方向",
+      "gui.junjietrafficmod.place_preview_edit.roadnumber": "",
       "gui.junjietrafficmod.exit_redit.label_road_name": "道路名",
       "gui.junjietrafficmod.interchange_info_edit.label_straight": "直行",
+      "block.junjietrafficmod.sid_enoparkslow": "减速慢行禁止停车（悬臂式）",
+      "gui.junjietrafficmod.place_preview_add_edit.label_province": "所属省份",
       "gui.junjietrafficmod.direction_edit.label_length": "长度",
       "gui.junjietrafficmod.expwy_gedit.firstline": "",
       "gui.junjietrafficmod.cesu_edit.label_road_sign_edit": "测速标志编辑",
       "gui.junjietrafficmod.service_area_edit.label_survice_area_name": "服务区名称",
       "gui.junjietrafficmod.direction_edit.direction": "",
+      "block.junjietrafficmod.ho_rnoturnleft": "过境货车禁止左转（双柱式）",
       "gui.junjietrafficmod.fwq_22_edit.button_edit": "保存更改",
       "gui.junjietrafficmod.expwy_sedit.secondline": "地名2",
       "block.junjietrafficmod.exit_3km": "[将被弃用]出口预告下3km",
       "gui.junjietrafficmod.expwy_export_report_edit.label_export_name": "出口名",
+      "block.junjietrafficmod.gantr_ylongdownfinish": "长下坡终点（龙门架）",
       "gui.junjietrafficmod.nextexit_edit.button_edit": "保存更改",
       "block.junjietrafficmod.land_slide_area": "滑坡路段（悬臂式）",
       "block.junjietrafficmod.expwy_exit_straight": "高速出口处直行去向",
@@ -6646,58 +8284,87 @@
       "gui.junjietrafficmod.expwy_entrance_s_1.label_province": "所属省份（x高速）",
       "block.junjietrafficmod.entrance_e_3500m": "高速公路入口 下 入口500m",
       "gui.junjietrafficmod.expwy_gedit.label_expwy_number": "高速公路编号",
+      "gui.junjietrafficmod.distance_edit.label_distance": "距离",
       "gui.junjietrafficmod.longstraight_edit.button_edit": "保存更改",
+      "gui.junjietrafficmod.startlimit_edit_2.label_province": "",
       "block.junjietrafficmod.horrearend": "追尾危险（双柱式）",
+      "gui.junjietrafficmod.startlimit_edit_1.label_road_number": "道路编号",
       "gui.junjietrafficmod.expwy_entrance_g_1.label_sign_text_edit": "路标内容编辑",
+      "block.junjietrafficmod.ho_rpreviewr_8": "目的地预告 蓝牌 快速路 （双柱式）",
       "gui.junjietrafficmod.exit_redit.label_export_name": "出口名",
       "block.junjietrafficmod.ho_rbixian_500": "避险车道500m（双柱式）",
+      "block.junjietrafficmod.ho_rpreviewr_7": "目的地预告 蓝牌 普通公路 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewr_6": "目的地预告 蓝牌 县乡道 （双柱式）",
       "block.junjietrafficmod.pillar_cross_3": "白色竖杆侧T接口",
       "block.junjietrafficmod.pillar_cross_4": "白色竖杆四向接口",
       "block.junjietrafficmod.exitnow": "[将被弃用]出口预告下0m",
-      "gui.junjietrafficmod.cross_edit.label_right_lead_road": "右侧抵达道路名称",
+      "block.junjietrafficmod.sid_enoturnright": "过境货车禁止右转（悬臂式）",
+      "gui.junjietrafficmod.cross_edit.label_right_lead_road": "右侧抵达",
       "block.junjietrafficmod.side_exitnumber_0": "出口编号附加-不带字母（悬臂）",
       "gui.junjietrafficmod.exit_23_edit.label_distance": "距离",
       "gui.junjietrafficmod.expwy_gedit.label_expwy_name": "高速公路名",
       "gui.junjietrafficmod.fwq_22_edit.label_sign_text_edit": "路标内容编辑",
       "block.junjietrafficmod.ho_rlsr": "长直路段余长（双柱式）",
+      "block.junjietrafficmod.ho_rtollsadd": "收费站蓝牌 带距离（双柱式）",
       "block.junjietrafficmod.bad_weather": "雨雪雾天（悬臂式）",
       "block.junjietrafficmod.gantry_g_inter_right": "枢纽右侧去向（国家高速）",
+      "block.junjietrafficmod.ho_rnoparkslow": "减速慢行禁止停车（双柱式）",
       "block.junjietrafficmod.service_area_entrance": "服务区入口",
       "block.junjietrafficmod.ho_rbixian_1": "避险车道1km（双柱式）",
       "block.junjietrafficmod.cesubegin": "区间测速开始",
+      "block.junjietrafficmod.ho_rpreviewr_5": "目的地预告 蓝牌 省道 （双柱式）",
       "block.junjietrafficmod.miniexitl_100": "100m出口预告左",
-      "block.junjietrafficmod.sid_etollgate_500m": "收费站500m预告（悬臂型）",
+      "gui.junjietrafficmod.startlimit_edit_1.province": "",
+      "block.junjietrafficmod.ho_rpreviewr_4": "目的地预告 蓝牌 国道 （双柱式）",
+      "block.junjietrafficmod.sid_etollgate_500m": "收费站500m预告（悬臂型）（将弃用）",
+      "block.junjietrafficmod.ho_rpreviewr_3": "目的地预告 蓝牌 省级高速 （双柱式）",
+      "block.junjietrafficmod.ho_rpreviewr_2": "目的地预告 蓝牌 国家高速 （双柱式）",
       "gui.junjietrafficmod.direction_edit.length": "",
-      "gui.junjietrafficmod.cross_edit.label_straightroad_pinyin": "直行抵达道路拼音",
+      "block.junjietrafficmod.ho_rpreviewr_1": "目的地预告 蓝牌 地名 （双柱式）",
+      "gui.junjietrafficmod.place_preview_edit.button_edit": "保存更改",
+      "gui.junjietrafficmod.cross_edit.label_straightroad_pinyin": "拼音",
       "block.junjietrafficmod.horkeepspace": "车距确认（双柱式）",
       "gui.junjietrafficmod.exit_now_23_edit.label_second_line": "第二行",
       "gui.junjietrafficmod.bridge_edit.label_sign_text_edit": "路标内容编辑",
+      "gui.junjietrafficmod.length_edit.distance": "",
+      "gui.junjietrafficmod.place_preview_edit.label_destination": "目的地",
+      "gui.junjietrafficmod.place_preview_add_edit.distance": "",
+      "block.junjietrafficmod.ho_rgreenline": "绿色通道（悬臂式）",
       "gui.junjietrafficmod.place_report.label_distance": "距离",
       "gui.junjietrafficmod.cross_edit.leftleadroad": "",
+      "block.junjietrafficmod.gantr_ynoturnright": "过境货车禁止右转（龙门架）",
       "gui.junjietrafficmod.exit_number_edit.label_exit_number": "出口编号",
+      "block.junjietrafficmod.startlimiteg": "国家高速起点限制（龙门架）",
       "gui.junjietrafficmod.exit_23_edit.label_pinyin": "拼音",
       "block.junjietrafficmod.gantry_s_inter_right": "枢纽右侧去向（省高速）",
       "gui.junjietrafficmod.bridge_edit.button_edit": "保存更改",
       "block.junjietrafficmod.pillar_cross_t": "白色竖杆T型接口",
+      "block.junjietrafficmod.sid_enoturnleft": "过境货车禁止左转（悬臂式）",
       "gui.junjietrafficmod.exit_now_23_edit.firstline": "",
       "gui.junjietrafficmod.gantry_expwy_s_edit.label_expwy_name": "高速公路名",
       "block.junjietrafficmod.entrance_e_1_s": "高速公路入口 顶 省级高速",
       "gui.junjietrafficmod.overpass_edit.label_direction": "方向",
       "gui.junjietrafficmod.exit_23_edit.button_edit": "保存更改",
+      "block.junjietrafficmod.startlimites": "省级高速起点限制（龙门架）",
       "gui.junjietrafficmod.tunnel_edit.button_edit": "保存更改",
       "gui.junjietrafficmod.barrier_edit.length": "",
       "gui.junjietrafficmod.overpass_edit.button_edit": "保存更改",
       "block.junjietrafficmod.gantry_expwy_gnumber": "国家高速公路起点编号（龙门架）",
       "block.junjietrafficmod.exit_1km": "[将被弃用]出口预告下1km",
+      "block.junjietrafficmod.ho_rlongupfinish": "长上坡终点（双柱）",
+      "gui.junjietrafficmod.startlimit_edit_2.label_road_number": "道路编号",
       "gui.junjietrafficmod.cross_edit.rightleadroad": "",
       "gui.junjietrafficmod.nextexit_edit.distance": "",
       "gui.junjietrafficmod.exitplacereport.label_place_b_pinyin": "B地拼音",
       "block.junjietrafficmod.miniexitl_200": "200m出口预告左",
       "gui.junjietrafficmod.cross_edit.straightleadroad": "",
       "block.junjietrafficmod.fwq_1": "服务区预告 上",
+      "gui.junjietrafficmod.startlimit_edit_1.label_province": "所属省份",
       "gui.junjietrafficmod.exitplacereport.button_edit": "保存更改",
+      "gui.junjietrafficmod.startlimit_edit_2.button_edit": "保存更改",
       "gui.junjietrafficmod.exit_nedit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.place_report.placecname": "",
+      "block.junjietrafficmod.ho_rtolls": "收费站蓝牌 不带距离（双柱式）",
       "gui.junjietrafficmod.barrier_edit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.fwq_22_edit.fwqdistance": "",
       "gui.junjietrafficmod.cesu_edit.length": "",
@@ -6710,6 +8377,7 @@
       "gui.junjietrafficmod.exit_redit.exportname": "",
       "gui.junjietrafficmod.intergoing_edit.label_expwy_number": "高速公路编号",
       "gui.junjietrafficmod.place_report.placebname": "",
+      "block.junjietrafficmod.ho_rtollg": "收费站绿牌 不带距离（双柱式）",
       "gui.junjietrafficmod.direction_edit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.longstraight_edit.kilometre": "",
       "gui.junjietrafficmod.cross_edit.leftroaddistance": "",
@@ -6731,15 +8399,17 @@
       "block.junjietrafficmod.exit_gantry_235": "出口2*3-快速路-带距离（龙门架版）",
       "block.junjietrafficmod.exit_gantry_236": "出口2*3-空行-带距离（龙门架版）",
       "block.junjietrafficmod.exit_gantry_237": "出口2*3-国家高速-带距离（龙门架版）",
-      "gui.junjietrafficmod.cross_edit.label_rightroad_pinyin": "右侧抵达道路拼音",
+      "gui.junjietrafficmod.cross_edit.label_rightroad_pinyin": "拼音",
       "block.junjietrafficmod.exit_gantry_238": "出口2*3-省级高速-带距离（龙门架版）",
       "block.junjietrafficmod.exit_gantry_231": "出口2*3-国道-带距离（龙门架版）",
       "block.junjietrafficmod.exitreport": "绕城高速出口预告（悬臂式）",
       "block.junjietrafficmod.exit_gantry_232": "出口2*3-省道-带距离（龙门架版）",
+      "gui.junjietrafficmod.startlimit_edit_2.roadnumber": "",
       "block.junjietrafficmod.exit_gantry_233": "出口2*3-县乡道-带距离（龙门架版）",
       "block.junjietrafficmod.exit_gantry_234": "出口2*3-城市道路-带距离（龙门架版）",
       "block.junjietrafficmod.gantr_yopexit_500": "高架/快速路 500m出口预告（龙门架）",
-      "item_group.junjietrafficmod.tab_delete": "Junjie交通-将被弃用",
+      "item_group.junjietrafficmod.tab_delete": "Junjie交通-弃用方块(以后可能会删除)",
+      "gui.junjietrafficmod.distance_edit.distance": "",
       "gui.junjietrafficmod.overpass_edit.label_info": "内容",
       "gui.junjietrafficmod.expwy_entrance_2.label_start_end": "起终点",
       "gui.junjietrafficmod.bridge_edit.label_bridge_name": "桥名称",
@@ -6750,10 +8420,12 @@
       "block.junjietrafficmod.straight_arrow": "直行箭头（单柱版）",
       "gui.junjietrafficmod.exit_gsx_yedit.exportname": "",
       "block.junjietrafficmod.ho_rahfm": "安徽交通广播（立柱型）",
+      "gui.junjietrafficmod.length_edit.length": "",
       "block.junjietrafficmod.gantr_yopentl": "高架/快速路 左前方入口（龙门架）",
       "block.junjietrafficmod.gantry_g_inter_straight": "枢纽直行去向（国家高速）",
       "block.junjietrafficmod.gantr_yopentr": "高架/快速路 右前方入口（龙门架）",
       "block.junjietrafficmod.ho_rpbs_500": "分离式路基500m预告（双柱式）",
+      "gui.junjietrafficmod.place_preview_add_edit.destination": "",
       "gui.junjietrafficmod.exit_now_23_edit.secondline": "",
       "gui.junjietrafficmod.exit_number_edit.button_edit": "保存更改",
       "block.junjietrafficmod.bridge": "桥梁长度（悬臂式）",
@@ -6761,14 +8433,20 @@
       "block.junjietrafficmod.diaotounow": "掉头出口",
       "gui.junjietrafficmod.interchange_info_edit.exportb": "",
       "gui.junjietrafficmod.expwy_entrance_g_1.expwynumber": "",
+      "gui.junjietrafficmod.section_edit.button_edit": "保存更改",
       "gui.junjietrafficmod.gantry_speed_limit.minimumspeed": "",
+      "gui.junjietrafficmod.place_preview_edit.destination": "",
       "block.junjietrafficmod.strict_road_2": "严管路段（标题黄色强调）（立柱型）",
       "gui.junjietrafficmod.gantry_expwy_s_edit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.nextexit_edit.exitnumber": "",
       "item_group.junjietrafficmod.tab_hor_2_sign": "Junjie交通-多柱式标志",
+      "block.junjietrafficmod.ho_rlongdownbegin": "长下坡起点（双柱）",
       "gui.junjietrafficmod.longstraight_edit.label_sign_text_edit": "",
       "gui.junjietrafficmod.service_area_edit.label_sign_text_edit": "路标内容编辑",
-      "gui.junjietrafficmod.cross_edit.label_leftroad_pinyin": "左侧抵达道路距离",
+      "gui.junjietrafficmod.place_preview_add_edit.province": "",
+      "gui.junjietrafficmod.cross_edit.label_leftroad_pinyin": "拼音",
+      "block.junjietrafficmod.gantr_ytollgadd": "收费站绿牌 带距离（龙门架）",
+      "block.junjietrafficmod.gantr_ylongupbegin": "长上坡起点（龙门架）",
       "block.junjietrafficmod.ho_rlsahead": "前方长直路段（双柱式）",
       "gui.junjietrafficmod.cross_edit.rightroaddistance": "",
       "gui.junjietrafficmod.expwy_gedit.button_edit": "保存更改",
@@ -6781,8 +8459,9 @@
       "gui.junjietrafficmod.expwy_export_report_edit.exitnumber2": "",
       "gui.junjietrafficmod.expwy_export_report_edit.exitnumber3": "",
       "gui.junjietrafficmod.expwy_export_report_edit.exitnumber1": "",
+      "block.junjietrafficmod.ho_rlongdownfinish": "长下坡终点（双柱）",
       "gui.junjietrafficmod.cross_edit.straightroaddistance": "",
-      "block.junjietrafficmod.sid_etollgate_0m": "收费站0m预告（悬臂型）",
+      "block.junjietrafficmod.sid_etollgate_0m": "收费站0m预告（悬臂型）（将弃用）",
       "block.junjietrafficmod.direction_2": "方向（高速公路配色）（立柱型）",
       "block.junjietrafficmod.direction_1": "方向（通用地名）（立柱型）",
       "block.junjietrafficmod.ho_rpbs_2": "分离式路基2km预告（双柱式）",
@@ -6791,10 +8470,14 @@
       "block.junjietrafficmod.straight_arrow_side": "直行箭头（悬臂版）",
       "gui.junjietrafficmod.overpass_edit.overpassname": "",
       "gui.junjietrafficmod.gantry_expwy_g_edit.button_edit": "保存更改",
+      "block.junjietrafficmod.gantr_ynoparkvillage": "前方村庄禁止停车（龙门架）",
       "gui.junjietrafficmod.mileage_edit.exportname": "地名",
       "gui.junjietrafficmod.gantry_expwy_s_edit.province": "",
       "block.junjietrafficmod.ho_rxjfm": "新疆电台（双柱式）",
+      "gui.junjietrafficmod.length_edit.button_edit": "保存更改",
+      "gui.junjietrafficmod.startlimit_edit_1.length": "",
       "block.junjietrafficmod.entrance_e_2": "高速公路入口 中",
+      "block.junjietrafficmod.gantr_ytollg": "收费站绿牌 不带距离（龙门架）",
       "gui.junjietrafficmod.expwy_export_report_edit.branchnumber": "",
       "gui.junjietrafficmod.exit_gsx_yedit.label_road_number": "道路编号",
       "gui.junjietrafficmod.exit_number_edit.exitnumber": "",
@@ -6804,13 +8487,18 @@
       "block.junjietrafficmod.sid_eopexitl": "高架/快速路 左前方出口（悬臂式）",
       "gui.junjietrafficmod.expwy_gedit.secondline": "",
       "block.junjietrafficmod.limit_car": "行车道限速（龙门架版）",
+      "block.junjietrafficmod.gantr_ytolls": "收费站蓝牌 不带距离（龙门架）",
       "gui.junjietrafficmod.expwy_entrance_s_1.exportname": "地名",
       "block.junjietrafficmod.gantry_s_inter_straight": "枢纽直行去向（省高速）",
+      "gui.junjietrafficmod.section_edit.label_section": "道路区间",
       "block.junjietrafficmod.strict_road": "严管路段（立柱型）",
       "block.junjietrafficmod.exit_now_gantry_237": "出口2*3-国家高速-无距离（龙门架版）",
+      "block.junjietrafficmod.sid_elongdownbegin": "长下坡起点（悬臂）",
       "block.junjietrafficmod.exit_now_gantry_236": "出口2*3-空行-无距离（龙门架版）",
       "block.junjietrafficmod.exit_now_gantry_235": "出口2*3-快速路-无距离（龙门架版）",
+      "block.junjietrafficmod.sid_elongdownfinish": "长下坡终点（悬臂）",
       "block.junjietrafficmod.exit_now_gantry_234": "出口2*3-城市道路-无距离（龙门架版）",
+      "block.junjietrafficmod.ho_rnoturnright": "过境货车禁止右转（双柱式）",
       "gui.junjietrafficmod.interchange_info_edit.label_sign_text_edit": "路标内容编辑",
       "block.junjietrafficmod.exit_now_gantry_238": "出口2*3-省级高速-无距离（龙门架版）",
       "block.junjietrafficmod.exit_now_gantry_233": "出口2*3-县乡道-无距离（龙门架版）",
@@ -6823,11 +8511,13 @@
       "gui.junjietrafficmod.expwy_export_report_edit.exportname2": "",
       "block.junjietrafficmod.sid_eopexitr": "高架/快速路 右前方出口（悬臂式）",
       "block.junjietrafficmod.gantry_longstraight": "长直路段谨慎驾驶（龙门架）",
+      "gui.junjietrafficmod.place_preview_add_edit.label_distance": "距离",
       "gui.junjietrafficmod.place_report.button_edit": "保存更改",
       "gui.junjietrafficmod.exit_nedit.label_first_line": "第一行",
       "block.junjietrafficmod.hor_exitnumber_0": "出口编号附加-不带字母（立柱）",
       "gui.junjietrafficmod.overpass_edit.label_overpass_sign": "高架/快速路 标志",
       "block.junjietrafficmod.exitxy": "[将被弃用]出口预告上（县乡道+1地名）",
+      "block.junjietrafficmod.gantr_ygreenline": "绿色通道（龙门架）",
       "gui.junjietrafficmod.exit_gsx_yedit.roadnumber": "",
       "gui.junjietrafficmod.gantry_expwy_g_edit.label_expwy_number": "高速公路编号",
       "gui.junjietrafficmod.cross_edit.label_direction": "方向",
@@ -6838,6 +8528,7 @@
       "gui.junjietrafficmod.exit_gsx_yedit.label_sign_text_edit": "路标内容编辑",
       "block.junjietrafficmod.tip_9": "提示牌9-严禁倒车",
       "item_group.junjietrafficmod.tab_pillar": "Junjie交通-支架",
+      "block.junjietrafficmod.gantr_ytollsadd": "收费站蓝牌 带距离（龙门架）",
       "gui.junjietrafficmod.intergoing_edit.direction": "",
       "block.junjietrafficmod.tip_2": "提示牌2-前方出口",
       "block.junjietrafficmod.tip_1": "提示牌1-大车靠右",
@@ -6865,20 +8556,23 @@
       "block.junjietrafficmod.hor_exitnumber_a": "出口编号附加-带字母A（立柱）",
       "block.junjietrafficmod.exit_232": "出口2*3-省道-带距离",
       "block.junjietrafficmod.hor_exitnumber_b": "出口编号附加-带字母B（立柱）",
+      "gui.junjietrafficmod.startlimit_edit_1.roadnumber": "",
       "gui.junjietrafficmod.intergoing_edit.label_second_line": "第二行",
       "block.junjietrafficmod.entrance_e_3r": "高速公路入口 下 入口右",
       "block.junjietrafficmod.exit_237": "出口2*3-国家高速-带距离",
       "gui.junjietrafficmod.gantry_speed_limit.button_edit": "保存更改",
       "block.junjietrafficmod.exit_238": "出口2*3-省级高速-带距离",
-      "gui.junjietrafficmod.cross_edit.label_rightroad_distance": "右侧抵达道路距离",
+      "gui.junjietrafficmod.cross_edit.label_rightroad_distance": "右侧距离",
       "block.junjietrafficmod.exit_235": "出口2*3-快速路-带距离",
       "block.junjietrafficmod.exit_236": "出口2*3-空行-带距离",
       "gui.junjietrafficmod.cesu_edit.label_long_straight_sign_edit": "",
       "gui.junjietrafficmod.expwy_export_report_edit.button_edit": "保存更改",
+      "block.junjietrafficmod.sid_elongupfinish": "长上坡终点（悬臂）",
       "block.junjietrafficmod.gantry_expwy_begin": "高速公路起点（龙门架）",
       "gui.junjietrafficmod.longstraight_edit.direction": "",
       "block.junjietrafficmod.ho_rls": "长直路段谨慎驾驶（双柱式）",
       "item_group.junjietrafficmod.tab_hor_1_sign": "Junjie交通-单柱式标志",
+      "block.junjietrafficmod.startlimitrg": "国道起点限制（龙门架）",
       "block.junjietrafficmod.left_arrow": "左箭头（单柱版）",
       "gui.junjietrafficmod.strict_road_edit.roadsection": "",
       "gui.junjietrafficmod.interchange_edit.button_edit": "保存更改",
@@ -6891,6 +8585,7 @@
       "gui.junjietrafficmod.cesu_edit.label_kilometre": "",
       "gui.junjietrafficmod.cross_edit.button_edit": "保存更改",
       "gui.junjietrafficmod.place_report.label_distance2": "距离",
+      "block.junjietrafficmod.startlimitrs": "省道起点限制（龙门架）",
       "gui.junjietrafficmod.place_report.label_distance1": "距离",
       "gui.junjietrafficmod.exit_23_edit.firstline": "",
       "block.junjietrafficmod.hordrivetiredly": "请勿疲劳驾驶（双柱式）",
@@ -6920,6 +8615,7 @@
       "gui.junjietrafficmod.road_number_edit.button_edit": "保存更改",
       "block.junjietrafficmod.sidedrivetiredly": "请勿疲劳驾驶（悬臂式）",
       "block.junjietrafficmod.road_side_xy": "县乡道标识（悬臂版）",
+      "block.junjietrafficmod.ho_rlongupbegin": "长上坡起点（双柱）",
       "block.junjietrafficmod.ho_rbixiannow": "避险车道0m（双柱式）",
       "gui.junjietrafficmod.intergoing_edit.label_distance": "距离",
       "block.junjietrafficmod.horkeep_15": "车距确认15格",
@@ -6934,10 +8630,12 @@
       "gui.junjietrafficmod.interchange_edit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.expwy_export_report_edit.distance2": "",
       "block.junjietrafficmod.gantr_yopexit_200": "高架/快速路 200m出口预告（龙门架）",
+      "block.junjietrafficmod.sid_etollsadd": "收费站蓝牌 带距离（悬臂式）",
       "item_group.junjietrafficmod.tab_t_light": "Junjie交通-交通灯（静态）",
       "block.junjietrafficmod.sid_ebixian_1": "避险车道1km（悬臂式）",
       "block.junjietrafficmod.gantr_yopexitl": "高架/快速路 左前方出口（龙门架）",
       "block.junjietrafficmod.gantr_ylsahead": "前方长直路段（龙门架）",
+      "block.junjietrafficmod.sid_etollg": "收费站绿牌 不带距离（悬臂式）",
       "block.junjietrafficmod.hor_12": "停车倒车记12分（立柱型）",
       "block.junjietrafficmod.expwy_exit_right": "高速出口处右转去向",
       "block.junjietrafficmod.gantr_yopexitr": "高架/快速路 右前方出口（龙门架）",
@@ -6945,8 +8643,11 @@
       "gui.junjietrafficmod.cesu_edit.label_length": "长度",
       "gui.junjietrafficmod.nextexit_edit.label_exit_number": "出口编号",
       "gui.junjietrafficmod.expwy_export_report_edit.label_sign_text_edit": "路标内容编辑",
+      "block.junjietrafficmod.sid_etolls": "收费站蓝牌 不带距离（悬臂式）",
       "block.junjietrafficmod.siderearend": "追尾危险（悬臂式）",
       "block.junjietrafficmod.sid_eweighingstation": "测重站点（悬臂型）",
+      "gui.junjietrafficmod.place_preview_edit.label_distance": "距离",
+      "gui.junjietrafficmod.length_edit.label_distance": "",
       "block.junjietrafficmod.sid_eopentd": "高架/快速路 下方入口（悬臂式）",
       "gui.junjietrafficmod.nextexit_edit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.fwq_21_edit.label_sign_text_edit": "路标内容编辑",
@@ -6957,13 +8658,13 @@
       "gui.junjietrafficmod.interchange_edit.inter1km": "",
       "gui.junjietrafficmod.exitplacereport.placeapinyin": "",
       "gui.junjietrafficmod.service_area_edit.pinyin": "",
-      "gui.junjietrafficmod.cross_edit.label_straightroad_distance": "直行抵达道路距离",
+      "gui.junjietrafficmod.cross_edit.label_straightroad_distance": "直行距离",
       "block.junjietrafficmod.miniexitr_100": "100m出口预告右",
       "block.junjietrafficmod.sid_epbs_500": "分离式路基500m预告（悬臂式）",
       "gui.junjietrafficmod.gantry_speed_limit.label_minimum_speed": "最低限速",
       "gui.junjietrafficmod.exit_23_edit.secondline": "",
       "block.junjietrafficmod.exit_500m": "[将被弃用]出口预告下500m",
-      "gui.junjietrafficmod.cross_edit.label_straight_lead_road": "直行抵达道路名称",
+      "gui.junjietrafficmod.cross_edit.label_straight_lead_road": "直行抵达",
       "gui.junjietrafficmod.gantry_speed_limit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.gantry_expwy_s_edit.expwynumber": "",
       "gui.junjietrafficmod.tunnel_edit.label_sign_text_edit": "路标内容编辑",
@@ -6981,9 +8682,11 @@
       "gui.junjietrafficmod.bridge_edit.length": "",
       "block.junjietrafficmod.gantr_ybixiannow": "避险车道0m（龙门架）",
       "block.junjietrafficmod.carmodellimit_addon": "分车型限速（附加-全程限速）",
+      "block.junjietrafficmod.gantr_ynoturnleft": "过境货车禁止左转（龙门架）",
       "block.junjietrafficmod.gantry_expwy_end": "高速公路终点（龙门架）",
       "gui.junjietrafficmod.expwy_gedit.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.exit_23_edit.pinyin": "",
+      "block.junjietrafficmod.gantr_ylongdownbegin": "长下坡起点（龙门架）",
       "block.junjietrafficmod.gantry_pillar_top": "龙门架顶横杆",
       "gui.junjietrafficmod.expwy_entrance_2.label_sign_text_edit": "路标内容编辑",
       "gui.junjietrafficmod.mileage_edit.label_road_nameroad_number": "道路名\u0026道路编号",
@@ -6991,6 +8694,7 @@
       "gui.junjietrafficmod.tunnel_edit.label_tunnel_name": "隧道名称",
       "block.junjietrafficmod.exit_now_238": "出口2*3-省级高速-无距离",
       "block.junjietrafficmod.exit_now_236": "出口2*3-空行-无距离",
+      "gui.junjietrafficmod.distance_edit.button_edit": "保存更改",
       "block.junjietrafficmod.exit_now_237": "出口2*3-国家高速-无距离",
       "gui.junjietrafficmod.expwy_sedit.label_sign_text_edit": "路标内容编辑",
       "block.junjietrafficmod.sid_elsahead": "前方长直路段（悬臂式）",
@@ -7007,16 +8711,20 @@
       "block.junjietrafficmod.exit_now_233": "出口2*3-县乡道-无距离",
       "block.junjietrafficmod.tlight_l_3": "交通灯左3",
       "gui.junjietrafficmod.cross_edit.fwqdistance": "",
+      "block.junjietrafficmod.gantr_yaccident": "严重减速警告（龙门架）",
       "gui.junjietrafficmod.expwy_sedit.firstline": "地名1",
       "gui.junjietrafficmod.expwy_export_report_edit.expwynumber": "",
       "gui.junjietrafficmod.cross_edit.label_name_of_the_road": "当前道路名称",
       "gui.junjietrafficmod.intergoing_edit.label_first_line": "第一行",
+      "gui.junjietrafficmod.place_preview_edit.distance": "",
       "gui.junjietrafficmod.strict_road_edit.label_road_name": "道路名",
+      "block.junjietrafficmod.overloadingroad": "超限超载检测站（悬臂式）",
       "gui.junjietrafficmod.place_report.distancea": "",
       "gui.junjietrafficmod.longstraight_edit.label_long_straight_sign_edit": "长直路段标志编辑",
+      "gui.junjietrafficmod.startlimit_edit_2.province": "",
       "gui.junjietrafficmod.place_report.distanceb": "",
       "gui.junjietrafficmod.place_report.distancec": "",
-      "gui.junjietrafficmod.strict_road_edit.label_road_section": "道路区间（xx路-xx路）",
+      "gui.junjietrafficmod.strict_road_edit.label_road_section": "道路区间",
       "gui.junjietrafficmod.interchange_info_edit.button_edit": "保存更改",
       "block.junjietrafficmod.sid_exjfm": "新疆电台（悬臂式）",
       "gui.junjietrafficmod.exitplacereport.label_place_b": "B地",
@@ -7027,7 +8735,9 @@
       "gui.junjietrafficmod.cross_edit.nameoftheroad": "",
       "block.junjietrafficmod.bassblue": "蓝色竖杆底座",
       "block.junjietrafficmod.horkeep_30": "车距确认30格",
+      "block.junjietrafficmod.sid_elongupbegin": "长上坡起点（悬臂）",
       "gui.junjietrafficmod.cesu_edit.kilometre": "",
+      "gui.junjietrafficmod.place_preview_edit.Distance": "",
       "gui.junjietrafficmod.barrier_edit.button_edit": "保存更改",
       "block.junjietrafficmod.pillarblue": "蓝色竖杆",
       "gui.junjietrafficmod.expwy_entrance_2.stardandend": ""
@@ -7179,13 +8889,50 @@
             "children": []
           }
         ]
+      },
+      {
+        "name": "v1.0.8update",
+        "children": [
+          {
+            "name": "other",
+            "children": []
+          },
+          {
+            "name": "tollgate",
+            "children": []
+          },
+          {
+            "name": "longupdown",
+            "children": []
+          },
+          {
+            "name": "nopack",
+            "children": []
+          },
+          {
+            "name": "noturn",
+            "children": []
+          },
+          {
+            "name": "accident",
+            "children": []
+          },
+          {
+            "name": "greenline",
+            "children": []
+          },
+          {
+            "name": "HORpreview",
+            "children": []
+          }
+        ]
       }
     ]
   },
   "workspaceSettings": {
     "modid": "junjietrafficmod",
     "modName": "Junjie的交通模组",
-    "version": "1.0.7",
+    "version": "1.0.8",
     "description": "中国式交通标志牌模组，由Bilibili的JunZulaki制作",
     "author": "JunZulaki（可前往Bilibili搜索）, MCreator",
     "websiteURL": "https://space.bilibili.com/3493092063709904",

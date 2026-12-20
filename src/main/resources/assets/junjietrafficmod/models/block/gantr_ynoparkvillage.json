@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrynoparkvillage",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "noparkvillage": "junjietrafficmod:block/noparkvillage"
+  },
+  "render_type": "cutout_mipped"
+}

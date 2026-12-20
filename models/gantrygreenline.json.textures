@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "greenline": "greenline"
+      },
+      "name": "default"
+    }
+  }
+}

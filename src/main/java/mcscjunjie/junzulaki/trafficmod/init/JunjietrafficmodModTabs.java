@@ -66,6 +66,39 @@ public class JunjietrafficmodModTabs {
 				tabData.accept(JunjietrafficmodModBlocks.HO_RCROSSWIND.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.HO_RXJFM.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.HO_RMWATER.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RTOLLG.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RTOLLS.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RTOLLGADD.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RTOLLSADD.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RLONGDOWNBEGIN.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RLONGDOWNFINISH.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RLONGUPBEGIN.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RLONGUPFINISH.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RNOPARKSLOW.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RNOPARKVILLAGE.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RNOTURNLEFT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RNOTURNRIGHT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RACCIDENT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RGREENLINE.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWE_1.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWE_2.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWE_3.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWE_4.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWE_5.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWE_6.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWE_7.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWE_8.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWR_1.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWR_2.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWR_3.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWR_4.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWR_5.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWR_6.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWR_7.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWR_8.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWT_1.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWT_2.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.HO_RPREVIEWT_3.get().asItem());
 			})
 
 					.build());
@@ -96,6 +129,8 @@ public class JunjietrafficmodModTabs {
 				tabData.accept(JunjietrafficmodModBlocks.EXIT_1KM.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.EXIT_500M.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.EXITNOW.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ETOLLGATE_500M.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ETOLLGATE_0M.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.SID_EEXITNUMBER.get().asItem());
 			})
 
@@ -125,8 +160,6 @@ public class JunjietrafficmodModTabs {
 				tabData.accept(JunjietrafficmodModBlocks.SID_ECROSS_3.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.SID_ECROSS_4.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.SID_ENOPHONE.get().asItem());
-				tabData.accept(JunjietrafficmodModBlocks.SID_ETOLLGATE_500M.get().asItem());
-				tabData.accept(JunjietrafficmodModBlocks.SID_ETOLLGATE_0M.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.SID_EWEIGHINGSTATION.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.SID_EBARRIER.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.SID_ETUNNEL.get().asItem());
@@ -184,6 +217,21 @@ public class JunjietrafficmodModTabs {
 				tabData.accept(JunjietrafficmodModBlocks.SID_EOPEXIT_200.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.SID_EOPEXITL.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.SID_EOPEXITR.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.OVERLOADINGROAD.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ETOLLG.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ETOLLS.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ETOLLGADD.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ETOLLSADD.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ELONGDOWNBEGIN.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ELONGDOWNFINISH.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ELONGUPBEGIN.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ELONGUPFINISH.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ENOPARKSLOW.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ENOPARKVILLAGE.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ENOTURNLEFT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_ENOTURNRIGHT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_EACCIDENT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.SID_EGREENLINE.get().asItem());
 			})
 
 					.build());
@@ -256,6 +304,7 @@ public class JunjietrafficmodModTabs {
 				tabData.accept(JunjietrafficmodModBlocks.GANTRY_EXPWY_BEGIN.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.GANTRY_EXPWY_END.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.CROSS_1.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.CROSS_8.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.CROSS_2.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.CROSS_3.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.CROSS_4.get().asItem());
@@ -306,6 +355,24 @@ public class JunjietrafficmodModTabs {
 				tabData.accept(JunjietrafficmodModBlocks.GANTR_YOPEXIT_200.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.GANTR_YOPEXITL.get().asItem());
 				tabData.accept(JunjietrafficmodModBlocks.GANTR_YOPEXITR.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.STARTLIMITEG.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.STARTLIMITES.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.STARTLIMITRG.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.STARTLIMITRS.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YTOLLG.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YTOLLS.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YTOLLGADD.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YTOLLSADD.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YLONGDOWNBEGIN.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YLONGDOWNFINISH.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YLONGUPBEGIN.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YLONGUPFINISH.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YNOPARKSLOW.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YNOPARKVILLAGE.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YNOTURNLEFT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YNOTURNRIGHT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YACCIDENT.get().asItem());
+				tabData.accept(JunjietrafficmodModBlocks.GANTR_YGREENLINE.get().asItem());
 			})
 
 					.build());

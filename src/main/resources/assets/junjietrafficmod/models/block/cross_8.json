@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/cross8",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/103cross1",
+    "cross8": "junjietrafficmod:block/103cross8"
+  },
+  "render_type": "cutout_mipped"
+}

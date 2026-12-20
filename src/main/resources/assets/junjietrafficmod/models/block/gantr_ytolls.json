@@ -1,0 +1,9 @@
+{
+  "parent": "junjietrafficmod:custom/gantrytolls",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "tolls": "junjietrafficmod:block/tolls"
+  },
+  "render_type": "cutout_mipped"
+}

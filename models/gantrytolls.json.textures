@@ -1,0 +1,10 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "tolls": "tolls"
+      },
+      "name": "default"
+    }
+  }
+}

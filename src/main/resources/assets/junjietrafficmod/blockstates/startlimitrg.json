@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/startlimitrg"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/startlimitrg",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/startlimitrg",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/startlimitrg",
+      "y": 270
+    }
+  }
+}

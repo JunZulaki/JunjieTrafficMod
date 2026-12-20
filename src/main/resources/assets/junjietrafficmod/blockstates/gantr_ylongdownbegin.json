@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "junjietrafficmod:block/gantr_ylongdownbegin"
+    },
+    "facing=east": {
+      "model": "junjietrafficmod:block/gantr_ylongdownbegin",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "junjietrafficmod:block/gantr_ylongdownbegin",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "junjietrafficmod:block/gantr_ylongdownbegin",
+      "y": 270
+    }
+  }
+}

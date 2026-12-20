@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/horpreviewe5",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/previewe1",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "side": "junjietrafficmod:block/side",
+    "previewe5": "junjietrafficmod:block/previewe5"
+  },
+  "render_type": "cutout_mipped"
+}

@@ -1,0 +1,12 @@
+{
+  "mappings": {
+    "default": {
+      "map": {
+        "pillarwhite": "pillarwhite",
+        "side": "side",
+        "previewe7": "previewe7"
+      },
+      "name": "default"
+    }
+  }
+}

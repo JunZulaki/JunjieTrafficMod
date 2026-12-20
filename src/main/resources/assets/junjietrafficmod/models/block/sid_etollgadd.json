@@ -1,0 +1,11 @@
+{
+  "parent": "junjietrafficmod:custom/sidetollgadd",
+  "textures": {
+    "all": "junjietrafficmod:block/gunmu",
+    "particle": "junjietrafficmod:block/tip13",
+    "pillarwhite": "junjietrafficmod:block/pillarwhite",
+    "tollgadd": "junjietrafficmod:block/tollgadd",
+    "guding": "junjietrafficmod:block/guding"
+  },
+  "render_type": "cutout_mipped"
+}
